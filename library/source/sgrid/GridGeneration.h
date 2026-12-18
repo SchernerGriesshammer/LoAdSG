@@ -23,6 +23,9 @@ void addPoints2_omp(AdaptiveSparseGrid& dGrid);
 void addPoints2_v2(AdaptiveSparseGrid& dGrid);
 void addPoints2_omp_v2(AdaptiveSparseGrid& dGrid);
 
+// Ersatz fuer addPoints2 mit identischem Ergebnis, siehe GridGeneration.cpp
+void LocallyFullOverlap(AdaptiveSparseGrid& grid, bool skipComparableDepths = true);
+
 
 void addPoints2_NEU(AdaptiveSparseGrid& dGrid, DepthList list);
 #endif //SGRUN_GRIDGENERATION_H

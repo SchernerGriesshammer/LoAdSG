@@ -1035,6 +1035,41 @@ void AdaptiveSparseGrid::completeDirichletGrid_omp_v2_timed() {
 }
 
 
+void AdaptiveSparseGrid::completeDirichletGrid_LocallyFullOverlap() {
+    completeGridWithoutBoundary();
+    CompleteToLocalTensorProductGrid_fast();
+    completeGridWithoutBoundary();
+    addHangingNodes_fast();
+    LocallyFullOverlap(*this);
+}
+
+void AdaptiveSparseGrid::completeDirichletGrid_LocallyFullOverlap_timed() {
+    using clock = std::chrono::high_resolution_clock;
+    auto ms = [](clock::time_point a, clock::time_point b) {
+        return std::chrono::duration<double, std::milli>(b - a).count();
+    };
+
+    auto t0 = clock::now();
+    completeGridWithoutBoundary();
+    auto t1 = clock::now();
+    CompleteToLocalTensorProductGrid_fast();
+    auto t2 = clock::now();
+    completeGridWithoutBoundary();
+    auto t3 = clock::now();
+    addHangingNodes_fast();
+    auto t4 = clock::now();
+    LocallyFullOverlap(*this);
+    auto t5 = clock::now();
+
+    cout << "completeDirichletGrid_LocallyFullOverlap_timed:" << endl;
+    cout << "  completeGridWithoutBoundary (1st):     " << ms(t0, t1) << " ms" << endl;
+    cout << "  CompleteToLocalTensorProductGrid_fast:  " << ms(t1, t2) << " ms" << endl;
+    cout << "  completeGridWithoutBoundary (2nd):      " << ms(t2, t3) << " ms" << endl;
+    cout << "  addHangingNodes_fast:                   " << ms(t3, t4) << " ms" << endl;
+    cout << "  LocallyFullOverlap:                     " << ms(t4, t5) << " ms" << endl;
+    cout << "  TOTAL:                                   " << ms(t0, t5) << " ms" << endl;
+}
+
 
 void AdaptiveSparseGrid::completeDirichletGrid_NEU() {
 

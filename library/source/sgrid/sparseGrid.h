@@ -376,6 +376,11 @@ class AdaptiveSparseGrid : public AdaptiveSparseGrid_Base {
 
     void completeDirichletGrid_omp_v2_timed();
 
+    ///> wie completeDirichletGrid_fast, aber mit LocallyFullOverlap statt addPoints2
+    void completeDirichletGrid_LocallyFullOverlap();
+
+    void completeDirichletGrid_LocallyFullOverlap_timed();
+
     virtual void   completeDirichletGrid_NEU();
 
 
