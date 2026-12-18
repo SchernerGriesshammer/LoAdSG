@@ -965,6 +965,8 @@ struct ActivePoint {
     unsigned long k;
     double smin[DimensionSparseGrid];
     double smax[DimensionSparseGrid];
+    indexInteger imin[DimensionSparseGrid];
+    indexInteger imax[DimensionSparseGrid];
 };
 
 struct DepthBucket {
@@ -1046,6 +1048,8 @@ void LocallyFullOverlap(AdaptiveSparseGrid& grid, bool skipComparableDepths) {
         for (int d = 0; d < DimensionSparseGrid; d++) {
             ap.smin[d] = Imin.coordinate(d);
             ap.smax[d] = Imax.coordinate(d);
+            ap.imin[d] = Imin.getIndex(d);
+            ap.imax[d] = Imax.getIndex(d);
         }
         buckets[b].points.push_back(ap);
     }
@@ -1074,10 +1078,11 @@ void LocallyFullOverlap(AdaptiveSparseGrid& grid, bool skipComparableDepths) {
     };
 
     // ---------------------------------------------------------------------------------
-    // 2. Relevante Tiefenpaare (A1) und Boxen sammeln (B3, B1)
+    // 2. Relevante Tiefenpaare (A1)
     // ---------------------------------------------------------------------------------
-    struct DepthPair { int b1, b2; DepthKey T; };
-    std::vector<DepthPair> pairs;
+    // Relevante Tiefenpaare, gruppiert nach Zieltiefe T = max(T1, T2)
+    struct DepthPair { int b1, b2; };
+    std::map<DepthKey, std::vector<DepthPair>> pairsPerDepth;
     for (int b1 = 0; b1 < nB; b1++) {
         for (int b2 = b1 + 1; b2 < nB; b2++) {
             const DepthKey& T1 = buckets[b1].T;
@@ -1088,27 +1093,39 @@ void LocallyFullOverlap(AdaptiveSparseGrid& grid, bool skipComparableDepths) {
             if (skipComparableDepths && (lessEq(T1, T2) || lessEq(T2, T1))) continue;  // A1
             DepthKey T;
             for (int d = 0; d < DimensionSparseGrid; d++) T[d] = std::max(T1[d], T2[d]);
-            pairs.push_back({b1, b2, T});
+            pairsPerDepth[T].push_back({b1, b2});
         }
     }
 
-    // Boxen nach Zieltiefe T gruppiert
-    std::map<DepthKey, std::vector<BoxKey>> boxesPerDepth;
+    std::vector<std::pair<DepthKey, const std::vector<DepthPair>*>> work;
+    for (auto& kv : pairsPerDepth) work.push_back({kv.first, &kv.second});
 
-    #pragma omp parallel
-    {
-        std::map<DepthKey, std::vector<BoxKey>> localBoxes;
+    std::vector<std::vector<IndexDimension>> toAdd(work.size());
 
-        #pragma omp for schedule(dynamic)
-        for (long ip = 0; ip < (long) pairs.size(); ip++) {
-            const DepthPair& dp = pairs[ip];
+    // ---------------------------------------------------------------------------------
+    // 3. Pro Zieltiefe T (unabhaengig, parallel): Boxen sammeln (B3) und deduplizieren
+    //    (B1), Union-Find (B2) mit Punkten exakter Tiefe (A2). Es werden immer nur die
+    //    Boxen einer Tiefe gleichzeitig gehalten.
+    // ---------------------------------------------------------------------------------
+    #pragma omp parallel for schedule(dynamic)
+    for (long w = 0; w < (long) work.size(); w++) {
+        const DepthKey& T = work[w].first;
+
+        // --- Boxen sammeln ---
+        std::vector<BoxKey> boxes;
+        size_t dedupThreshold = 1 << 16;
+        auto dedup = [&]() {
+            std::sort(boxes.begin(), boxes.end());
+            boxes.erase(std::unique(boxes.begin(), boxes.end()), boxes.end());
+        };
+
+        for (const DepthPair& dp : *work[w].second) {
             // kleineren Bucket als aeussere Schleife, im groesseren binaer suchen
             const DepthBucket* outer = &buckets[dp.b1];
             const DepthBucket* inner = &buckets[dp.b2];
             if (outer->points.size() > inner->points.size()) std::swap(outer, inner);
 
-            // Suchrichtung: dort, wo der innere Bucket am feinsten aufgeloest ist und die
-            // aeusseren Traeger am schmalsten sind
+            // Suchrichtung: dort, wo beide Tiefen am feinsten sind (schmalste Traeger)
             int jStar = 0;
             int bestScore = -1;
             for (int d = 0; d < DimensionSparseGrid; d++) {
@@ -1119,8 +1136,6 @@ void LocallyFullOverlap(AdaptiveSparseGrid& grid, bool skipComparableDepths) {
             const std::vector<int>& idx = inner->sorted[jStar];
             const std::vector<double>& keys = inner->sortedSmin[jStar];
 
-            std::vector<BoxKey>& out = localBoxes[dp.T];
-
             for (const ActivePoint& p : outer->points) {
                 // q kommt nur in Frage, wenn smin_q in [smin_p - wInner, smax_p]
                 auto lo = std::lower_bound(keys.begin(), keys.end(), p.smin[jStar] - wInner);
@@ -1130,48 +1145,30 @@ void LocallyFullOverlap(AdaptiveSparseGrid& grid, bool skipComparableDepths) {
 
                     // exakter Overlap-Test wie overlap()
                     bool ov = true;
-                    BoxKey box;
                     for (int d = 0; d < DimensionSparseGrid; d++) {
                         if (q.smax[d] < p.smin[d] || p.smax[d] < q.smin[d]) { ov = false; break; }
                     }
                     if (!ov) continue;
 
-                    IndexDimension IminP = grid.getSupportIMin(p.k), ImaxP = grid.getSupportIMax(p.k);
-                    IndexDimension IminQ = grid.getSupportIMin(q.k), ImaxQ = grid.getSupportIMax(q.k);
+                    BoxKey box;
                     for (int d = 0; d < DimensionSparseGrid; d++) {
-                        box[d] = (p.smin[d] > q.smin[d]) ? IminP.getIndex(d) : IminQ.getIndex(d);
-                        box[DimensionSparseGrid + d] = (p.smax[d] < q.smax[d]) ? ImaxP.getIndex(d) : ImaxQ.getIndex(d);
+                        box[d] = (p.smin[d] > q.smin[d]) ? p.imin[d] : q.imin[d];
+                        box[DimensionSparseGrid + d] = (p.smax[d] < q.smax[d]) ? p.imax[d] : q.imax[d];
                     }
-                    out.push_back(box);
+                    boxes.push_back(box);
+                }
+                // Duplikate schon waehrend des Sammelns entfernen, sonst waechst der
+                // Speicher mit der Zahl der Paare statt mit der Zahl verschiedener Boxen
+                if (boxes.size() > dedupThreshold) {
+                    dedup();
+                    dedupThreshold = std::max<size_t>(dedupThreshold, 2 * boxes.size());
                 }
             }
         }
+        dedup();
+        boxes.shrink_to_fit();
 
-        #pragma omp critical
-        {
-            for (auto& kv : localBoxes) {
-                std::vector<BoxKey>& dst = boxesPerDepth[kv.first];
-                dst.insert(dst.end(), kv.second.begin(), kv.second.end());
-            }
-        }
-    }
-
-    // ---------------------------------------------------------------------------------
-    // 3. Pro Zieltiefe: Boxen deduplizieren (B1), Union-Find (B2), Punkte bestimmen (A2)
-    // ---------------------------------------------------------------------------------
-    std::vector<std::pair<DepthKey, std::vector<BoxKey>*>> work;
-    for (auto& kv : boxesPerDepth) work.push_back({kv.first, &kv.second});
-
-    std::vector<std::vector<IndexDimension>> toAdd(work.size());
-
-    #pragma omp parallel for schedule(dynamic)
-    for (long w = 0; w < (long) work.size(); w++) {
-        const DepthKey& T = work[w].first;
-        std::vector<BoxKey>& boxes = *work[w].second;
-
-        std::sort(boxes.begin(), boxes.end());
-        boxes.erase(std::unique(boxes.begin(), boxes.end()), boxes.end());
-
+        // --- Union-Find ueber die Boxen dieser Tiefe ---
         const int nBoxes = (int) boxes.size();
         UnionFind uf(nBoxes);
         std::vector<char> seeded(nBoxes, 0);
@@ -1179,7 +1176,7 @@ void LocallyFullOverlap(AdaptiveSparseGrid& grid, bool skipComparableDepths) {
 
         std::vector<indexInteger> lists[DimensionSparseGrid];
 
-        // Ruft f(I, key) fuer jeden Punkt mit T(r) = T in Box b auf
+        // Ruft f(I, key) fuer jeden Punkt mit T(r) = T in der Box auf
         auto forEachExactPoint = [&](const BoxKey& box, auto&& f) {
             for (int d = 0; d < DimensionSparseGrid; d++) {
                 exactDepthIndices1D(box[d], box[DimensionSparseGrid + d], T[d], lists[d]);
@@ -1218,18 +1215,17 @@ void LocallyFullOverlap(AdaptiveSparseGrid& grid, bool skipComparableDepths) {
         std::vector<char> rootSeeded(nBoxes, 0);
         for (int b = 0; b < nBoxes; b++) if (seeded[b]) rootSeeded[uf.find(b)] = 1;
 
-        // Jeder innere Punkt einer gefuellten Box: einmal ueber firstBox iterieren genuegt,
-        // da jeder Punkt genau einen Eintrag hat und alle Boxen, die ihn enthalten, in
-        // derselben Komponente liegen.
-        std::vector<PointKey> keys;
+        // Jeder innere Punkt hat genau einen Eintrag in firstBox, und alle Boxen, die ihn
+        // enthalten, liegen in derselben Komponente.
+        std::vector<PointKey> pointKeys;
         for (const auto& kv : firstBox) {
             if (!rootSeeded[uf.find(kv.second)]) continue;
-            keys.push_back(kv.first);
+            pointKeys.push_back(kv.first);
         }
         // feste Reihenfolge, damit das Gitter (Tabellenpositionen) reproduzierbar ist
-        std::sort(keys.begin(), keys.end());
+        std::sort(pointKeys.begin(), pointKeys.end());
         std::vector<IndexDimension>& out = toAdd[w];
-        for (const PointKey& key : keys) {
+        for (const PointKey& key : pointKeys) {
             IndexDimension I;
             for (int d = 0; d < DimensionSparseGrid; d++) I.replace(d, key[d]);
             unsigned long kk;
