@@ -1,0 +1,44 @@
+### Starting TaskPrologue of job 1565380 on f0315 at Wed Sep  4 14:17:08 CEST 2024
+#   SLURM_JOB_NODELIST=f0315
+#   SLURM_JOB_NUM_NODES=1
+#   SLURM_NTASKS=6
+#   SLURM_NPROCS=6
+#   SLURM_TASKS_PER_NODE=6
+#   SLURM_JOB_CPUS_PER_NODE=72
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 2
+use 2 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+3 49  0.765498 1.30634  0.314667 3.17797    4.09414 0.244252  21 0.0001
+4 129  0.53429 1.43274  0.103975 3.02637    2.03733 2.00956  33 0.0001
+5 321  0.216095 2.47248  0.0325072 3.19853    1.0351 1.96825  39 0.0001
+6 769  0.0830903 2.60072  0.00921517 3.52757    0.558217 1.85429  44 0.0001
+7 1737  0.0281688 2.94973  0.00246241 3.74234    0.293337 1.90299  46 0.0001
+8 3725  0.00904814 3.11322  0.000702146 3.50698    0.14844 1.97613  48 0.0001
+9 6837  0.00268639 3.36814  0.000250887 2.79865    0.0678175 2.18882  49 0.0001
+10 6493  0.0102773 0.26139  0.00114494 0.219127    0.118797 0.570867  49 0.0001
+=== JOB_STATISTICS ===
+=== current date     : Wed Sep  4 14:17:34 CEST 2024
+= Job-ID             : 1565380 on fritz
+= Job-Name           : 2D_adaptive_varcoeffMC
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build2D/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build2D
+= Queue/Partition    : singlenode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 00:00:28
+= Total RAM usage    : 0.6 GiB 
+= Node list          : f0315
+= Subm/Elig/Start/End: 2024-09-04T14:17:05 / 2024-09-04T14:17:05 / 2024-09-04T14:17:06 / 2024-09-04T14:17:34
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.6G   104.9G   209.7G        N/A  29,231      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

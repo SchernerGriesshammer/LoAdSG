@@ -1,0 +1,67 @@
+### Starting TaskPrologue of job 1647364 on f0134 at Tue Nov  5 09:25:50 CET 2024
+#   SLURM_JOB_NODELIST=f[0134-0135,0344,0477,0574,0601,0603,0815,0833,1154]
+#   SLURM_JOB_NUM_NODES=10
+#   SLURM_NTASKS=90
+#   SLURM_NPROCS=90
+#   SLURM_TASKS_PER_NODE=9(x10)
+#   SLURM_JOB_CPUS_PER_NODE=72(x10)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+ regular grid, constant stencil, solve: -lap u + u = f 
+1
+number of mpi_tasks 90
+number of omp_threads 8
+use 58 for LocalStiffnessmatrices 
+use 32 for MV 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+-100
+1 13  0.821425 1.2174  0.15465 6.46621    1.39232 0.718225  2 0.01
+2 97  0.878638 0.934884  0.0594139 2.60293    0.687861 2.02413  5 0.01
+3 545  0.83793 1.04858  0.131607 0.45145    1.16109 0.592429  12 0.01
+4 2561  0.615329 1.36176  0.029526 4.45732    0.382331 3.03686  23 0.01
+5 10625  0.254825 2.41471  0.0459067 0.643174    0.41134 0.929477  28 0.01
+6 40193  0.153539 1.65967  0.00864991 5.30719    0.10933 3.76239  33 0.01
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647364.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647364.0. Some of the step tasks have been OOM Killed.
+srun: error: f0601: task 46: Out Of Memory
+srun: Terminating StepId=1647364.0
+slurmstepd: error: *** STEP 1647364.0 ON f0134 CANCELLED AT 2024-11-05T11:11:55 ***
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647364.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647364.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647364.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647364.0. Some of the step tasks have been OOM Killed.
+srun: error: f0134: tasks 0-8: Terminated
+srun: error: f0135: tasks 9-12,14-17: Terminated
+srun: error: f0344: tasks 18-19,23-26: Terminated
+srun: error: f0477: tasks 27-32: Terminated
+srun: error: f0135: task 13: Terminated
+srun: error: f0344: task 21: Terminated
+srun: error: f0344: tasks 20,22: Terminated
+srun: error: f0477: tasks 34-35: Terminated
+srun: error: f0477: task 33: Terminated
+srun: Force Terminated StepId=1647364.0
+=== JOB_STATISTICS ===
+=== current date     : Tue Nov  5 11:11:57 CET 2024
+= Job-ID             : 1647364 on fritz
+= Job-Name           : 6D_regular_varCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build6D_regular/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build6D_regular
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 01:46:09
+= Total RAM usage    : 1511.2 GiB 
+= Node list          : f[0134-0135,0344,0477,0574,0601,0603,0815,0833,1154]
+= Subm/Elig/Start/End: 2024-11-05T09:25:37 / 2024-11-05T09:25:37 / 2024-11-05T09:25:47 / 2024-11-05T11:11:56
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.8G   104.9G   209.7G        N/A  31,973      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

@@ -48,15 +48,3 @@ vector<SingleDepthHashCellStructure*> CellData::getAllCells(){
     }
     return grids;
 }
-
-int CellData::countCells() {
-
-   int count=0;
-    auto iter = _map.begin();
-    while (iter!=_map.end()){
-        SingleDepthHashCellStructure* grid = &(iter->second);
-        count += int(grid->_map.size());
-        iter++;
-    }
-    return count;
-}

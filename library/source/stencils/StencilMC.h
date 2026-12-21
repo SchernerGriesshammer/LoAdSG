@@ -15,13 +15,10 @@ class StencilMC: public StencilTemplate{
 
 public:
 
-    StencilMC(AdaptiveSparseGrid& grid_, const F &varCoeff_, int c_) : StencilTemplate(grid_), varCoeff(varCoeff_), c(c_){
+    StencilMC(AdaptiveSparseGrid& grid_, const F &varCoeff_) : StencilTemplate(grid_), varCoeff(varCoeff_){
         dofs=grid.getDOFS();
         gen =std::mt19937(rd());
     };
-
-
-    int c=1;
 
 
     inline double integration(CellDimension& cell, CellIndexDirection& dirP, CellIndexDirection& dirQ){
@@ -42,8 +39,6 @@ public:
 
         if(vol_cell>dofs) numberMC=1;
         else numberMC= dofs/vol_cell;
-
-        numberMC*=c;
 
 
 

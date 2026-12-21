@@ -1,0 +1,50 @@
+### Starting TaskPrologue of job 1570570 on f0329 at Tue Sep 10 08:42:32 CEST 2024
+#   SLURM_JOB_NODELIST=f[0329,0365,0771,0777]
+#   SLURM_JOB_NUM_NODES=4
+#   SLURM_NTASKS=36
+#   SLURM_NPROCS=36
+#   SLURM_TASKS_PER_NODE=9(x4)
+#   SLURM_JOB_CPUS_PER_NODE=72(x4)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+use 24 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+-100
+1 9  0.198243 5.04433  0.0761227 13.1367    0.602115 1.66081  2 0.001
+2 49  0.629335 0.315003  0.14266 0.533595    1.07082 0.562293  6 0.001
+3 209  0.11507 5.46913  0.0362039 3.94046    0.361736 2.96023  15 0.001
+4 769  0.299129 0.384686  0.0726211 0.498532    0.543049 0.666121  27 0.001
+5 2561  0.126913 2.35696  0.0119048 6.10015    0.128358 4.23073  33 0.001
+6 6513  0.0473418 2.68078  0.0108266 1.09958    0.0822467 1.56065  36 0.001
+7 9633  0.030565 1.54889  0.00428832 2.52468    0.0368055 2.23463  37 0.001
+8 23441  0.00548341 5.57409  0.000420868 10.1892    0.00840929 4.37677  40 0.001
+9 29217  0.00242657 2.25974  0.000289417 1.4542    0.00570372 1.47435  40 1e-05
+10 131713  0.00117504 2.06508  4.89503e-05 5.91246    0.00263334 2.16596  46 1e-07
+slurmstepd: error: *** STEP 1570570.0 ON f0329 CANCELLED AT 2024-09-10T20:42:44 DUE TO TIME LIMIT ***
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** JOB 1570570 ON f0329 CANCELLED AT 2024-09-10T20:42:44 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Tue Sep 10 20:42:48 CEST 2024
+= Job-ID             : 1570570 on fritz
+= Job-Name           : 4D_adaptiveMax_varCoeffHeliumNum
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build4D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build4D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 12:00:15
+= Total RAM usage    : 73.7 GiB 
+= Node list          : f[0329,0365,0771,0777]
+= Subm/Elig/Start/End: 2024-09-10T08:42:29 / 2024-09-10T08:42:29 / 2024-09-10T08:42:29 / 2024-09-10T20:42:44
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.7G   104.9G   209.7G        N/A  30,161      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

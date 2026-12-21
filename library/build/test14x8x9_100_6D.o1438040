@@ -1,0 +1,73 @@
+### Starting TaskPrologue of job 1438040 on f0378 at Tue Jul  9 13:17:17 CEST 2024
+#   SLURM_JOB_NODELIST=f[0378,0546,0826-0827,0829-0834,1007-1008,1244,1250]
+#   SLURM_JOB_NUM_NODES=14
+#   SLURM_NTASKS=112
+#   SLURM_NPROCS=112
+#   SLURM_TASKS_PER_NODE=8(x14)
+#   SLURM_JOB_CPUS_PER_NODE=72(x14)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+Dimension 6
+10625
+ --------------------------------------------- 
+duration quadrature on one cell0.051721
+duration integration on one cell 0.000024
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 1.138607
+duration MV AN  3.390570
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+duration MC 57.202277
+duration MV  MC 2.510066
+ l_infty 0.000140 error 0.000103
+ --------------------------------------------- 
+Multiplication Adaptive
+duration AD 80.766473
+duration MV  AD 2.059152
+ l_infty 0.000032 error 0.000108
+ --------------------------------------------- 
+40193
+ --------------------------------------------- 
+duration quadrature on one cell0.153900
+duration integration on one cell 0.000016
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 3.513561
+duration MV AN  11.912980
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+duration MC 2052.780886
+duration MV  MC 12.310166
+ l_infty 0.000140 error 0.000054
+ --------------------------------------------- 
+Multiplication Adaptive
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1438040.0 ON f0378 CANCELLED AT 2024-07-09T14:17:18 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 1438040 ON f0378 CANCELLED AT 2024-07-09T14:17:18 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Tue Jul  9 14:17:22 CEST 2024
+= Job-ID             : 1438040 on fritz
+= Job-Name           : test14x8x9_100_6D
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 01:00:04
+= Total RAM usage    : 10.2 GiB 
+= Node list          : f[0378,0546,0826-0827,0829-0834,1007-1008,1244,1250]
+= Subm/Elig/Start/End: 2024-07-09T13:11:42 / 2024-07-09T13:11:42 / 2024-07-09T13:17:14 / 2024-07-09T14:17:18
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            7.4G   104.9G   209.7G        N/A  22,069      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

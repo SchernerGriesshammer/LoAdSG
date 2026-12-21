@@ -1,0 +1,76 @@
+### Starting TaskPrologue of job 1649840 on f0126 at Wed Nov  6 21:42:15 CET 2024
+#   SLURM_JOB_NODELIST=f[0126,0245,0434,0444,0460-0464,0815,0822,0827,0829,0835,0970,0977,0979,0984-0985,0987,1066,1069-1070,1072-1073,1082-1084,1087-1088]
+#   SLURM_JOB_NUM_NODES=30
+#   SLURM_NTASKS=270
+#   SLURM_NPROCS=270
+#   SLURM_TASKS_PER_NODE=9(x30)
+#   SLURM_JOB_CPUS_PER_NODE=72(x30)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+ adaptive grid,constant coefficient, solve: -lap u + u = f 
+1
+number of mpi_tasks 270
+number of omp_threads 8
+use 238 for LocalStiffnessmatrices 
+use 32 for MV 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+5 10625  0.254825 3.92426  0.0459067 21.7833    0.41134 2.43108  28 0.01
+slurmstepd: error: Detected 1 oom_kill event in StepId=1649840.0. Some of the step tasks have been OOM Killed.
+srun: error: f0126: task 0: Out Of Memory
+srun: Terminating StepId=1649840.0
+slurmstepd: error: *** STEP 1649840.0 ON f0126 CANCELLED AT 2024-11-06T21:46:26 ***
+srun: error: f0827: tasks 99-107: Terminated
+srun: error: f0462: tasks 54-62: Terminated
+srun: error: f1073: tasks 216-224: Terminated
+srun: error: f0463: tasks 63-71: Terminated
+srun: error: f1066: tasks 180-188: Terminated
+srun: error: f1087: tasks 252-260: Terminated
+srun: error: f0245: tasks 9-17: Terminated
+srun: error: f1088: tasks 261-269: Terminated
+srun: error: f0444: tasks 27-35: Terminated
+srun: error: f0835: tasks 117-125: Terminated
+srun: error: f0434: tasks 18-26: Terminated
+srun: error: f0979: tasks 144-152: Terminated
+srun: error: f0815: tasks 81-89: Terminated
+srun: error: f1069: tasks 189-197: Terminated
+srun: error: f0977: tasks 135-143: Terminated
+srun: error: f1083: tasks 234-242: Terminated
+srun: error: f0460: tasks 36-44: Terminated
+srun: error: f1082: tasks 225-233: Terminated
+srun: error: f0985: tasks 162-170: Terminated
+srun: error: f1072: tasks 207-215: Terminated
+srun: error: f0461: tasks 45-53: Terminated
+srun: error: f0464: tasks 72-80: Terminated
+srun: error: f0829: tasks 108-116: Terminated
+srun: error: f0984: tasks 153-161: Terminated
+srun: error: f0970: tasks 126-134: Terminated
+srun: error: f0822: tasks 90-98: Terminated
+srun: error: f1084: tasks 243-251: Terminated
+srun: error: f1070: tasks 198-206: Terminated
+srun: error: f0987: tasks 171-179: Terminated
+srun: Force Terminated StepId=1649840.0
+=== JOB_STATISTICS ===
+=== current date     : Wed Nov  6 21:46:27 CET 2024
+= Job-ID             : 1649840 on fritz
+= Job-Name           : 6D_regular_varCoeffNEU
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build6D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build6D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 00:04:15
+= Total RAM usage    : 616.2 GiB 
+= Node list          : f[0126,0245,0434,0444,0460-0464,0815,0822,0827,0829,0835,0970,0977,0979,0984-0985,0987,1066,1069-1070,1072-1073,1082-1084,1087-1088]
+= Subm/Elig/Start/End: 2024-11-06T08:50:16 / 2024-11-06T08:50:16 / 2024-11-06T21:42:12 / 2024-11-06T21:46:27
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.8G   104.9G   209.7G        N/A  31,983      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

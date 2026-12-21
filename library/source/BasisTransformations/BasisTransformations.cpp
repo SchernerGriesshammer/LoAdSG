@@ -443,27 +443,23 @@ void CalcHierarchicalBasis_NEU(VectorSparseG &u,std::list<Depth>& SortierteTiefe
             if (T.at(d) != 0) {
 
                 SingleDepthHashGrid &depthGrid = u.getSparseGrid()->getMultiDepthHashGrid()->getGridForDepth(T);
-                auto mapping = depthGrid._mapPosToGridPos;
+                const auto &mapping = depthGrid._mapPosToGridPos;
                 if (depthGrid.getNumberOfEntries() > 0) {
 #pragma omp parallel for
                     for (size_t i = 0; i < mapping.size(); i++) {
                         IndexDimension center = depthGrid._map.getIndexOfTable(i);
+                        IndexDimension leftI = center.nextLeft(d);
+                        IndexDimension rightI = center.nextRight(d);
 
-                            IndexDimension leftI = center.nextLeft(d);
-                            IndexDimension rightI = center.nextRight(d);
-
-                            double value = u.getValue(mapping[i]) - 0.5 * (u.getValue(leftI) + u.getValue(rightI));
-
-                            u.setValue(mapping[i], value);
+                        double value = u.getValue(mapping[i]) - 0.5 * (u.getValue(leftI) + u.getValue(rightI));
+                        u.setValue(mapping[i], value);
                     }
-
                 }
             }
-        }
 
+        }
     }
 }
-
 
 void SolvePrewavelet(VectorSparseG &prew, VectorSparseG &u, const Depth &T) {
 
@@ -499,12 +495,10 @@ void calcPrewByNodal(VectorSparseG &prew, VectorSparseG &u) {
     prew = 0.0;
     hier = u;
     CalcHierarchicalBasis(hier);
-
-
+int count = 0;
     outerIterationsSubgrids.gotoEnd();
     do {
         Depth T = outerIterationsSubgrids.getSubgrid()->getT();
-
 
 
         // hier: Iterator über Zusammenhangskomp. direkt in subgrid?
@@ -560,6 +554,7 @@ void calcPrewByNodal_NEU(VectorSparseG &prew, VectorSparseG &u, std::list<Depth>
 
 
     for(Depth T:SortierteTiefen){
+
 
         Depth zero_depth(0);
 

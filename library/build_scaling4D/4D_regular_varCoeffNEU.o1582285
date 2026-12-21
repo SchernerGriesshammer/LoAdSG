@@ -1,0 +1,44 @@
+### Starting TaskPrologue of job 1582285 on f0302 at Wed Sep 18 10:45:34 CEST 2024
+#   SLURM_JOB_NODELIST=f[0302,0312,0315,0347]
+#   SLURM_JOB_NUM_NODES=4
+#   SLURM_NTASKS=36
+#   SLURM_NPROCS=36
+#   SLURM_TASKS_PER_NODE=9(x4)
+#   SLURM_JOB_CPUS_PER_NODE=72(x4)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+use 22 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+-100
+178177  178177
+time LS MC: 14.908629
+time LS  const coeff: 2.497217
+duration_setup: 850.776593
+duration_mv LS: 10.961886
+duration_mv Const: 6.019028
+duration_cg: 248.634809
+duration_precond: 106.393738
+duration_total: 1527.793652
+=== JOB_STATISTICS ===
+=== current date     : Wed Sep 18 11:11:12 CEST 2024
+= Job-ID             : 1582285 on fritz
+= Job-Name           : 4D_regular_varCoeffNEU
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build_scaling4D/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build_scaling4D
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 00:25:41
+= Total RAM usage    : 90.9 GiB 
+= Node list          : f[0302,0312,0315,0347]
+= Subm/Elig/Start/End: 2024-09-18T10:45:31 / 2024-09-18T10:45:31 / 2024-09-18T10:45:31 / 2024-09-18T11:11:12
+======================
+=== Quota infos ======
+/usr/bin/shownicerquota.pl: timeout running quota command - quota data will be incomplete.
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

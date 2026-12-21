@@ -1,0 +1,95 @@
+### Starting TaskPrologue of job 1622607 on f1011 at Tue Oct 15 09:29:03 CEST 2024
+#   SLURM_JOB_NODELIST=f[1011-1013,1015]
+#   SLURM_JOB_NUM_NODES=4
+#   SLURM_NTASKS=36
+#   SLURM_NPROCS=36
+#   SLURM_TASKS_PER_NODE=9(x4)
+#   SLURM_JOB_CPUS_PER_NODE=72(x4)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+use 22 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+-100
+9  9
+duration_basis 0.000589
+duration_setup: 0.237721
+duration_cg: 0.004105
+duration_precond: 0.000312
+duration_total: 0.457806
+1 9  0.199877 5.00307  0.0763339 13.1003    0.603629 1.65665  6 0.001
+49  49
+duration_basis 0.001408
+duration_setup: 0.112605
+duration_cg: 0.034986
+duration_precond: 0.000699
+duration_total: 0.281456
+2 49  0.636415 0.314067  0.144205 0.529345    1.08196 0.557905  14 0.001
+209  209
+duration_basis 0.007379
+duration_setup: 0.060412
+duration_cg: 0.088575
+duration_precond: 0.001648
+duration_total: 0.298028
+3 209  0.114546 5.55599  0.0365005 3.95075    0.3638 2.97404  20 0.001
+769  769
+duration_basis 0.033833
+duration_setup: 0.135527
+duration_cg: 1.221467
+duration_precond: 0.008015
+duration_total: 1.630201
+4 769  0.302632 0.378498  0.0734753 0.496773    0.549178 0.662445  28 0.001
+2561  2561
+duration_basis 0.143316
+duration_setup: 1.906422
+duration_cg: 1.687191
+duration_precond: 0.051797
+duration_total: 4.350000
+5 2561  0.1276 2.37172  0.011993 6.1265    0.129038 4.25594  34 0.001
+7937  7937
+duration_basis 0.402807
+duration_setup: 1.121715
+duration_cg: 8.965351
+duration_precond: 0.307967
+duration_total: 12.293104
+6 7937  0.0445265 2.86572  0.0115609 1.03738    0.0882186 1.46271  38 0.001
+23297  23297
+duration_basis 1.641485
+duration_setup: 3.910303
+duration_cg: 19.693058
+duration_precond: 2.398763
+duration_total: 30.250746
+7 23297  0.0281739 1.58042  0.00410332 2.81745    0.0345136 2.55605  40 0.001
+65537  65537
+duration_basis 6.905596
+duration_setup: 12.932800
+duration_cg: 82.233428
+duration_precond: 17.525598
+duration_total: 120.237040
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1622607.0 ON f1011 CANCELLED AT 2024-10-15T09:34:48 ***
+slurmstepd: error: *** JOB 1622607 ON f1011 CANCELLED AT 2024-10-15T09:34:48 ***
+=== JOB_STATISTICS ===
+=== current date     : Tue Oct 15 09:34:52 CEST 2024
+= Job-ID             : 1622607 on fritz
+= Job-Name           : 4D_regular_varCoeffNEU
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build4D_regular/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build4D_regular
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 00:05:48
+= Total RAM usage    : 42.9 GiB 
+= Node list          : f[1011-1013,1015]
+= Subm/Elig/Start/End: 2024-10-15T09:29:00 / 2024-10-15T09:29:00 / 2024-10-15T09:29:00 / 2024-10-15T09:34:48
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.7G   104.9G   209.7G        N/A  30,670      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

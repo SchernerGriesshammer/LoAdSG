@@ -24,7 +24,6 @@ double potenzmethode(int k,AdaptiveSparseGrid& grid, MultiLevelAdaptiveSparseGri
     Preconditioning<Poisson> P(z,stencil);
     IndexDimension centerPoint;
     xold.setValue(centerPoint,1.0);
-    double rho_old=0.0;
     for(int i = 0;  i<k; i++) {
 
 
@@ -43,9 +42,6 @@ double potenzmethode(int k,AdaptiveSparseGrid& grid, MultiLevelAdaptiveSparseGri
         rho_Z = product(xold, xneu);
         rho_N= product(xold,xold);
         rho =rho_Z;
-
-        if(abs(rho-rho_old)<1e-4)break;
-        rho_old=rho;
 
         double sum = 0.0;
         for (unsigned long j = 0; j < grid.getMaximalOccupiedSecondTable(); j++) {
@@ -73,8 +69,6 @@ double potenzmethode_min(int k,AdaptiveSparseGrid& grid, MultiLevelAdaptiveSpars
     Preconditioning<Poisson> P(z,stencil);
     IndexDimension centerPoint;
     xold.setValue(centerPoint,1.0);
-
-    double rho_old=0.0;
     for(int i = 0;  i<k; i++) {
 
 
@@ -95,8 +89,7 @@ double potenzmethode_min(int k,AdaptiveSparseGrid& grid, MultiLevelAdaptiveSpars
         rho_Z = product(xold, xneu);
         rho_N= product(xold,xold);
         rho =rho_Z;
-        if(abs(rho_old-rho)<1e-5)break;
-        rho_old=rho;
+
         double sum = 0.0;
         for (unsigned long j = 0; j < grid.getMaximalOccupiedSecondTable(); j++) {
             sum += xneu.getValue(j)*xneu.getValue(j);
@@ -113,7 +106,6 @@ double potenzmethode_min(int k,AdaptiveSparseGrid& grid, MultiLevelAdaptiveSpars
 double condition(int k, AdaptiveSparseGrid& grid, MultiLevelAdaptiveSparseGrid&mgrid, bool conditioned){
     double lmax = potenzmethode(k,grid,mgrid,conditioned);
     double lmin= potenzmethode_min(k,grid,mgrid,conditioned,lmax);
-    cout << lmax << " " << lmin << endl;
     return lmax/lmin;
 }
 

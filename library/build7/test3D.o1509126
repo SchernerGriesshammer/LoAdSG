@@ -1,0 +1,45 @@
+### Starting TaskPrologue of job 1509126 on f0885 at Wed Jul 24 15:45:29 CEST 2024
+#   SLURM_JOB_NODELIST=f[0885,1256]
+#   SLURM_JOB_NUM_NODES=2
+#   SLURM_NTASKS=18
+#   SLURM_NPROCS=18
+#   SLURM_TASKS_PER_NODE=9(x2)
+#   SLURM_JOB_CPUS_PER_NODE=72(x2)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 3
+use 16 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+1	4	6	7	0	0.000170	5875.432834	2	10|	0.234956	0.067990	0.070185	0.000678	0.000081	0.000892
+2	5	7	31	0	0.000039	4.369932	4	58|	0.120325	0.012702	0.009965	0.001001	0.000165	0.003512
+3	6	8	111	0	0.000010	3.905565	5	256|	0.135790	0.016595	0.011232	0.002190	0.000410	0.012498
+4	7	9	351	0	0.000010	0.959473	6	955|	0.216872	0.041970	0.021674	0.006005	0.001087	0.045589
+5	8	10	1023	0	0.000005	1.951926	6	3178|	0.427126	0.096994	0.021371	0.017738	0.005928	0.128135
+6	9	11	2815	0	0.000003	1.795468	7	9740|	1.130773	0.246200	0.075524	0.047299	0.048293	0.359179
+7	10	12	7423	0	0.000002	1.796464	7	28064|	2.805286	0.479317	0.231596	0.092874	0.144388	0.888689
+8	11	13	18943	0	0.000001	1.356595	7	77093|	9.630091	1.396693	1.201193	0.280188	1.013381	3.232504
+9	12	14	47103	0	0.000001	1.007036	7	203930|	35.812696	4.350502	2.850538	0.844294	3.575019	10.227422
+=== JOB_STATISTICS ===
+=== current date     : Wed Jul 24 15:46:25 CEST 2024
+= Job-ID             : 1509126 on fritz
+= Job-Name           : test3D
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build7/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build7
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 00:00:58
+= Total RAM usage    : 5.2 GiB 
+= Node list          : f[0885,1256]
+= Subm/Elig/Start/End: 2024-07-24T15:45:20 / 2024-07-24T15:45:20 / 2024-07-24T15:45:27 / 2024-07-24T15:46:25
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.6G   104.9G   209.7G        N/A  27,928      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

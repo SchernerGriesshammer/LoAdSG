@@ -1,0 +1,65 @@
+### Starting TaskPrologue of job 1438141 on f0105 at Tue Jul  9 14:49:33 CEST 2024
+#   SLURM_JOB_NODELIST=f[0105-0106,0321,1040,1253-1256]
+#   SLURM_JOB_NUM_NODES=8
+#   SLURM_NTASKS=64
+#   SLURM_NPROCS=64
+#   SLURM_TASKS_PER_NODE=8(x8)
+#   SLURM_JOB_CPUS_PER_NODE=72(x8)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+Dimension 6
+ number of processes for LS 50
+10625
+ --------------------------------------------- 
+duration quadrature on one cell0.055262
+duration integration on one cell 0.001547
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 1.591565
+duration MV AN  2.789876
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+duration MC 85.320964
+duration MV  MC 2.626009
+ l_infty 0.000140 error 0.000103
+ --------------------------------------------- 
+ --------------------------------------------- 
+40193
+ --------------------------------------------- 
+duration quadrature on one cell0.150426
+duration integration on one cell 0.000013
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 5.125225
+duration MV AN  10.438804
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1438141.0 ON f0105 CANCELLED AT 2024-07-09T15:05:45 ***
+slurmstepd: error: *** JOB 1438141 ON f0105 CANCELLED AT 2024-07-09T15:05:45 ***
+=== JOB_STATISTICS ===
+=== current date     : Tue Jul  9 15:05:48 CEST 2024
+= Job-ID             : 1438141 on fritz
+= Job-Name           : test8x8x9_48_6D_c
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 00:16:14
+= Total RAM usage    : 8.7 GiB 
+= Node list          : f[0105-0106,0321,1040,1253-1256]
+= Subm/Elig/Start/End: 2024-07-09T14:32:43 / 2024-07-09T14:32:43 / 2024-07-09T14:49:31 / 2024-07-09T15:05:45
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            7.4G   104.9G   209.7G        N/A  22,069      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

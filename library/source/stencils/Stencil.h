@@ -918,7 +918,7 @@ public:
 
     }
 
-protected:
+protected:;
 
     // integrate (-x+p)*(x-(p-h))
     inline double integral_left(const IndexDimension& center,const IndexDimension& cell, int d) const{
@@ -1306,129 +1306,6 @@ public:
 
 };
 
-
-
-
-/**
- *  Analytical Stencil of \int c*v(x) on a cell
- */
-class ConstantCoefficientMass: public StencilTemplate{
-public:
-    ConstantCoefficientMass(AdaptiveSparseGrid& grid_): StencilTemplate(grid_){};
-
-    double c=1.0;
-
-    inline double localValue(const IndexDimension &center ,const IndexDimension& cell, const MultiDimCompass &mc)const{
-
-
-        double value = 1.0;
-        for(int d=0; d<DimensionSparseGrid; d++) {
-            if (mc.getRichtung(d) == Mitte && cell.getIndex(d) == center.getIndex(d))
-                value *= integral_CenterR(center,cell, d);
-            if (mc.getRichtung(d) == Mitte && !(cell.getIndex(d) == center.getIndex(d)))
-                value *= integral_CenterL(center,cell, d);
-            if (mc.getRichtung(d) == Links && !(cell.getIndex(d) == center.getIndex(d)))
-                value *= integral_left(center,cell, d);
-            if (mc.getRichtung(d) == Rechts && cell.getIndex(d) == center.getIndex(d))
-                value *= integral_right(center,cell, d);
-
-            value = exponent[d]*exponent[d]*value;
-        }
-
-
-
-
-        return value;}
-
-    inline double integration(CellDimension& cell, CellIndexDirection& dirP, CellIndexDirection& dirQ){
-        double value = 1.0;
-
-        for(int d=0; d<DimensionSparseGrid; d++) {
-
-
-            if (dirP.getDirection(d)==dirQ.getDirection(d)){
-                value *= integral_RR(cell, d);
-                value = exponent[d] * exponent[d] * value;
-
-            }
-            else {
-                value *= integral_LR(cell,d);
-                value = exponent[d] * exponent[d] * value;
-            }
-
-        }
-        return c*value;
-
-    }
-
-protected:
-
-    // integrate (-x+p)*(x-(p-h))
-    inline double integral_left(const IndexDimension& center,const IndexDimension& cell, int d) const{
-
-        double p =center.coordinate(d);
-        double h=meshwidth[d];
-        double x = cell.coordinate(d);
-        double val1=-(1.0/3.0)*x*x*x+0.5*(p-h)*x*x+0.5*p*x*x-p*(p-h)*x;
-
-        x = x+h;
-        double val2=-(1.0/3.0)*x*x*x+0.5*(p-h)*x*x+0.5*p*x*x-p*(p-h)*x;
-        return val2-val1;
-    }
-
-    // integrate (-x+(p+h))*(x-p)
-    inline double integral_right(const IndexDimension& center,const IndexDimension& cell, int d) const{
-        double p =center.coordinate(d);
-        double h=meshwidth[d];
-        double x = cell.coordinate(d);
-
-        double val1=-(1.0/3.0)*x*x*x+(1.0/2.0)*p*x*x+(1.0/2.0)*(p+h)*x*x-p*(p+h)*x;
-
-        x = x+h;
-        double val2=-(1.0/3.0)*x*x*x+(1.0/2.0)*p*x*x+(1.0/2.0)*(p+h)*x*x-p*(p+h)*x;
-
-        return val2-val1;
-        //return -(1.0/3.0)*x*x*x+(1.0/2.0)*p*x*x+(1.0/2.0)*(p+h)*x*x-p*(p+h)*x;
-    }
-
-    inline double integral_CenterR(const IndexDimension& center,const IndexDimension& cell, int d) const{
-
-        double p =center.coordinate(d);
-        double h=meshwidth[d];
-        double x = cell.coordinate(d);
-
-
-
-        double val1= (1.0/3.0)*x*x*x-(p+h)*x*x+(p+h)*(p+h)*x;
-
-
-        x = x+h;
-        double val2=  (1.0/3.0)*x*x*x-(p+h)*x*x+(p+h)*(p+h)*x;
-
-        return val2-val1;
-
-    }
-
-    // integrate (x-(p-h))²
-    inline double integral_CenterL(const IndexDimension& center,const IndexDimension& cell, int d) const{
-        double p = center.coordinate(d);
-        double h=meshwidth[d];
-        double x = cell.coordinate(d);
-        double val1=(1.0/3.0)*x*x*x-(p-h)*x*x+(p-h)*(p-h)*x;
-
-
-        x = x+h;
-        double val2=(1.0/3.0)*x*x*x-(p-h)*x*x+(p-h)*(p-h)*x;
-
-
-        return val2-val1;
-
-    }
-
-
-
-
-};
 
 class StencilVariableCoeff{
 public:

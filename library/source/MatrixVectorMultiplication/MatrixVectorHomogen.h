@@ -994,6 +994,9 @@ void MatrixVectorHomogen::caseFunction(VectorSparseG &prew, bool *restrictions, 
 
 
 
+
+
+
    for(int d=0; d < DimensionSparseGrid; d++) {
        if(restrictions[d]==0){
            for (Depth T: *sortedDepths) {
@@ -1002,9 +1005,7 @@ void MatrixVectorHomogen::caseFunction(VectorSparseG &prew, bool *restrictions, 
                Depth T_fine = T;
                T_fine.set(t, d);
 
-
                if(depthList.isIncluded(T_fine)){
-
 
                    u_new = 0.0;
                    u_new.setMultiLevelValues2(P,T);
@@ -1020,7 +1021,7 @@ void MatrixVectorHomogen::caseFunction(VectorSparseG &prew, bool *restrictions, 
 
 
 
-    for (Depth T: *sortedDepths){
+    for (Depth T: *sortedDepths) {
 
          grid->WorkOnHangingNodes = true;
 
@@ -1078,12 +1079,12 @@ void MatrixVectorHomogen::caseFunction(VectorSparseG &prew, bool *restrictions, 
 
        grid->WorkOnHangingNodes=false;
 
+
        if(depthList.isIncluded(Tcoarse))   ConvertToPrewavelet2(z, Ax_neu, Tcoarse);
 
 
 
     }
-
 
 
 

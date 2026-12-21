@@ -1,0 +1,47 @@
+### Starting TaskPrologue of job 1622604 on f1011 at Tue Oct 15 09:21:26 CEST 2024
+#   SLURM_JOB_NODELIST=f[1011-1013,1015]
+#   SLURM_JOB_NUM_NODES=4
+#   SLURM_NTASKS=36
+#   SLURM_NPROCS=36
+#   SLURM_TASKS_PER_NODE=9(x4)
+#   SLURM_JOB_CPUS_PER_NODE=72(x4)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+use 22 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+-100
+178177  178177
+time LS MC: 10.871143
+time LS  const coeff: 2.470293
+duration_basis 0.000789
+duration_setup: 14.828649
+duration_mv LS: 10.335972
+duration_mv Const: 5.891951
+duration_cg: 98.566958
+duration_precond: 91.653523
+duration_total: 187.060335
+=== JOB_STATISTICS ===
+=== current date     : Tue Oct 15 09:24:44 CEST 2024
+= Job-ID             : 1622604 on fritz
+= Job-Name           : 4D_regular_varCoeffNEU
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build4D_regular/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build4D_regular
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 00:03:20
+= Total RAM usage    : 90.8 GiB 
+= Node list          : f[1011-1013,1015]
+= Subm/Elig/Start/End: 2024-10-15T09:21:23 / 2024-10-15T09:21:23 / 2024-10-15T09:21:23 / 2024-10-15T09:24:43
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.7G   104.9G   209.7G        N/A  30,666      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

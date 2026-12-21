@@ -1,0 +1,46 @@
+### Starting TaskPrologue of job 1500479 on f0283 at Fri Jul 19 09:52:56 CEST 2024
+#   SLURM_JOB_NODELIST=f[0283,0357,0359,0363,0374,0383,0465,0467,0469,0471,0473,0478,0484-0486,1101-1133,1135-1150]
+#   SLURM_JOB_NUM_NODES=64
+#   SLURM_NTASKS=576
+#   SLURM_NPROCS=576
+#   SLURM_TASKS_PER_NODE=9(x64)
+#   SLURM_JOB_CPUS_PER_NODE=72(x64)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+use 544 for LocalStiffnessmatrices
+Monte Carlo With grid.getDofs() evalutions
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+level: 1 DOFS :13 Cells: 832time: 0.266469
+level: 2 DOFS :97 Cells: 6208time: 0.060501
+level: 3 DOFS :545 Cells: 34880time: 0.146673
+level: 4 DOFS :2561 Cells: 163904time: 0.988775
+level: 5 DOFS :10625 Cells: 680000time: 10.058084
+level: 6 DOFS :40193 Cells: 2572352time: 166.621622
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1500479.0 ON f0283 CANCELLED AT 2024-07-19T10:03:08 ***
+slurmstepd: error: *** JOB 1500479 ON f0283 CANCELLED AT 2024-07-19T10:03:08 ***
+=== JOB_STATISTICS ===
+=== current date     : Fri Jul 19 10:03:14 CEST 2024
+= Job-ID             : 1500479 on fritz
+= Job-Name           : test
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build7/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build7
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 00:10:15
+= Total RAM usage    : 14.3 GiB 
+= Node list          : f[0283,0357,0374,0467,0469,0473,0478,0486,1103-1104,1106-1107,1111-1112,1114,1119-1120,1122-1123,1127-1129,1131-1132,1136-1137,1139-1141,1145-1147,1149]
+= Subm/Elig/Start/End: 2024-07-19T09:52:52 / 2024-07-19T09:52:52 / 2024-07-19T09:52:53 / 2024-07-19T10:03:08
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            7.5G   104.9G   209.7G        N/A  23,921      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

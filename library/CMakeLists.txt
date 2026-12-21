@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.5)
-project(runConstCoeff)
+project(run)
 
 
 set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -O3 -march=native")
@@ -7,10 +7,10 @@ set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -O3 -march=native")
 
 
 # Include directories
-#include_directories("/local/to35jepo/SGpp/base/src")
+include_directories("../SGpp/base/src")
 
 # Link directories
-#link_directories("/local/to35jepo/SGpp/lib")
+link_directories("../SGpp/lib")
 
 if(MPI_ON)
     find_package(MPI REQUIRED)
@@ -42,7 +42,7 @@ endif (MPI_FOUND)
 if(MAIN_FILE)
     add_executable(${PROJECT_NAME} ${MAIN_FILE})
 else(MAIN_FILE)
-    add_executable(${PROJECT_NAME} "test_dirichlet_regular6D.cpp")
+    add_executable(${PROJECT_NAME} "test_dirichlet_regularHD.cpp")
 endif(MAIN_FILE)
 
 
@@ -63,8 +63,7 @@ endif()
 add_subdirectory(source)
 
 
-#target_link_libraries(${PROJECT_NAME} Source sgppbase)
-target_link_libraries(${PROJECT_NAME} Source)
+target_link_libraries(${PROJECT_NAME} Source sgppbase)
 
 
 # Set the location of the dynamically linked libraries

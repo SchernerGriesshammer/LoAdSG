@@ -28,10 +28,6 @@ public:
 
     bool goon() { return weiter; }
 
-    void begin(){
-        P=A;
-    weiter = true;}
-
     void operator++();
 
     void nextnext();

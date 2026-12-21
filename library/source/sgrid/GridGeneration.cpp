@@ -374,7 +374,6 @@ void addPoints2(AdaptiveSparseGrid& dGrid){
 
 
                                    if (refill(dGrid, I1, I2,T,mapping1[i],mapping2[j])) {
-
                                         changed = true;
 
                                     }

@@ -4,7 +4,14 @@
 
 #include "komponente.h"
 
+ZusammenhangsKomponente::ZusammenhangsKomponente(AdaptiveSparseGrid_Base *grid_, Depth T_) : T(T_) {
 
+    grid = grid_;
+    secondTableLength = grid->getMaximalOccupiedSecondTable();
+    marker = new Marker[secondTableLength];
+    for (unsigned long i = 0; i < secondTableLength; ++i)
+        marker[i] = nicht;
+}
 
 unsigned long ZusammenhangsKomponente::findAnicht(unsigned long iNow, unsigned long &iNow_mapping) {
     SingleDepthHashGrid &depthGrid = grid->getMultiDepthHashGrid()->getGridForDepth(T);
@@ -68,13 +75,4 @@ void ZusammenhangsKomponente::recursiveMarkArbeite(IndexDimension indexNow, unsi
     //max min erneuern -> wichtig: Tiefe ändert sich dadurch nicht
     maxIndex = IndexDimension::Maximum(maxIndex, indexNow);
     minIndex = IndexDimension::Minimum(minIndex, indexNow);
-}
-
-ZusammenhangsKomponente::ZusammenhangsKomponente(AdaptiveSparseGrid_Base *grid_, Depth T_) : T(T_) {
-
-    grid = grid_;
-    secondTableLength = grid->getMaximalOccupiedSecondTable();
-    marker = new Marker[secondTableLength];
-    for (unsigned long i = 0; i < secondTableLength; ++i)
-        marker[i] = nicht;
 };

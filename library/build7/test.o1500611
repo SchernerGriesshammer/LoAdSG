@@ -1,0 +1,46 @@
+### Starting TaskPrologue of job 1500611 on f0366 at Fri Jul 19 11:32:06 CEST 2024
+#   SLURM_JOB_NODELIST=f0366
+#   SLURM_JOB_NUM_NODES=1
+#   SLURM_NTASKS=8
+#   SLURM_NPROCS=8
+#   SLURM_TASKS_PER_NODE=8
+#   SLURM_JOB_CPUS_PER_NODE=72
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+use 7 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+level: 1 DOFS :13 Cells: 832 time: 0.001938 Depths: 7
+level: 2 DOFS :97 Cells: 6208 time: 0.000646 Depths: 28
+level: 3 DOFS :545 Cells: 34880 time: 0.000396 Depths: 84
+level: 4 DOFS :2561 Cells: 163904 time: 0.000970 Depths: 210
+level: 5 DOFS :10625 Cells: 680000 time: 0.005658 Depths: 462
+level: 6 DOFS :40193 Cells: 2572352 time: 0.019031 Depths: 924
+level: 7 DOFS :141569 Cells: 9060416 time: 0.067731 Depths: 1716
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1500611.0 ON f0366 CANCELLED AT 2024-07-19T11:32:41 ***
+slurmstepd: error: *** JOB 1500611 ON f0366 CANCELLED AT 2024-07-19T11:32:41 ***
+=== JOB_STATISTICS ===
+=== current date     : Fri Jul 19 11:32:44 CEST 2024
+= Job-ID             : 1500611 on fritz
+= Job-Name           : test
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build7/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build7
+= Queue/Partition    : singlenode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 00:00:38
+= Total RAM usage    : 2.2 GiB 
+= Node list          : f0366
+= Subm/Elig/Start/End: 2024-07-19T11:32:03 / 2024-07-19T11:32:03 / 2024-07-19T11:32:03 / 2024-07-19T11:32:41
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.6G   104.9G   209.7G        N/A  27,905      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

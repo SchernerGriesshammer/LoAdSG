@@ -1,0 +1,73 @@
+### Starting TaskPrologue of job 1653348 on f0332 at Fri Nov  8 11:00:47 CET 2024
+#   SLURM_JOB_NODELIST=f[0332,0342,0368,0370,0380,0385,0411-0416,0421-0424,0469,0472-0473,0772-0773,0787-0788,0865-0866,0869,0872,0874,1234,1241]
+#   SLURM_JOB_NUM_NODES=30
+#   SLURM_NTASKS=270
+#   SLURM_NPROCS=270
+#   SLURM_TASKS_PER_NODE=9(x30)
+#   SLURM_JOB_CPUS_PER_NODE=72(x30)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+ adaptive grid,constant coefficient, solve: -lap u + u = f 
+1
+number of mpi_tasks 270
+number of omp_threads 8
+use 238 for LocalStiffnessmatrices 
+use 32 for MV 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+time setup 1:0.835753
+time prew:14.086895
+time setup2:55.929800
+time cg:36.212257
+time calcNodal:2.195220
+time Linfty0.000158
+time L2:25.432539
+time H1:26.092274
+5 10625  0.254829 3.9242  0.0459067 21.7833    0.41134 2.43108  18 0.1
+time setup 1:2.296891
+time prew:169.960916
+time setup2:534.398139
+time cg:193.186103
+time calcNodal:6.754395
+time Linfty0.000403
+time L2:181.363280
+time H1:208.335832
+6 40193  0.153544 1.65965  0.00864994 5.30717    0.109329 3.76239  20 0.1
+time setup 1:10.844315
+time prew:1526.229786
+time setup2:4742.845162
+time cg:962.805306
+time calcNodal:27.341237
+time Linfty0.000984
+time L2:1525.083507
+time H1:1647.506889
+7 141569  0.0612775 2.50571  0.00813748 1.06298    0.074477 1.46796  20 0.1
+time setup 1:56.136352
+time prew:13406.882604
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1653348.0 ON f0332 CANCELLED AT 2024-11-08T23:01:11 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 1653348 ON f0332 CANCELLED AT 2024-11-08T23:01:11 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Fri Nov  8 23:01:18 CET 2024
+= Job-ID             : 1653348 on fritz
+= Job-Name           : 6D_regular_varCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build6D_regular/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build6D_regular
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 12:00:26
+= Total RAM usage    : 2692.6 GiB 
+= Node list          : f[0332,0342,0368,0370,0380,0385,0411-0416,0421-0424,0469,0472-0473,0772-0773,0787-0788,0865-0866,0869,0872,0874,1234,1241]
+= Subm/Elig/Start/End: 2024-11-08T10:25:21 / 2024-11-08T10:25:21 / 2024-11-08T11:00:45 / 2024-11-08T23:01:11
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.8G   104.9G   209.7G        N/A  31,993      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

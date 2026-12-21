@@ -1,0 +1,300 @@
+### Starting TaskPrologue of job 1495004 on f0401 at Tue Jul 16 13:57:08 CEST 2024
+#   SLURM_JOB_NODELIST=f[0401,0403-0417,0419-0464,0919-0920]
+#   SLURM_JOB_NUM_NODES=64
+#   SLURM_NTASKS=576
+#   SLURM_NPROCS=576
+#   SLURM_TASKS_PER_NODE=9(x64)
+#   SLURM_JOB_CPUS_PER_NODE=72(x64)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+use 544 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+1	7	12	13	0	0.403898	2.475874	3	19|	1.277065	0.920910	0.234733	0.023632	0.012772	0.091283
+2	8	13	97	0	0.283822	1.423068	6	196|	0.733100	0.314389	0.080282	0.040451	0.024576	0.264156
+3	9	14	545	0	0.107563	2.638647	11	1456|	3.305209	1.292552	0.238315	0.109971	0.050238	1.357444
+4	10	15	2561	0	0.040265	2.671361	15	8722|	16.865785	6.196144	1.988504	0.433942	0.182219	6.671769
+5	11	16	10625	0	0.015327	2.627110	18	44758|	113.586480	46.131359	12.869586	1.777321	1.580483	35.651982
+6	12	17	40193	0	0.005678	2.699448	21	204204|	909.661920	342.607279	217.346060	8.336336	13.302779	194.742503
+7	13	18	141569	0	0.002129	2.667410	23	849180|	7136.687404	2879.937827	2003.675887	34.220494	116.211840	938.567383
+ resize of second table needed! not implemented! 
+run: /home/hpc/iwia/iwia044h/library_bench/source/sgrid/multilevelSparseGrid.cpp:148: long unsigned int MultiLevelAdaptiveSparseGrid::getFreeSpaceNumberInSecondTable(): Assertion `false' failed.
+[f0442:2742259] *** Process received signal ***
+[f0442:2742259] Signal: Aborted (6)
+[f0442:2742259] Signal code:  (-6)
+[f0442:2742259] [ 0] /usr/lib64/libpthread.so.0(+0x12d20)[0x14db16025d20]
+[f0442:2742259] [ 1] /usr/lib64/libc.so.6(gsignal+0x10f)[0x14db14db152f]
+[f0442:2742259] [ 2] /usr/lib64/libc.so.6(abort+0x127)[0x14db14d84e65]
+[f0442:2742259] [ 3] /usr/lib64/libc.so.6(+0x21d39)[0x14db14d84d39]
+[f0442:2742259] [ 4] /usr/lib64/libc.so.6(+0x46e86)[0x14db14da9e86]
+[f0442:2742259] [ 5] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4566a1]
+[f0442:2742259] [ 6] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457237]
+[f0442:2742259] [ 7] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457560]
+[f0442:2742259] [ 8] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x406223]
+[f0442:2742259] [ 9] /usr/lib64/libc.so.6(__libc_start_main+0xe5)[0x14db14d9d7e5]
+[f0442:2742259] [10] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4097ae]
+[f0442:2742259] *** End of error message ***
+ resize of second table needed! not implemented! 
+run: /home/hpc/iwia/iwia044h/library_bench/source/sgrid/multilevelSparseGrid.cpp:148: long unsigned int MultiLevelAdaptiveSparseGrid::getFreeSpaceNumberInSecondTable(): Assertion `false' failed.
+[f0438:2589722] *** Process received signal ***
+[f0438:2589722] Signal: Aborted (6)
+[f0438:2589722] Signal code:  (-6)
+[f0438:2589722] [ 0] /usr/lib64/libpthread.so.0(+0x12d20)[0x14ed627ebd20]
+[f0438:2589722] [ 1] /usr/lib64/libc.so.6(gsignal+0x10f)[0x14ed6157752f]
+[f0438:2589722] [ 2] /usr/lib64/libc.so.6(abort+0x127)[0x14ed6154ae65]
+[f0438:2589722] [ 3] /usr/lib64/libc.so.6(+0x21d39)[0x14ed6154ad39]
+[f0438:2589722] [ 4] /usr/lib64/libc.so.6(+0x46e86)[0x14ed6156fe86]
+[f0438:2589722] [ 5] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4566a1]
+[f0438:2589722] [ 6] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457237]
+[f0438:2589722] [ 7] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457560]
+[f0438:2589722] [ 8] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x406223]
+[f0438:2589722] [ 9] /usr/lib64/libc.so.6(__libc_start_main+0xe5)[0x14ed615637e5]
+[f0438:2589722] [10] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4097ae]
+[f0438:2589722] *** End of error message ***
+ resize of second table needed! not implemented! 
+ resize of second table needed! not implemented! 
+ resize of second table needed! not implemented! 
+ resize of second table needed! not implemented! 
+run: /home/hpc/iwia/iwia044h/library_bench/source/sgrid/multilevelSparseGrid.cpp:148: long unsigned int MultiLevelAdaptiveSparseGrid::getFreeSpaceNumberInSecondTable(): Assertion `false' failed.
+[f0407:2966297] *** Process received signal ***
+[f0407:2966297] Signal: Aborted (6)
+[f0407:2966297] Signal code:  (-6)
+[f0407:2966297] [ 0] /usr/lib64/libpthread.so.0(+0x12d20)[0x14abe9b56d20]
+[f0407:2966297] [ 1] /usr/lib64/libc.so.6(gsignal+0x10f)[0x14abe88e252f]
+[f0407:2966297] [ 2] /usr/lib64/libc.so.6(abort+0x127)[0x14abe88b5e65]
+[f0407:2966297] [ 3] /usr/lib64/libc.so.6(+0x21d39)[0x14abe88b5d39]
+[f0407:2966297] [ 4] /usr/lib64/libc.so.6(+0x46e86)[0x14abe88dae86]
+[f0407:2966297] [ 5] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4566a1]
+[f0407:2966297] [ 6] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457237]
+[f0407:2966297] [ 7] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457560]
+[f0407:2966297] [ 8] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x406223]
+[f0407:2966297] [ 9] /usr/lib64/libc.so.6(__libc_start_main+0xe5)[0x14abe88ce7e5]
+[f0407:2966297] [10] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4097ae]
+[f0407:2966297] *** End of error message ***
+run: /home/hpc/iwia/iwia044h/library_bench/source/sgrid/multilevelSparseGrid.cpp:148: long unsigned int MultiLevelAdaptiveSparseGrid::getFreeSpaceNumberInSecondTable(): Assertion `false' failed.
+[f0416:3046217] *** Process received signal ***
+[f0416:3046217] Signal: Aborted (6)
+[f0416:3046217] Signal code:  (-6)
+[f0416:3046217] [ 0] /usr/lib64/libpthread.so.0(+0x12d20)[0x14efe9f58d20]
+[f0416:3046217] [ 1] /usr/lib64/libc.so.6(gsignal+0x10f)[0x14efe8ce452f]
+[f0416:3046217] [ 2] /usr/lib64/libc.so.6(abort+0x127)[0x14efe8cb7e65]
+[f0416:3046217] [ 3] /usr/lib64/libc.so.6(+0x21d39)[0x14efe8cb7d39]
+[f0416:3046217] [ 4] /usr/lib64/libc.so.6(+0x46e86)[0x14efe8cdce86]
+[f0416:3046217] [ 5] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4566a1]
+[f0416:3046217] [ 6] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457237]
+[f0416:3046217] [ 7] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457560]
+[f0416:3046217] [ 8] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x406223]
+[f0416:3046217] [ 9] /usr/lib64/libc.so.6(__libc_start_main+0xe5)[0x14efe8cd07e5]
+[f0416:3046217] [10] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4097ae]
+[f0416:3046217] *** End of error message ***
+run: /home/hpc/iwia/iwia044h/library_bench/source/sgrid/multilevelSparseGrid.cpp:148: long unsigned int MultiLevelAdaptiveSparseGrid::getFreeSpaceNumberInSecondTable(): Assertion `false' failed.
+[f0446:2688667] *** Process received signal ***
+[f0446:2688667] Signal: Aborted (6)
+[f0446:2688667] Signal code:  (-6)
+run: /home/hpc/iwia/iwia044h/library_bench/source/sgrid/multilevelSparseGrid.cpp:148: long unsigned int MultiLevelAdaptiveSparseGrid::getFreeSpaceNumberInSecondTable(): Assertion `false' failed.
+[f0920:2691025] *** Process received signal ***
+[f0920:2691025] Signal: Aborted (6)
+[f0920:2691025] Signal code:  (-6)
+[f0920:2691025] [ 0] /usr/lib64/libpthread.so.0(+0x12d20)[0x14dae664fd20]
+[f0920:2691025] [ 1] /usr/lib64/libc.so.6(gsignal+0x10f)[0x14dae53db52f]
+[f0920:2691025] [ 2] /usr/lib64/libc.so.6(abort+0x127)[0x14dae53aee65]
+[f0920:2691025] [ 3] /usr/lib64/libc.so.6(+0x21d39)[0x14dae53aed39]
+[f0446:2688667] [ 0] /usr/lib64/libpthread.so.0(+0x12d20)[0x152e9ab00d20]
+[f0446:2688667] [ 1] /usr/lib64/libc.so.6(gsignal+0x10f)[0x152e9988c52f]
+[f0446:2688667] [ 2] /usr/lib64/libc.so.6(abort+0x127)[0x152e9985fe65]
+[f0446:2688667] [ 3] /usr/lib64/libc.so.6(+0x21d39)[0x152e9985fd39]
+[f0446:2688667] [ 4] /usr/lib64/libc.so.6(+0x46e86)[0x152e99884e86]
+[f0446:2688667] [ 5] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4566a1]
+[f0446:2688667] [ 6] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457237]
+[f0446:2688667] [ 7] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457560]
+[f0446:2688667] [ 8] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x406223]
+[f0446:2688667] [ 9] /usr/lib64/libc.so.6(__libc_start_main+0xe5)[0x152e998787e5]
+[f0446:2688667] [10] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4097ae]
+[f0446:2688667] *** End of error message ***
+[f0920:2691025] [ 4] /usr/lib64/libc.so.6(+0x46e86)[0x14dae53d3e86]
+[f0920:2691025] [ 5] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4566a1]
+[f0920:2691025] [ 6] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457237]
+[f0920:2691025] [ 7] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457560]
+[f0920:2691025] [ 8] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x406223]
+[f0920:2691025] [ 9] /usr/lib64/libc.so.6(__libc_start_main+0xe5)[0x14dae53c77e5]
+[f0920:2691025] [10] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4097ae]
+[f0920:2691025] *** End of error message ***
+srun: error: f0442: task 351: Aborted (core dumped)
+srun: Terminating StepId=1495004.0
+ resize of second table needed! not implemented! 
+run: /home/hpc/iwia/iwia044h/library_bench/source/sgrid/multilevelSparseGrid.cpp:148: long unsigned int MultiLevelAdaptiveSparseGrid::getFreeSpaceNumberInSecondTable(): Assertion `false' failed.
+[f0920:2691019] *** Process received signal ***
+[f0920:2691019] Signal: Aborted (6)
+[f0920:2691019] Signal code:  (-6)
+[f0920:2691019] [ 0] /usr/lib64/libpthread.so.0(+0x12d20)[0x146a05441d20]
+[f0920:2691019] [ 1] /usr/lib64/libc.so.6(gsignal+0x10f)[0x146a041cd52f]
+[f0920:2691019] [ 2] /usr/lib64/libc.so.6(abort+0x127)[0x146a041a0e65]
+[f0920:2691019] [ 3] /usr/lib64/libc.so.6(+0x21d39)[0x146a041a0d39]
+[f0920:2691019] [ 4] /usr/lib64/libc.so.6(+0x46e86)[0x146a041c5e86]
+[f0920:2691019] [ 5] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4566a1]
+[f0920:2691019] [ 6] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457237]
+[f0920:2691019] [ 7] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x457560]
+[f0920:2691019] [ 8] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x406223]
+[f0920:2691019] [ 9] /usr/lib64/libc.so.6(__libc_start_main+0xe5)[0x146a041b97e5]
+[f0920:2691019] [10] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4097ae]
+[f0920:2691019] *** End of error message ***
+slurmstepd: error: *** STEP 1495004.0 ON f0401 CANCELLED AT 2024-07-16T16:15:08 ***
+srun: error: f0438: task 323: Aborted (core dumped)
+srun: error: f0407: tasks 46-47,53: Terminated
+srun: error: f0407: task 52: Aborted (core dumped)
+srun: error: f0920: tasks 568,574: Aborted (core dumped)
+srun: error: f0446: tasks 387-388,394: Terminated
+srun: error: f0446: task 395: Aborted (core dumped)
+srun: error: f0416: tasks 126,130: Terminated
+srun: error: f0416: task 129: Aborted (core dumped)
+srun: error: f0442: tasks 352,356: Terminated
+srun: error: f0414: tasks 108-110,115: Terminated
+srun: error: f0420: tasks 154-156,159-161: Terminated
+srun: error: f0406: tasks 36-37,43-44: Terminated
+srun: error: f0430: tasks 246-251: Terminated
+srun: error: f0431: tasks 252-253,257-260: Terminated
+srun: error: f0451: tasks 432-433,435-436,438,440: Terminated
+srun: error: f0412: tasks 90,95-97: Terminated
+srun: error: f0458: tasks 495,497-503: Terminated
+srun: error: f0454: tasks 459-461,464,466-467: Terminated
+srun: error: f0408: tasks 56-57,61-62: Terminated
+srun: error: f0432: tasks 261-263,266-269: Terminated
+srun: error: f0447: tasks 396,398,401-404: Terminated
+srun: error: f0460: tasks 513-514,516-521: Terminated
+srun: error: f0422: tasks 171-172,176-179: Terminated
+srun: error: f0462: tasks 531-532,534,536-539: Terminated
+srun: error: f0448: tasks 405-406,408,410,412-413: Terminated
+srun: error: f0404: tasks 18,25: Terminated
+srun: error: f0464: tasks 549-556: Terminated
+srun: error: f0463: tasks 540-543,545-548: Terminated
+srun: error: f0417: tasks 137-140,142-143: Terminated
+srun: error: f0410: tasks 72-73,75-78,80: Terminated
+srun: error: f0444: tasks 369-371,373-374,376-377: Terminated
+srun: error: f0453: tasks 450-451,453-458: Terminated
+srun: error: f0433: tasks 270-273,276-278: Terminated
+srun: error: f0419: tasks 144-151: Terminated
+srun: error: f0436: tasks 297-300,302-303,305: Terminated
+srun: error: f0409: tasks 63-65,70-71: Terminated
+srun: error: f0405: tasks 27,30,32-34: Terminated
+srun: error: f0426: tasks 207-212,214-215: Terminated
+srun: error: f0457: tasks 486-487,490-494: Terminated
+srun: error: f0452: tasks 442-449: Terminated
+srun: error: f0428: tasks 225-228,231-233: Terminated
+srun: error: f0441: tasks 342-347,349-350: Terminated
+srun: error: f0427: tasks 216-220,222-224: Terminated
+srun: error: f0461: tasks 522-525,527,529-530: Terminated
+srun: error: f0919: tasks 558-559,561-566: Terminated
+srun: error: f0456: tasks 477-480,482-485: Terminated
+srun: error: f0445: tasks 378-380,382-386: Terminated
+srun: error: f0437: tasks 306-309,311-314: Terminated
+srun: error: f0413: tasks 99-100,102-107: Terminated
+srun: error: f0435: tasks 288-291,293-296: Terminated
+srun: error: f0452: task 441: Terminated
+srun: error: f0453: task 452: Terminated
+srun: error: f0415: tasks 117-118,120-125: Terminated
+srun: error: f0443: tasks 360-363,365-368: Terminated
+srun: error: f0464: task 557: Terminated
+srun: error: f0429: tasks 234,236-237,240-242: Terminated
+srun: error: f0421: tasks 162-165,167-170: Terminated
+srun: error: f0427: task 221: Terminated
+srun: error: f0411: tasks 81-84,86-89: Terminated
+srun: error: f0445: task 381: Terminated
+srun: error: f0434: tasks 279-287: Terminated
+srun: error: f0455: tasks 468-471,473-476: Terminated
+srun: error: f0439: tasks 324-327,331-332: Terminated
+srun: error: f0423: tasks 180-183,185-188: Terminated
+srun: error: f0419: task 152: Terminated
+srun: error: f0450: tasks 423-426,428-431: Terminated
+srun: error: f0919: task 560: Terminated
+srun: error: f0403: tasks 10-12,14-17: Terminated
+srun: error: f0424: tasks 189-192,194-197: Terminated
+srun: error: f0459: tasks 504-505,509-512: Terminated
+srun: error: f0441: task 348: Terminated
+srun: error: f0415: task 119: Terminated
+srun: error: f0413: task 101: Terminated
+srun: error: f0425: tasks 198-203,205-206: Terminated
+srun: error: f0440: tasks 333-336,338-341: Terminated
+srun: error: f0456: task 481: Terminated
+srun: error: f0435: task 292: Terminated
+srun: error: f0449: tasks 414-422: Terminated
+srun: error: f0407: tasks 45,48-51: Terminated
+srun: error: f0411: task 85: Terminated
+srun: error: f0401: tasks 0-4,6-8: Terminated
+srun: error: f0455: task 472: Terminated
+srun: error: f0438: tasks 315-318,320,322: Terminated
+srun: error: f0423: task 184: Terminated
+srun: error: f0458: task 496: Terminated
+srun: error: f0460: task 515: Terminated
+srun: error: f0426: task 213: Terminated
+srun: error: f0424: task 193: Terminated
+srun: error: f0437: task 310: Terminated
+srun: error: f0463: task 544: Terminated
+srun: error: f0920: tasks 567,569-570,572-573,575: Terminated
+srun: error: f0425: task 204: Terminated
+srun: error: f0446: tasks 389-393: Terminated
+srun: error: f0416: tasks 127-128,131-134: Terminated
+srun: error: f0443: task 364: Terminated
+srun: error: f0442: tasks 353-354,357-359: Terminated
+srun: error: f0920: task 571: Terminated
+srun: error: f0420: tasks 153,157-158: Terminated
+srun: error: f0430: tasks 243-245: Terminated
+srun: error: f0451: tasks 434,437,439: Terminated
+srun: error: f0440: task 337: Terminated
+srun: error: f0447: tasks 397,399-400: Terminated
+srun: error: f0408: tasks 54-55,58-60: Terminated
+srun: error: f0414: tasks 111,113-114,116: Terminated
+srun: error: f0454: tasks 462-463,465: Terminated
+srun: error: f0444: tasks 372,375: Terminated
+srun: error: f0401: task 5: Terminated
+srun: error: f0410: tasks 74,79: Terminated
+srun: error: f0414: task 112: Terminated
+srun: error: f0448: tasks 407,409,411: Terminated
+srun: error: f0422: tasks 173-175: Terminated
+srun: error: f0405: tasks 28-29,31,35: Terminated
+srun: error: f0431: tasks 254-256: Terminated
+srun: error: f0450: task 427: Terminated
+srun: error: f0421: task 166: Terminated
+srun: error: f0412: tasks 91-94,98: Terminated
+srun: error: f0433: tasks 274-275: Terminated
+srun: error: f0409: tasks 66-69: Terminated
+srun: error: f0457: tasks 488-489: Terminated
+srun: error: f0417: tasks 135-136,141: Terminated
+srun: error: f0406: tasks 38-42: Terminated
+srun: error: f0428: tasks 229-230: Terminated
+srun: error: f0432: tasks 264-265: Terminated
+srun: error: f0429: tasks 235,238-239: Terminated
+srun: error: f0404: tasks 19-24,26: Terminated
+srun: error: f0439: tasks 329-330: Terminated
+srun: error: f0436: tasks 301,304: Terminated
+srun: error: f0462: tasks 533,535: Terminated
+srun: error: f0403: tasks 9,13: Terminated
+srun: error: f0442: task 355: Terminated
+srun: error: f0459: tasks 506-508: Terminated
+srun: error: f0461: tasks 526,528: Terminated
+srun: error: f0439: task 328: Terminated
+srun: error: f0438: tasks 319,321: Terminated
+srun: Force Terminated StepId=1495004.0
+=== JOB_STATISTICS ===
+=== current date     : Tue Jul 16 16:15:24 CEST 2024
+= Job-ID             : 1495004 on fritz
+= Job-Name           : test
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 02:18:03
+= Total RAM usage    : 36.5 GiB 
+= Node list          : f[0401,0405-0406,0408-0409,0411,0417,0420,0423,0425-0427,0429,0431,0438-0441,0443-0445,0447-0450,0452,0454,0456,0458,0461-0462,0464,0920]
+= Subm/Elig/Start/End: 2024-07-16T13:57:00 / 2024-07-16T13:57:00 / 2024-07-16T13:57:05 / 2024-07-16T16:15:08
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            7.5G   104.9G   209.7G        N/A  23,832      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

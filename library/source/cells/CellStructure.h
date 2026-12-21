@@ -59,12 +59,10 @@ public:
         }
         return  true;
     }
-    std::unordered_multimap<unsigned long,SingleDepthHashCellStructure>* getMap(){return &_map;};
+
 
     SingleDepthHashCellStructure& getGridForDepth(const Depth &D);
     vector<SingleDepthHashCellStructure*> getAllCells();
-
-    int countCells();
 
 
     unsigned long hash(Depth D);

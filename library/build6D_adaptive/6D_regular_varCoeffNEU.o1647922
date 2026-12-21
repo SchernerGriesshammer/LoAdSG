@@ -1,0 +1,78 @@
+### Starting TaskPrologue of job 1647922 on f0467 at Tue Nov  5 13:26:17 CET 2024
+#   SLURM_JOB_NODELIST=f[0467,0475-0477,0488,0746,0751,0759-0760,0783,0865-0866,0871,0879,0881,0928,0947,0958,0963-0964]
+#   SLURM_JOB_NUM_NODES=20
+#   SLURM_NTASKS=180
+#   SLURM_NPROCS=180
+#   SLURM_TASKS_PER_NODE=9(x20)
+#   SLURM_JOB_CPUS_PER_NODE=72(x20)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+ adaptive grid,constant coefficient, solve: -lap u + u = f 
+1
+number of mpi_tasks 180
+number of omp_threads 8
+use 148 for LocalStiffnessmatrices 
+use 32 for MV 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+5 10625  0.254825 3.92426  0.0459067 21.7833    0.41134 2.43108  28 0.01
+6 26213  0.115692 2.20261  0.00874693 5.24833    0.0957077 4.29788  24 0.001
+7 86729  0.0566327 2.04285  0.00975715 0.896463    0.0906246 1.05609  31 0.0001
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+srun: error: f0865: task 91: Out Of Memory
+srun: Terminating StepId=1647922.0
+slurmstepd: error: *** STEP 1647922.0 ON f0467 CANCELLED AT 2024-11-05T22:13:21 ***
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+slurmstepd: error: Detected 1 oom_kill event in StepId=1647922.0. Some of the step tasks have been OOM Killed.
+srun: error: f0477: tasks 27-28,34: Terminated
+srun: error: f0467: tasks 0-3,6-7: Terminated
+srun: error: f0928: tasks 135-138,142-143: Terminated
+srun: error: f0475: tasks 11-12,17: Terminated
+srun: error: f0476: tasks 18,23-26: Terminated
+srun: error: f0475: tasks 9-10,13-14,16: Terminated
+srun: error: f0467: tasks 5,8: Terminated
+srun: error: f0477: tasks 30,32,35: Terminated
+srun: error: f0476: tasks 19,21: Terminated
+srun: error: f0475: task 15: Terminated
+srun: error: f0467: task 4: Terminated
+srun: error: f0928: tasks 139-141: Terminated
+srun: error: f0477: tasks 29,31,33: Terminated
+srun: error: f0476: task 20: Terminated
+srun: error: f0476: task 22: Terminated
+srun: Force Terminated StepId=1647922.0
+=== JOB_STATISTICS ===
+=== current date     : Tue Nov  5 22:13:23 CET 2024
+= Job-ID             : 1647922 on fritz
+= Job-Name           : 6D_regular_varCoeffNEU
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build6D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build6D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 08:47:07
+= Total RAM usage    : 3484.8 GiB 
+= Node list          : f[0467,0475-0477,0488,0746,0751,0759-0760,0783,0865-0866,0871,0879,0881,0928,0947,0958,0963-0964]
+= Subm/Elig/Start/End: 2024-11-05T13:26:11 / 2024-11-05T13:26:11 / 2024-11-05T13:26:15 / 2024-11-05T22:13:22
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.8G   104.9G   209.7G        N/A  31,977      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

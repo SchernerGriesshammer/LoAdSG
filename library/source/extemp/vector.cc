@@ -338,17 +338,15 @@ void VectorSparseG::PrintDoubleTwoD(int level) {
     for (int i = 0; i < N; ++i) {
         for (int j = 0; j < N; ++j) {
             if (sparseGrid->occupied(indexOfData, I)) {
-                if(sparseGrid->getActiveTable()[indexOfData]){
-                    double c = dataTableVector[indexOfData];
-                    std::cout << c << "  ";
-                }else{
-                    cout << "   ";
-                }
-	        }
-	        else {
+                // cout << " " << (int)dataTable[indexOfData * numberOfData + number] << " ";
+                //     cout << " " << indexOfData << " ";
+                double c = dataTableVector[indexOfData];
+                std::cout << c << "  ";
+	   }
+	   else {
 //	      cout << " - ";
 	      cout << "   ";	      
-	        }
+	   }
 	   I = I.nextRight(0,level);
        }
         cout << endl;

@@ -1,0 +1,104 @@
+### Starting TaskPrologue of job 1438865 on f0423 at Wed Jul 10 10:05:16 CEST 2024
+#   SLURM_JOB_NODELIST=f[0423,0425-0427,0462,0521,0555,0760,0819,1148,1152-1153,1156,1256]
+#   SLURM_JOB_NUM_NODES=14
+#   SLURM_NTASKS=504
+#   SLURM_NPROCS=504
+#   SLURM_TASKS_PER_NODE=36(x14)
+#   SLURM_JOB_CPUS_PER_NODE=72(x14)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+Dimension 6
+ number of processes for LS 500
+545
+ --------------------------------------------- 
+duration quadrature on one cell0.010152
+duration integration on one cell 0.000886
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 0.228495
+duration MV AN  0.543879
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+ number of depths 84
+duration MC 0.396883
+localStiffnessMatrices_MC.getTime 0.344198
+duration MV  MC 0.304549
+ l_infty 0.000402 error 0.000344
+ --------------------------------------------- 
+ --------------------------------------------- 
+2561
+ --------------------------------------------- 
+duration quadrature on one cell0.007763
+duration integration on one cell 0.000033
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 0.220143
+duration MV AN  1.447506
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+ number of depths 210
+duration MC 7.847070
+localStiffnessMatrices_MC.getTime 7.623256
+duration MV  MC 1.110317
+ l_infty 0.000234 error 0.000200
+ --------------------------------------------- 
+ --------------------------------------------- 
+10625
+ --------------------------------------------- 
+duration quadrature on one cell0.042477
+duration integration on one cell 0.000019
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 0.650945
+duration MV AN  5.982278
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+ number of depths 462
+duration MC 178.093480
+localStiffnessMatrices_MC.getTime 177.333601
+duration MV  MC 5.731124
+ l_infty 0.000140 error 0.000103
+ --------------------------------------------- 
+ --------------------------------------------- 
+40193
+ --------------------------------------------- 
+duration quadrature on one cell0.244474
+duration integration on one cell 0.000027
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 2.421426
+duration MV AN  35.880213
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+ number of depths 924
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1438865.0 ON f0423 CANCELLED AT 2024-07-10T10:22:20 ***
+slurmstepd: error: *** JOB 1438865 ON f0423 CANCELLED AT 2024-07-10T10:22:20 ***
+=== JOB_STATISTICS ===
+=== current date     : Wed Jul 10 10:22:26 CEST 2024
+= Job-ID             : 1438865 on fritz
+= Job-Name           : test14x36x2_500_6D
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build_N14/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build_N14
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 00:17:06
+= Total RAM usage    : 32.7 GiB 
+= Node list          : f0423
+= Subm/Elig/Start/End: 2024-07-10T09:48:57 / 2024-07-10T09:48:57 / 2024-07-10T10:05:13 / 2024-07-10T10:22:19
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            7.4G   104.9G   209.7G        N/A  22,464      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

@@ -1,0 +1,75 @@
+### Starting TaskPrologue of job 1494982 on f1101 at Tue Jul 16 13:33:17 CEST 2024
+#   SLURM_JOB_NODELIST=f[1101-1108,1112,1115,1117-1119,1124-1127,1132,1135-1138,1140-1145,1147,1152-1154]
+#   SLURM_JOB_NUM_NODES=32
+#   SLURM_NTASKS=576
+#   SLURM_NPROCS=576
+#   SLURM_TASKS_PER_NODE=18(x32)
+#   SLURM_JOB_CPUS_PER_NODE=72(x32)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+use 544 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+ var_coeff
+ Poisson 
+ duration LS = 0.273624
+ helmHoltz
+0.132500
+0.157311
+1	7	12	13	0	0.403898	2.475874	3	19|	1.642418	1.283173	0.273624	0.018277	0.012159	0.062280
+ var_coeff
+ Poisson 
+ duration LS = 0.054653
+ helmHoltz
+0.402564
+0.208792
+2	8	13	97	0	0.283822	1.423068	6	196|	0.620750	0.265382	0.054653	0.045058	0.022709	0.227523
+ var_coeff
+ Poisson 
+ duration LS = 0.209218
+ helmHoltz
+0.806954
+0.237644
+3	9	14	545	0	0.107563	2.638647	11	1456|	3.232206	1.075645	0.209218	0.130133	0.066514	1.548849
+ var_coeff
+ Poisson 
+ duration LS = 2.361207
+ helmHoltz
+1.652859
+0.251964
+4	10	15	2561	0	0.040265	2.671361	15	8722|	17.983448	5.913579	2.361207	0.472754	0.312225	7.583722
+ var_coeff
+ Poisson 
+ duration LS = 21.838393
+ helmHoltz
+3.355812
+0.258475
+5	11	16	10625	0	0.015327	2.627110	18	44758|	132.880262	50.098606	21.838393	2.070935	2.796171	40.233075
+ var_coeff
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1494982.0 ON f1101 CANCELLED AT 2024-07-16T13:42:40 ***
+slurmstepd: error: *** JOB 1494982 ON f1101 CANCELLED AT 2024-07-16T13:42:40 ***
+=== JOB_STATISTICS ===
+=== current date     : Tue Jul 16 13:42:44 CEST 2024
+= Job-ID             : 1494982 on fritz
+= Job-Name           : test
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 00:09:26
+= Total RAM usage    : 16.9 GiB 
+= Node list          : f[1101-1108,1112,1115,1117-1119,1124-1127,1132,1135-1138,1140-1145,1147,1152-1154]
+= Subm/Elig/Start/End: 2024-07-16T13:33:14 / 2024-07-16T13:33:14 / 2024-07-16T13:33:14 / 2024-07-16T13:42:40
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            7.5G   104.9G   209.7G        N/A  23,828      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

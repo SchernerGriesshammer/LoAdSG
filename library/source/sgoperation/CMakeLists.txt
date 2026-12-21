@@ -17,8 +17,8 @@ add_library(
 
 
 if (MPI_FOUND)
-target_link_libraries(SGoperation MPI::MPI_CXX )
+target_link_libraries(SGoperation MPI::MPI_CXX OpenMP::OpenMP_CXX)
 else(MPI_FOUND)
-    target_link_libraries(SGoperation )
+    target_link_libraries(SGoperation OpenMP::OpenMP_CXX)
 endif(MPI_FOUND)
 

@@ -21,6 +21,7 @@
 #define ABBREVI_H
 
 #define DimensionSparseGrid 6
+
 #define MaximumDepth       15
 
 #define indexInteger   int              // this should be signed, since cacluations require that 

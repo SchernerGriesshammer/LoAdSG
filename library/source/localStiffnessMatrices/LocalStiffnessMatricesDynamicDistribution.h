@@ -187,7 +187,10 @@ public:
 
 #pragma omp parallel for
             for (int i=0; i<end;i++) {
+
+
                 auto& matrix = matrices.at(i);
+
                 CellDimension cell = *matrix.getCell();
                 LocalStiffnessMatrixFixedDepthSymmetric matrix_add(cell, grid, newStencil);
                 matrix+=matrix_add;

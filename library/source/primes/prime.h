@@ -26,7 +26,7 @@ public:
 
     static unsigned long getNextPrime(unsigned long n) { return 199831; } // { return 11;  }
 private:
-    static const unsigned int numberDim[20];
+    static unsigned int numberDim[20];
 };
 
 #endif // PRIME_H

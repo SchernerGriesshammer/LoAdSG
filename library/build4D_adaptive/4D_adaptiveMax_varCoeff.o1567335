@@ -1,0 +1,47 @@
+### Starting TaskPrologue of job 1567335 on f0912 at Fri Sep  6 14:27:03 CEST 2024
+#   SLURM_JOB_NODELIST=f[0912,0920-0921]
+#   SLURM_JOB_NUM_NODES=3
+#   SLURM_NTASKS=27
+#   SLURM_NPROCS=27
+#   SLURM_TASKS_PER_NODE=9(x3)
+#   SLURM_JOB_CPUS_PER_NODE=72(x3)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+use 14 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+-100
+4 769  0.30283 3.30218  0.073519 13.6019    0.549497 1.81985  28 0.001
+5 2385  0.128158 2.36295  0.0120968 6.07756    0.129428 4.24558  34 0.001
+6 7305  0.0482106 2.65829  0.0110099 1.09872    0.0834694 1.5506  37 0.001
+7 9633  0.0308181 1.56436  0.00434115 2.53617    0.0371433 2.24723  38 0.001
+8 23441  0.00550552 5.59767  0.000424607 10.2239    0.00842422 4.40911  40 0.001
+9 29217  0.00243395 2.26197  0.000291351 1.45738    0.00571359 1.47442  40 0.001
+10 57201  0.00280975 0.86625  0.000571631 0.509683    0.0105001 0.544148  43 0.0001
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1567335.0 ON f0912 CANCELLED AT 2024-09-07T02:27:27 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 1567335 ON f0912 CANCELLED AT 2024-09-07T02:27:27 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Sat Sep  7 02:27:31 CEST 2024
+= Job-ID             : 1567335 on fritz
+= Job-Name           : 4D_adaptiveMax_varCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build4D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build4D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 12:00:27
+= Total RAM usage    : 50.2 GiB 
+= Node list          : f[0912,0920-0921]
+= Subm/Elig/Start/End: 2024-09-06T14:20:18 / 2024-09-06T14:20:18 / 2024-09-06T14:27:00 / 2024-09-07T02:27:27
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.7G   104.9G   209.7G        N/A  30,155      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

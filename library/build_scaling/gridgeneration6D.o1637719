@@ -1,0 +1,90 @@
+### Starting TaskPrologue of job 1637719 on f0336 at Mon Oct 28 12:03:54 CET 2024
+#   SLURM_JOB_NODELIST=f0336
+#   SLURM_JOB_NUM_NODES=1
+#   SLURM_NTASKS=8
+#   SLURM_NPROCS=8
+#   SLURM_TASKS_PER_NODE=8
+#   SLURM_JOB_CPUS_PER_NODE=72
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+6
+add parents 0.000197
+add parents 9.1e-05
+local tp grid 0.082365
+add parents 8.8e-05
+add hanging nodes 0.089162
+add points 2 0.021475
+grid generation 0.193584
+545
+add parents 0.001317
+add parents 0.000435
+local tp grid 0.420746
+add parents 0.000459
+add hanging nodes 0.474594
+add points 2 0.121807
+grid generation 1.020596
+2561
+add parents 0.006388
+add parents 0.002126
+local tp grid 1.84079
+add parents 0.001527
+add hanging nodes 2.06662
+add points 2 0.558105
+grid generation 4.492989
+10625
+add parents 0.038474
+add parents 0.006127
+local tp grid 6.02699
+add parents 0.00678
+add hanging nodes 7.3499
+add points 2 2.64454
+grid generation 16.154395
+40193
+add parents 0.312495
+add parents 0.032049
+local tp grid 23.0629
+add parents 0.030939
+add hanging nodes 24.3387
+add points 2 14.0096
+grid generation 62.348825
+141569
+add parents 2.00858
+add parents 0.156376
+local tp grid 87.4848
+add parents 0.157718
+add hanging nodes 87.1697
+add points 2 59.1101
+grid generation 240.107851
+471041
+add parents 10.8599
+add parents 1.04893
+local tp grid 319.046
+add parents 1.01204
+add hanging nodes 311.052
+add points 2 201.111
+grid generation 863.496100
+1496065
+=== JOB_STATISTICS ===
+=== current date     : Mon Oct 28 13:11:20 CET 2024
+= Job-ID             : 1637719 on fritz
+= Job-Name           : gridgeneration6D
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build_scaling/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build_scaling
+= Queue/Partition    : singlenode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 01:07:28
+= Total RAM usage    : 5.0 GiB 
+= Node list          : f0336
+= Subm/Elig/Start/End: 2024-10-28T12:03:51 / 2024-10-28T12:03:51 / 2024-10-28T12:03:52 / 2024-10-28T13:11:20
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.8G   104.9G   209.7G        N/A  31,977      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

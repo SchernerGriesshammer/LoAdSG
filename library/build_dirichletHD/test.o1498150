@@ -1,0 +1,229 @@
+### Starting TaskPrologue of job 1498150 on f0137 at Wed Jul 17 13:16:11 CEST 2024
+#   SLURM_JOB_NODELIST=f[0137-0138,0159-0161,0188,0284,0315,0352,0355,0901-0909,0911-0936,0938-0956]
+#   SLURM_JOB_NUM_NODES=64
+#   SLURM_NTASKS=576
+#   SLURM_NPROCS=576
+#   SLURM_TASKS_PER_NODE=9(x64)
+#   SLURM_JOB_CPUS_PER_NODE=72(x64)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+use 544 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+1	7	12	13	0	0.403898	2.475874	3	19|	1.465043	0.910997	0.319781	0.018927	0.011040	0.070052
+2	8	13	97	0	0.283822	1.423068	6	196|	0.860491	0.282151	0.098100	0.034605	0.023271	0.268667
+3	9	14	545	0	0.107563	2.638647	11	1456|	3.346325	1.045363	0.296806	0.114513	0.073305	1.479167
+4	10	15	2561	0	0.040265	2.671361	15	8722|	14.985767	3.718742	1.921913	0.450296	0.181122	7.194785
+5	11	16	10625	0	0.015327	2.627110	18	44758|	81.145629	13.092882	13.023498	1.787970	1.556810	35.872554
+6	12	17	40193	0	0.005678	2.699448	21	204204|	618.289994	59.507446	202.326371	8.046221	12.878086	194.214510
+7	13	18	141569	0	0.002129	2.667410	23	849180|	4614.866910	353.792191	2003.210824	33.898758	114.240335	927.433673
+8	14	19	471041	0	0.000785	2.712289	24	3275931|	53913.496024	2920.202236	35668.755289	152.318043	820.470784	4728.788403
+ resize of second table needed! not implemented! 
+minimalEmptySecondTable 10000000
+run: /home/hpc/iwia/iwia044h/library_bench/source/sgrid/multilevelSparseGrid.cpp:149: long unsigned int MultiLevelAdaptiveSparseGrid::getFreeSpaceNumberInSecondTable(): Assertion `false' failed.
+[f0137:2865921] *** Process received signal ***
+[f0137:2865921] Signal: Aborted (6)
+[f0137:2865921] Signal code:  (-6)
+[f0137:2865921] [ 0] /usr/lib64/libpthread.so.0(+0x12d20)[0x14dbae97ad20]
+[f0137:2865921] [ 1] /usr/lib64/libc.so.6(gsignal+0x10f)[0x14dbad70652f]
+[f0137:2865921] [ 2] /usr/lib64/libc.so.6(abort+0x127)[0x14dbad6d9e65]
+[f0137:2865921] [ 3] /usr/lib64/libc.so.6(+0x21d39)[0x14dbad6d9d39]
+[f0137:2865921] [ 4] /usr/lib64/libc.so.6(+0x46e86)[0x14dbad6fee86]
+[f0137:2865921] [ 5] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x45757e]
+[f0137:2865921] [ 6] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x458147]
+[f0137:2865921] [ 7] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x458470]
+[f0137:2865921] [ 8] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x4062e3]
+[f0137:2865921] [ 9] /usr/lib64/libc.so.6(__libc_start_main+0xe5)[0x14dbad6f27e5]
+[f0137:2865921] [10] /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/./run[0x40996e]
+[f0137:2865921] *** End of error message ***
+srun: error: f0137: task 3: Aborted (core dumped)
+srun: Terminating StepId=1498150.0
+slurmstepd: error: *** STEP 1498150.0 ON f0137 CANCELLED AT 2024-07-18T05:58:33 ***
+srun: error: f0948: tasks 495,497-498,502: Terminated
+srun: error: f0934: task 380: Terminated
+srun: error: f0933: tasks 369-370: Terminated
+srun: error: f0952: tasks 531-532,534-539: Terminated
+srun: error: f0931: tasks 351-354,356,358-359: Terminated
+srun: error: f0938: tasks 405-408,411-413: Terminated
+srun: error: f0917: tasks 225-228,230,232-233: Terminated
+srun: error: f0903: tasks 108-110,115-116: Terminated
+srun: error: f0932: tasks 360-362,367-368: Terminated
+srun: error: f0161: tasks 36-41,43: Terminated
+srun: error: f0919: tasks 243-244,246,250-251: Terminated
+srun: error: f0920: tasks 252-254,257-258,260: Terminated
+srun: error: f0915: tasks 207-210,213-215: Terminated
+srun: error: f0188: tasks 45,51-53: Terminated
+srun: error: f0951: tasks 523-525,527-530: Terminated
+srun: error: f0902: tasks 99-100,102,105-107: Terminated
+srun: error: f0929: tasks 333-336,340: Terminated
+srun: error: f0914: tasks 198,201,205-206: Terminated
+srun: error: f0926: tasks 307-313: Terminated
+srun: error: f0916: tasks 216-217,220,222,224: Terminated
+srun: error: f0947: tasks 486-487,493-494: Terminated
+srun: error: f0912: tasks 180,182-183,185,187-188: Terminated
+srun: error: f0950: tasks 514,518-521: Terminated
+srun: error: f0909: tasks 162-164,168,170: Terminated
+srun: error: f0949: tasks 504-507,509,511-512: Terminated
+srun: error: f0315: tasks 64-66,68-71: Terminated
+srun: error: f0923: tasks 281-287: Terminated
+srun: error: f0925: tasks 297-300,304-305: Terminated
+srun: error: f0928: tasks 324-328,331-332: Terminated
+srun: error: f0942: tasks 441-446,449: Terminated
+srun: error: f0352: tasks 72-79: Terminated
+srun: error: f0921: tasks 262-264,266,268-269: Terminated
+srun: error: f0904: tasks 119-125: Terminated
+srun: error: f0936: tasks 396-397,399,401,403-404: Terminated
+srun: error: f0924: tasks 288-293,295-296: Terminated
+srun: error: f0953: tasks 540-541,543,547-548: Terminated
+srun: error: f0946: tasks 477-481,483-484: Terminated
+srun: error: f0954: tasks 549-551,556: Terminated
+srun: error: f0939: tasks 414-416,419,421-422: Terminated
+srun: error: f0955: tasks 558-560,562-565: Terminated
+srun: error: f0355: tasks 81,83-84,86-89: Terminated
+srun: error: f0922: tasks 270-272,274-275,277-278: Terminated
+srun: error: f0137: tasks 0-2,5: Terminated
+srun: error: f0956: tasks 567-568,570,572,574-575: Terminated
+srun: error: f0918: tasks 234-235,239-242: Terminated
+srun: error: f0905: tasks 127,129,131,133-134: Terminated
+srun: error: f0284: tasks 54-55,60-62: Terminated
+srun: error: f0911: tasks 171-174,176-179: Terminated
+srun: error: f0907: tasks 144-149,151-152: Terminated
+srun: error: f0935: tasks 387-390,392-395: Terminated
+srun: error: f0941: tasks 432-435,437-440: Terminated
+srun: error: f0160: tasks 27,29-30,33-35: Terminated
+srun: error: f0945: tasks 468-474,476: Terminated
+srun: error: f0927: tasks 316-318,322-323: Terminated
+srun: error: f0913: tasks 189-191,194-197: Terminated
+srun: error: f0934: tasks 378-379,382-386: Terminated
+srun: error: f0934: task 381: Terminated
+srun: error: f0940: tasks 423-424,428,430-431: Terminated
+srun: error: f0901: tasks 90-92,94-95: Terminated
+srun: error: f0906: tasks 135,137-140,142: Terminated
+srun: error: f0944: tasks 459,462-467: Terminated
+srun: error: f0908: tasks 153-154,156-158,160-161: Terminated
+srun: error: f0930: tasks 342-343,347-348,350: Terminated
+srun: error: f0933: tasks 374,377: Terminated
+srun: error: f0911: task 175: Terminated
+srun: error: f0159: tasks 18-21,26: Terminated
+srun: error: f0943: tasks 450,453-455,458: Terminated
+srun: error: f0917: task 231: Terminated
+srun: error: f0138: tasks 9-10,16-17: Terminated
+srun: error: f0352: task 80: Terminated
+srun: error: f0161: tasks 42,44: Terminated
+srun: error: f0915: tasks 211-212: Terminated
+srun: error: f0931: task 357: Terminated
+srun: error: f0929: task 341: Terminated
+srun: error: f0952: task 533: Terminated
+srun: error: f0926: tasks 306,314: Terminated
+srun: error: f0916: tasks 218-219,221,223: Terminated
+srun: error: f0942: task 447: Terminated
+srun: error: f0907: task 150: Terminated
+srun: error: f0931: task 355: Terminated
+srun: error: f0924: task 294: Terminated
+srun: error: f0947: tasks 488-490: Terminated
+srun: error: f0945: task 475: Terminated
+srun: error: f0914: tasks 199,202-204: Terminated
+srun: error: f0188: tasks 46-47,49-50: Terminated
+srun: error: f0909: tasks 165-167,169: Terminated
+srun: error: f0315: tasks 63,67: Terminated
+srun: error: f0188: task 48: Terminated
+srun: error: f0912: tasks 181,184,186: Terminated
+srun: error: f0953: tasks 545-546: Terminated
+srun: error: f0914: task 200: Terminated
+srun: error: f0950: tasks 515-517: Terminated
+srun: error: f0928: tasks 329-330: Terminated
+srun: error: f0904: task 117: Terminated
+srun: error: f0954: tasks 552-555,557: Terminated
+srun: error: f0903: tasks 111,113-114: Terminated
+srun: error: f0921: tasks 261,265,267: Terminated
+srun: error: f0936: tasks 398,400: Terminated
+srun: error: f0956: tasks 569,571,573: Terminated
+srun: error: f0941: task 436: Terminated
+srun: error: f0950: task 513: Terminated
+srun: error: f0923: tasks 279-280: Terminated
+srun: error: f0938: task 410: Terminated
+srun: error: f0355: tasks 82,85: Terminated
+srun: error: f0922: tasks 273,276: Terminated
+srun: error: f0951: tasks 522,526: Terminated
+srun: error: f0913: task 193: Terminated
+srun: error: f0137: tasks 4,6,8: Terminated
+srun: error: f0946: tasks 482,485: Terminated
+srun: error: f0955: tasks 561,566: Terminated
+srun: error: f0919: tasks 245,247,249: Terminated
+srun: error: f0949: tasks 508,510: Terminated
+srun: error: f0904: task 118: Terminated
+srun: error: f0917: task 229: Terminated
+srun: error: f0920: tasks 255-256,259: Terminated
+srun: error: f0938: task 409: Terminated
+srun: error: f0936: task 402: Terminated
+srun: error: f0901: tasks 96-98: Terminated
+srun: error: f0948: tasks 496,499-501,503: Terminated
+srun: error: f0932: tasks 363,366: Terminated
+srun: error: f0160: task 28: Terminated
+srun: error: f0284: tasks 56-58: Terminated
+srun: error: f0927: tasks 315,321: Terminated
+srun: error: f0942: task 448: Terminated
+srun: error: f0902: tasks 101,103: Terminated
+srun: error: f0905: tasks 126,128,130,132: Terminated
+srun: error: f0940: tasks 425-426,429: Terminated
+srun: error: f0906: tasks 136,143: Terminated
+srun: error: f0944: tasks 460-461: Terminated
+srun: error: f0138: tasks 11-12: Terminated
+srun: error: f0939: task 417: Terminated
+srun: error: f0908: tasks 155,159: Terminated
+srun: error: f0901: task 93: Terminated
+srun: error: f0933: tasks 371,375-376: Terminated
+srun: error: f0913: task 192: Terminated
+srun: error: f0925: tasks 301-302: Terminated
+srun: error: f0930: tasks 344-346,349: Terminated
+srun: error: f0940: task 427: Terminated
+srun: error: f0902: task 104: Terminated
+srun: error: f0918: task 238: Terminated
+srun: error: f0159: tasks 22-25: Terminated
+srun: error: f0919: task 248: Terminated
+srun: error: f0925: task 303: Terminated
+srun: error: f0284: task 59: Terminated
+srun: error: f0903: task 112: Terminated
+srun: error: f0137: task 7: Terminated
+srun: error: f0947: tasks 491-492: Terminated
+srun: error: f0935: task 391: Terminated
+srun: error: f0943: tasks 451-452,456: Terminated
+srun: error: f0929: tasks 337-338: Terminated
+srun: error: f0160: tasks 31-32: Terminated
+srun: error: f0929: task 339: Terminated
+srun: error: f0927: tasks 319-320: Terminated
+srun: error: f0953: task 542: Terminated
+srun: error: f0138: tasks 13-15: Terminated
+srun: error: f0932: tasks 364-365: Terminated
+srun: error: f0933: task 373: Terminated
+srun: error: f0953: task 544: Terminated
+srun: error: f0933: task 372: Terminated
+srun: error: f0906: task 141: Terminated
+srun: error: f0918: tasks 236-237: Terminated
+srun: error: f0943: task 457: Terminated
+srun: error: f0939: tasks 418,420: Terminated
+srun: Force Terminated StepId=1498150.0
+=== JOB_STATISTICS ===
+=== current date     : Thu Jul 18 05:58:35 CEST 2024
+= Job-ID             : 1498150 on fritz
+= Job-Name           : test
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 16:42:25
+= Total RAM usage    : 106.2 GiB 
+= Node list          : f[0137-0138,0159-0161,0188,0284,0315,0352,0355,0901-0909,0911-0936,0938-0956]
+= Subm/Elig/Start/End: 2024-07-17T13:16:08 / 2024-07-17T13:16:08 / 2024-07-17T13:16:09 / 2024-07-18T05:58:34
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            7.5G   104.9G   209.7G        N/A  23,853      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

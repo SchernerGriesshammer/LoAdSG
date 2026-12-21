@@ -1,0 +1,49 @@
+### Starting TaskPrologue of job 1566148 on f0974 at Thu Sep  5 15:26:39 CEST 2024
+#   SLURM_JOB_NODELIST=f[0974,1067,1208]
+#   SLURM_JOB_NUM_NODES=3
+#   SLURM_NTASKS=27
+#   SLURM_NPROCS=27
+#   SLURM_TASKS_PER_NODE=9(x3)
+#   SLURM_JOB_CPUS_PER_NODE=72(x3)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+use 14 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+-100
+1 9  0.201238 4.96924  0.0768615 13.0104    0.607492 1.64611  5 0.0025
+2 49  0.636276 0.316275  0.144269 0.532764    1.08247 0.56121  13 0.000625
+3 209  0.114553 5.55444  0.0365404 3.94822    0.364178 2.97236  19 0.00015625
+4 769  0.30283 0.378273  0.073519 0.49702    0.549497 0.662749  28 3.90625e-05
+5 2561  0.12762 2.37291  0.0119934 6.12998    0.129047 4.25812  34 9.76563e-06
+6 7937  0.0445414 2.8652  0.0115648 1.03706    0.0882462 1.46235  37 2.44141e-06
+7 23297  0.0281772 1.58076  0.00410389 2.818    0.0345177 2.55655  40 6.10352e-07
+8 65537  0.00511311 5.51078  0.000436773 9.39594    0.00975133 3.53979  43 1.52588e-07
+9 178177  0.0020848 2.45257  0.000132219 3.30341    0.00507361 1.92197  46 3.8147e-08
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1566148.0 ON f0974 CANCELLED AT 2024-09-06T03:26:46 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 1566148 ON f0974 CANCELLED AT 2024-09-06T03:26:46 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Fri Sep  6 03:26:50 CEST 2024
+= Job-ID             : 1566148 on fritz
+= Job-Name           : 4D_regular_varcoeffNum
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build4D_regular/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build4D_regular
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 12:00:12
+= Total RAM usage    : 83.9 GiB 
+= Node list          : f[0974,1067,1208]
+= Subm/Elig/Start/End: 2024-09-05T15:22:17 / 2024-09-05T15:22:17 / 2024-09-05T15:26:34 / 2024-09-06T03:26:46
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.7G   104.9G   209.7G        N/A  30,151      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

@@ -1,0 +1,148 @@
+### Starting TaskPrologue of job 1437981 on f0105 at Tue Jul  9 12:18:44 CEST 2024
+#   SLURM_JOB_NODELIST=f[0105-0106,0174,0455,1253-1256]
+#   SLURM_JOB_NUM_NODES=8
+#   SLURM_NTASKS=64
+#   SLURM_NPROCS=64
+#   SLURM_TASKS_PER_NODE=8(x8)
+#   SLURM_JOB_CPUS_PER_NODE=72(x8)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+Dimension 6
+13
+ --------------------------------------------- 
+duration quadrature on one cell0.014105
+duration integration on one cell 0.000011
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 0.027043
+duration MV AN  0.080851
+0.000146
+ --------------------------------------------- 
+Multiplication Monte Carlo
+duration MC 0.016240
+duration MV  MC 0.057740
+ l_infty 0.000540 error 0.000397
+ --------------------------------------------- 
+Multiplication Adaptive
+duration AD 0.015118
+duration MV  AD 0.007472
+ l_infty 0.000001 error 0.000145
+ --------------------------------------------- 
+97
+ --------------------------------------------- 
+duration quadrature on one cell0.000288
+duration integration on one cell 0.000020
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 0.060508
+duration MV AN  0.100526
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+duration MC 0.063317
+duration MV  MC 0.133037
+ l_infty 0.000490 error 0.000387
+ --------------------------------------------- 
+Multiplication Adaptive
+duration AD 0.068302
+duration MV  AD 0.040341
+ l_infty 0.000003 error 0.000137
+ --------------------------------------------- 
+545
+ --------------------------------------------- 
+duration quadrature on one cell0.001797
+duration integration on one cell 0.000023
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 0.242077
+duration MV AN  0.283773
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+duration MC 0.416762
+duration MV  MC 0.325969
+ l_infty 0.000402 error 0.000344
+ --------------------------------------------- 
+Multiplication Adaptive
+duration AD 0.504677
+duration MV  AD 0.132476
+ l_infty 0.000009 error 0.000131
+ --------------------------------------------- 
+2561
+ --------------------------------------------- 
+duration quadrature on one cell0.007229
+duration integration on one cell 0.000016
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 1.082365
+duration MV AN  0.819476
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+duration MC 11.463956
+duration MV  MC 0.888107
+ l_infty 0.000234 error 0.000200
+ --------------------------------------------- 
+Multiplication Adaptive
+duration AD 14.782547
+duration MV  AD 0.600860
+ l_infty 0.000019 error 0.000121
+ --------------------------------------------- 
+10625
+ --------------------------------------------- 
+duration quadrature on one cell0.025068
+duration integration on one cell 0.000014
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 3.968701
+duration MV AN  2.756055
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+duration MC 356.405392
+duration MV  MC 3.070591
+ l_infty 0.000140 error 0.000103
+ --------------------------------------------- 
+Multiplication Adaptive
+duration AD 501.854514
+duration MV  AD 2.674224
+ l_infty 0.000032 error 0.000108
+ --------------------------------------------- 
+40193
+ --------------------------------------------- 
+duration quadrature on one cell0.155000
+duration integration on one cell 0.000015
+ --------------------------------------------- 
+Multiplication Analytical
+duration AN 15.919154
+duration MV AN  12.451808
+0.000140
+ --------------------------------------------- 
+Multiplication Monte Carlo
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1437981.0 ON f0105 CANCELLED AT 2024-07-09T13:18:40 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 1437981 ON f0105 CANCELLED AT 2024-07-09T13:18:40 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Tue Jul  9 13:18:43 CEST 2024
+= Job-ID             : 1437981 on fritz
+= Job-Name           : test889_48_6D
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 01:00:00
+= Total RAM usage    : 7.2 GiB 
+= Node list          : f[0105-0106,0174,0455,1253-1256]
+= Subm/Elig/Start/End: 2024-07-09T12:17:27 / 2024-07-09T12:17:27 / 2024-07-09T12:18:40 / 2024-07-09T13:18:40
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            7.5G   104.9G   209.7G        N/A  22,068      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

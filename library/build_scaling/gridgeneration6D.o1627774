@@ -1,0 +1,68 @@
+### Starting TaskPrologue of job 1627774 on f0381 at Fri Oct 18 13:38:16 CEST 2024
+#   SLURM_JOB_NODELIST=f0381
+#   SLURM_JOB_NUM_NODES=1
+#   SLURM_NTASKS=1
+#   SLURM_NPROCS=1
+#   SLURM_TASKS_PER_NODE=1
+#   SLURM_JOB_CPUS_PER_NODE=72
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+6
+add parents 5.9e-05
+local tp grid 0.056801
+add parents 5.8e-05
+add hanging nodes 0.315164
+add points 2 0.896553
+grid generation 1.269066
+545
+add parents 0.0003
+local tp grid 0.287579
+add parents 0.00029
+add hanging nodes 1.65709
+add points 2 21.4515
+grid generation 23.398497
+2561
+add parents 0.001374
+local tp grid 1.33452
+add parents 0.001343
+add hanging nodes 7.61589
+add points 2 482.332
+grid generation 491.295491
+10625
+add parents 0.006125
+local tp grid 5.69179
+add parents 0.006054
+add hanging nodes 31.7156
+add points 2 8583.24
+grid generation 8620.750806
+40193
+add parents 0.030113
+local tp grid 26.2358
+add parents 0.030054
+add hanging nodes 122.682
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1627774.0 ON f0381 CANCELLED AT 2024-10-19T01:38:40 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 1627774 ON f0381 CANCELLED AT 2024-10-19T01:38:40 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Sat Oct 19 01:38:44 CEST 2024
+= Job-ID             : 1627774 on fritz
+= Job-Name           : gridgeneration6D
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build_scaling/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build_scaling
+= Queue/Partition    : singlenode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 12:00:25
+= Total RAM usage    : 0.4 GiB 
+= Node list          : f0381
+= Subm/Elig/Start/End: 2024-10-18T13:38:13 / 2024-10-18T13:38:13 / 2024-10-18T13:38:14 / 2024-10-19T01:38:39
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.8G   104.9G   209.7G        N/A  31,965      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================

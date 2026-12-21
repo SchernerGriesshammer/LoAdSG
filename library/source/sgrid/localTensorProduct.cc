@@ -206,8 +206,6 @@ void AdaptiveSparseGrid::CompleteToLocalTensorProductGrid() {
 
     //1. Start
     LocalForTensor constructorTensor(this);
-
-
     ListOfDepthOrderedSubgrids orderedSubgrids(*this);
     ListOfDepthOrderedSubgrids::iterator outerIterationsSubgrids(orderedSubgrids);
     outerIterationsSubgrids.gotoBegin();

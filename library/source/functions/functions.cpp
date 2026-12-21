@@ -251,7 +251,7 @@ double fgv_pp(double *x, double z, double alpha, int dir) {
 
 double laplacian_fg(double *x, double z, double alpha) {
     double result = 0.0;
-
+    double value;
     for(int d=0; d<DimensionSparseGrid; d++){
         result +=fg_pp(x,z,alpha,d);
 

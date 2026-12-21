@@ -9,7 +9,7 @@ add_library(
         MassStencil.h
         MassStencil.cpp
 
-
+        StencilSGpp.h
 
 
         InterfaceIntegration/interfaceMatrices.h

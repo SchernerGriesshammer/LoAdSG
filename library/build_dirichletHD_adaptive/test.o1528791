@@ -1,0 +1,43 @@
+### Starting TaskPrologue of job 1528791 on f0307 at Wed Aug  7 13:30:23 CEST 2024
+#   SLURM_JOB_NODELIST=f0307
+#   SLURM_JOB_NUM_NODES=1
+#   SLURM_NTASKS=9
+#   SLURM_NPROCS=9
+#   SLURM_TASKS_PER_NODE=9
+#   SLURM_JOB_CPUS_PER_NODE=72
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+use 10 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+4 769  0.0110861 90.2027  0.00157752 633.905    0.0417078 23.9763  29 3.90625e-06
+5 2513  0.0212586 0.521489  0.0012664 1.24568    0.0246497 1.69202  35 9.76563e-07
+6 7841  0.00879457 2.41725  0.000439328 2.88258    0.0156491 1.57516  41 2.44141e-07
+7 22873  0.00411078 2.1394  0.00016428 2.67426    0.00968976 1.61501  47 6.10352e-08
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1528791.0 ON f0307 CANCELLED AT 2024-08-07T14:02:12 ***
+slurmstepd: error: *** JOB 1528791 ON f0307 CANCELLED AT 2024-08-07T14:02:12 ***
+=== JOB_STATISTICS ===
+=== current date     : Wed Aug  7 14:02:15 CEST 2024
+= Job-ID             : 1528791 on fritz
+= Job-Name           : test
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD_adaptive
+= Queue/Partition    : singlenode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 00:31:51
+= Total RAM usage    : 7.0 GiB 
+= Node list          : f0307
+= Subm/Elig/Start/End: 2024-08-07T13:30:21 / 2024-08-07T13:30:21 / 2024-08-07T13:30:21 / 2024-08-07T14:02:12
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.6G   104.9G   209.7G        N/A  28,378      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

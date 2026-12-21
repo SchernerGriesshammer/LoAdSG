@@ -784,15 +784,15 @@ void AdaptiveSparseGrid::completeDirichletGrid() {
 
 
     completeGridWithoutBoundary();
-
-   CompleteToLocalTensorProductGrid();
-
-       completeGridWithoutBoundary();
+    CompleteToLocalTensorProductGrid();
 
 
-       addHangingNodes();
+    completeGridWithoutBoundary();
 
-       addPoints2(*this);
+
+    addHangingNodes();
+
+    addPoints2(*this);
 
 
 
@@ -800,42 +800,83 @@ void AdaptiveSparseGrid::completeDirichletGrid() {
 
 void AdaptiveSparseGrid::completeDirichletGrid_NEU() {
 
+    struct timeval begin_time, end_time;
+    double seconds, microseconds, duration;
 
+
+    gettimeofday(&begin_time, 0);
     ListOfDepthOrderedSubgrids listOfDepthOrderedSubgrids(*this);
-
+    gettimeofday(&end_time, 0);
+    seconds = end_time.tv_sec - begin_time.tv_sec;
+    microseconds = end_time.tv_usec - begin_time.tv_usec;
+    duration = seconds + microseconds * 1e-6;
 
     int rank;
 
+    gettimeofday(&begin_time, 0);
 
     completeGridWithoutBoundary();
 
+    gettimeofday(&end_time, 0);
+    seconds = end_time.tv_sec - begin_time.tv_sec;
+    microseconds = end_time.tv_usec - begin_time.tv_usec;
+    duration = seconds + microseconds * 1e-6;
 
 
+    gettimeofday(&begin_time, 0);
 
     CompleteToLocalTensorProductGrid();
 
+    gettimeofday(&end_time, 0);
+    seconds = end_time.tv_sec - begin_time.tv_sec;
+    microseconds = end_time.tv_usec - begin_time.tv_usec;
+    duration = seconds + microseconds * 1e-6;
 
 
-
+    gettimeofday(&begin_time, 0);
 
     completeGridWithoutBoundary();
 
+    gettimeofday(&end_time, 0);
+    seconds = end_time.tv_sec - begin_time.tv_sec;
+    microseconds = end_time.tv_usec - begin_time.tv_usec;
+    duration = seconds + microseconds * 1e-6;
 
 
+
+    gettimeofday(&begin_time, 0);
 
     addHangingNodes();
 
 
+    gettimeofday(&end_time, 0);
+    seconds = end_time.tv_sec - begin_time.tv_sec;
+    microseconds = end_time.tv_usec - begin_time.tv_usec;
+    duration = seconds + microseconds * 1e-6;
+/*
+#ifdef MY_MPI_ON
 
+    MPI_Comm_rank(MPI_COMM_WORLD, &rank);
+    if(rank ==0){
+           if (omp_get_thread_num() == 0) cout << "add hanging nodes " << duration << endl;
+    }
+#else
+    cout << "add hanging nodes " << duration << endl;
+#endif
+*/
 
     DepthList list2(*this);
-
+    gettimeofday(&begin_time, 0);
 
 
     addPoints2_NEU(*this,list2);
 
 
 
+    gettimeofday(&end_time, 0);
+    seconds = end_time.tv_sec - begin_time.tv_sec;
+    microseconds = end_time.tv_usec - begin_time.tv_usec;
+    duration = seconds + microseconds * 1e-6;
 
 
 }

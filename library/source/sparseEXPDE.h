@@ -60,7 +60,7 @@
 #include "stencils/PoissonStencil.h"
 #include "stencils/MassStencil.h"
 #include "stencils/Stencil.h"
-//#include "stencils/StencilSGpp.h"
+#include "stencils/StencilSGpp.h"
 #include "stencils/StencilMC.h"
 
 #include "localStiffnessMatrices/LocalStiffnessMatrices.h"

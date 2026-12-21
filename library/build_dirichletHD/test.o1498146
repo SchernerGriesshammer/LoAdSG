@@ -1,0 +1,41 @@
+### Starting TaskPrologue of job 1498146 on f1069 at Wed Jul 17 13:08:09 CEST 2024
+#   SLURM_JOB_NODELIST=f[1069-1084]
+#   SLURM_JOB_NUM_NODES=16
+#   SLURM_NTASKS=144
+#   SLURM_NPROCS=144
+#   SLURM_TASKS_PER_NODE=9(x16)
+#   SLURM_JOB_CPUS_PER_NODE=72(x16)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+use 112 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+1	7	12	13	0	0.403898	2.475874	3	19|	0.770879	0.383129	0.105823	0.021233	0.013353	0.097163
+2	8	13	97	0	0.283822	1.423068	6	196|	0.830767	0.317212	0.119776	0.034152	0.025666	0.195129
+3	9	14	545	0	0.107563	2.638647	11	1456|	3.196618	0.949343	0.314307	0.122845	0.063673	1.416465
+4	10	15	2561	0	0.040265	2.671361	15	8722|	15.533377	3.744883	1.841115	0.431017	0.246388	7.495802
+5	11	16	10625	0	0.015327	2.627110	18	44758|	89.523620	12.087458	18.055249	2.014187	2.457270	39.987506
+=== JOB_STATISTICS ===
+=== current date     : Wed Jul 17 13:10:06 CEST 2024
+= Job-ID             : 1498146 on fritz
+= Job-Name           : test
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:01:59
+= Total RAM usage    : 11.3 GiB 
+= Node list          : f[1069-1084]
+= Subm/Elig/Start/End: 2024-07-17T13:08:05 / 2024-07-17T13:08:05 / 2024-07-17T13:08:06 / 2024-07-17T13:10:05
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            7.5G   104.9G   209.7G        N/A  23,839      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

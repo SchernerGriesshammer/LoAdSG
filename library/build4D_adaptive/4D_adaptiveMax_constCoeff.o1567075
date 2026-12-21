@@ -1,0 +1,49 @@
+### Starting TaskPrologue of job 1567075 on f0203 at Fri Sep  6 11:12:25 CEST 2024
+#   SLURM_JOB_NODELIST=f[0203,0205,0520]
+#   SLURM_JOB_NUM_NODES=3
+#   SLURM_NTASKS=27
+#   SLURM_NPROCS=27
+#   SLURM_TASKS_PER_NODE=9(x3)
+#   SLURM_JOB_CPUS_PER_NODE=72(x3)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+use 14 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+-100
+1 9  0.201238 4.96924  0.0768615 13.0104    0.607492 1.64611  5 0.001
+2 49  0.636276 0.316275  0.144269 0.532764    1.08247 0.56121  13 0.001
+3 209  0.114553 5.55444  0.0365404 3.94822    0.364178 2.97236  19 0.001
+4 769  0.30283 0.378273  0.073519 0.49702    0.549497 0.662749  28 0.001
+5 2385  0.128158 2.36295  0.0120968 6.07756    0.129428 4.24558  34 0.001
+6 7305  0.0482106 2.65829  0.0110099 1.09872    0.0834694 1.5506  37 0.001
+7 9633  0.0308181 1.56436  0.00434115 2.53617    0.0371433 2.24723  38 0.001
+8 23441  0.00550552 5.59767  0.000424607 10.2239    0.00842422 4.40911  40 0.001
+9 29217  0.00243395 2.26197  0.000291351 1.45738    0.00571359 1.47442  40 0.001
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1567075.0 ON f0203 CANCELLED AT 2024-09-06T13:10:01 ***
+slurmstepd: error: *** JOB 1567075 ON f0203 CANCELLED AT 2024-09-06T13:10:01 ***
+=== JOB_STATISTICS ===
+=== current date     : Fri Sep  6 13:10:05 CEST 2024
+= Job-ID             : 1567075 on fritz
+= Job-Name           : 4D_adaptiveMax_constCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build4D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build4D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 01:57:38
+= Total RAM usage    : 34.6 GiB 
+= Node list          : f[0203,0205,0520]
+= Subm/Elig/Start/End: 2024-09-06T11:09:41 / 2024-09-06T11:09:41 / 2024-09-06T11:12:23 / 2024-09-06T13:10:01
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.7G   104.9G   209.7G        N/A  30,154      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

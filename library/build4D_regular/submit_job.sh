@@ -1,11 +1,11 @@
 #!/bin/bash -l
 
-#SBATCH --nodes=3
+#SBATCH --nodes=4
 #SBATCH --ntasks-per-node=9
 #SBATCH --cpus-per-task=8
-#SBATCH --time=00:10:00
+#SBATCH --time=12:00:00
 #SBATCH --export=NONE
-#SBATCH --job-name=4D_regular_varCoeff
+#SBATCH --job-name=4D_regular_varCoeffNEU
 
 
 unset SLURM_EXPORT_ENV

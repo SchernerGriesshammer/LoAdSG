@@ -1,0 +1,47 @@
+### Starting TaskPrologue of job 1647395 on f0309 at Tue Nov  5 09:57:36 CET 2024
+#   SLURM_JOB_NODELIST=f[0309,0323,0357,0361,1001-1006]
+#   SLURM_JOB_NUM_NODES=10
+#   SLURM_NTASKS=90
+#   SLURM_NPROCS=90
+#   SLURM_TASKS_PER_NODE=9(x10)
+#   SLURM_JOB_CPUS_PER_NODE=72(x10)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+ adaptive grid,constant coefficient, solve: -lap u + u = f 
+1
+number of mpi_tasks 90
+number of omp_threads 8
+use 58 for LocalStiffnessmatrices 
+use 32 for MV 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+-100
+5 10625  0.254825 3.92426  0.0459067 21.7833    0.41134 2.43108  28 0.0001
+6 40073  0.153535 1.65972  0.00864921 5.30762    0.109325 3.76253  33 1e-06
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1647395.0 ON f0309 CANCELLED AT 2024-11-05T11:40:42 ***
+slurmstepd: error: *** JOB 1647395 ON f0309 CANCELLED AT 2024-11-05T11:40:42 ***
+=== JOB_STATISTICS ===
+=== current date     : Tue Nov  5 11:40:49 CET 2024
+= Job-ID             : 1647395 on fritz
+= Job-Name           : 6D_regular_varCoeffNEU
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build6D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build6D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 01:43:09
+= Total RAM usage    : 1102.7 GiB 
+= Node list          : f[0309,0323,1001,1003-1004]
+= Subm/Elig/Start/End: 2024-11-05T09:57:33 / 2024-11-05T09:57:33 / 2024-11-05T09:57:33 / 2024-11-05T11:40:42
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.8G   104.9G   209.7G        N/A  31,971      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

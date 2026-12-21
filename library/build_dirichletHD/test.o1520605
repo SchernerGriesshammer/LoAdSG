@@ -1,0 +1,46 @@
+### Starting TaskPrologue of job 1520605 on f0344 at Fri Aug  2 09:41:23 CEST 2024
+#   SLURM_JOB_NODELIST=f0344
+#   SLURM_JOB_NUM_NODES=1
+#   SLURM_NTASKS=4
+#   SLURM_NPROCS=4
+#   SLURM_TASKS_PER_NODE=4
+#   SLURM_JOB_CPUS_PER_NODE=72
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 2
+use 2 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+1 5  0.131088 7.62848  0.0351117 28.4806    0.23686 4.22191  2 2.5e-05
+2 17  0.12477 1.05063  0.0691138 0.508027    0.382391 0.619418  6 6.25e-06
+3 49  0.108437 1.15062  0.0489827 1.41098    0.272854 1.40145  14 1.5625e-06
+4 113  0.0205074 5.2877  0.00818817 5.98213    0.0511498 5.3344  23 3.90625e-07
+5 249  0.00243483 8.42252  0.000460963 17.7632    0.0130095 3.93173  27 9.76563e-08
+6 505  0.00169142 1.43952  0.000239774 1.92249    0.00674633 1.92838  31 2.44141e-08
+7 1097  0.000519271 3.2573  4.53487e-05 5.28734    0.00336048 2.00755  33 6.10352e-09
+8 2193  0.000211957 2.44989  1.67473e-05 2.70782    0.00171233 1.96252  35 1.52588e-09
+9 3905  0.000103592 2.04607  2.22738e-05 0.751884    0.000864641 1.9804  36 3.8147e-10
+10 7609  6.50306e-05 1.59297  2.64279e-05 0.842812    0.000465082 1.85912  37 9.53674e-11
+=== JOB_STATISTICS ===
+=== current date     : Fri Aug  2 09:41:37 CEST 2024
+= Job-ID             : 1520605 on fritz
+= Job-Name           : test
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build_dirichletHD
+= Queue/Partition    : singlenode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:00:15
+= Total RAM usage    : 0.0 GiB 
+= Node list          : f0344
+= Subm/Elig/Start/End: 2024-08-02T09:41:20 / 2024-08-02T09:41:20 / 2024-08-02T09:41:21 / 2024-08-02T09:41:36
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.6G   104.9G   209.7G        N/A  27,946      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

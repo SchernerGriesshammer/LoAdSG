@@ -1,0 +1,158 @@
+### Starting TaskPrologue of job 1640857 on f0461 at Wed Oct 30 13:54:56 CET 2024
+#   SLURM_JOB_NODELIST=f[0461-0463]
+#   SLURM_JOB_NUM_NODES=3
+#   SLURM_NTASKS=27
+#   SLURM_NPROCS=27
+#   SLURM_TASKS_PER_NODE=9(x3)
+#   SLURM_JOB_CPUS_PER_NODE=72(x3)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+1
+use 14 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+-100
+add parents 3.5e-05
+add parents 1.4e-05
+local tp grid 0.003724
+add parents 1.3e-05
+add hanging nodes 0.006912
+35
+add points 2 0.091669
+copy grid, dofs: 209 hanging nodes 0
+calc prew by nodal
+start local stiffness matrix
+time LS MC: 0.013116
+time LS  const coeff: 0.002893
+start solve
+end solve
+3 209  0.11507 8.69033  0.0362039 27.6213    0.361736 2.76444  15 0.01
+add parents 0.000115
+add parents 8.6e-05
+local tp grid 0.009444
+add parents 4.1e-05
+add hanging nodes 0.025867
+70
+add points 2 0.068523
+copy grid, dofs: 697 hanging nodes 64
+calc prew by nodal
+start local stiffness matrix
+time LS MC: 0.047218
+time LS  const coeff: 0.010720
+start solve
+end solve
+4 697  0.298939 0.384929  0.0725801 0.498813    0.542648 0.666614  26 0.01
+add parents 0.000166
+add parents 0.000272
+local tp grid 0.02267
+add parents 9.7e-05
+add hanging nodes 0.065828
+106
+add points 2 0.299251
+copy grid, dofs: 1489 hanging nodes 248
+calc prew by nodal
+start local stiffness matrix
+time LS MC: 0.118338
+time LS  const coeff: 0.021794
+start solve
+end solve
+5 1489  0.100842 2.96443  0.0110857 6.5472    0.124701 4.35159  30 0.01
+add parents 2.7e-05
+add parents 0.000324
+local tp grid 0.011453
+add parents 4.7e-05
+add hanging nodes 0.033959
+99
+add points 2 0.071541
+copy grid, dofs: 753 hanging nodes 856
+calc prew by nodal
+start local stiffness matrix
+time LS MC: 0.015713
+time LS  const coeff: 0.015799
+start solve
+end solve
+6 753  0.266966 0.377733  0.0733727 0.151087    0.541188 0.230421  27 0.01
+add parents 6e-05
+add parents 0.000424
+local tp grid 0.017435
+add parents 6.5e-05
+add hanging nodes 0.05251
+127
+add points 2 0.212183
+copy grid, dofs: 1105 hanging nodes 1448
+calc prew by nodal
+start local stiffness matrix
+time LS MC: 0.032412
+time LS  const coeff: 0.025833
+start solve
+end solve
+7 1105  0.0505065 5.28578  0.0196093 3.74172    0.208034 2.60144  27 0.01
+add parents 6.4e-05
+add parents 0.000336
+local tp grid 0.027776
+add parents 0.00012
+add hanging nodes 0.079484
+98
+add points 2 0.24446
+copy grid, dofs: 1649 hanging nodes 160
+calc prew by nodal
+start local stiffness matrix
+time LS MC: 0.015826
+time LS  const coeff: 0.017255
+start solve
+end solve
+8 1649  0.0598597 0.843748  0.0126107 1.55497    0.104394 1.99279  32 0.01
+add parents 5.4e-05
+add parents 0.000419
+local tp grid 0.015748
+add parents 5.9e-05
+add hanging nodes 0.046988
+115
+add points 2 0.195614
+copy grid, dofs: 1009 hanging nodes 1224
+calc prew by nodal
+start local stiffness matrix
+time LS MC: 0.024646
+time LS  const coeff: 0.024029
+start solve
+end solve
+9 1009  0.355926 0.16818  0.0851874 0.148035    0.628609 0.166071  28 0.0001
+add parents 0.000836
+add parents 0.001008
+local tp grid 0.119917
+add parents 0.000432
+add hanging nodes 0.348965
+242
+add points 2 2.31657
+copy grid, dofs: 6641 hanging nodes 2984
+calc prew by nodal
+start local stiffness matrix
+time LS MC: 1.257310
+time LS  const coeff: 0.122638
+start solve
+end solve
+10 6641  0.0880001 4.04461  0.0252741 3.37054    0.187575 3.35125  36 1e-06
+=== JOB_STATISTICS ===
+=== current date     : Wed Oct 30 13:56:01 CET 2024
+= Job-ID             : 1640857 on fritz
+= Job-Name           : 4D_adaptiveMax_varCoeffHeliumNum
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build4D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build4D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 00:01:07
+= Total RAM usage    : 20.7 GiB 
+= Node list          : f[0461-0463]
+= Subm/Elig/Start/End: 2024-10-30T13:54:53 / 2024-10-30T13:54:53 / 2024-10-30T13:54:54 / 2024-10-30T13:56:01
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.8G   104.9G   209.7G        N/A  31,976      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

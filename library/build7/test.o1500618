@@ -1,0 +1,37 @@
+### Starting TaskPrologue of job 1500618 on f0775 at Fri Jul 19 11:37:45 CEST 2024
+#   SLURM_JOB_NODELIST=f0775
+#   SLURM_JOB_NUM_NODES=1
+#   SLURM_NTASKS=8
+#   SLURM_NPROCS=8
+#   SLURM_TASKS_PER_NODE=8
+#   SLURM_JOB_CPUS_PER_NODE=72
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+use 7 for LocalStiffnessmatrices 
+Level 	 Max |T| 	 Level theo 	 tdofs 	 hangingnodes 	  L_infty(usolution-uexact) 	 L_infty_old/L_infty 	 cg-iterations	multilevel nodes| TIME: total 	 setup 	 LS 	 MV-Multiplication 	 precond 	CG 
+level: 1 DOFS :13 Cells: 832 time: 0.074586 Depths: 7
+=== JOB_STATISTICS ===
+=== current date     : Fri Jul 19 11:37:48 CEST 2024
+= Job-ID             : 1500618 on fritz
+= Job-Name           : test
+= Job-Command        : /home/hpc/iwia/iwia044h/library_bench/build7/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library_bench/build7
+= Queue/Partition    : singlenode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 01:00:00
+= Elapsed runtime    : 00:00:05
+= Total RAM usage    : 0.8 GiB 
+= Node list          : f0775
+= Subm/Elig/Start/End: 2024-07-19T11:37:42 / 2024-07-19T11:37:42 / 2024-07-19T11:37:43 / 2024-07-19T11:37:48
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.6G   104.9G   209.7G        N/A  27,908      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================
