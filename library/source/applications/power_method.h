@@ -120,10 +120,14 @@ public:
     /// diagonal of the shifted operator, diag(A) - shift*diag(M); if false,
     /// with diag(A) only. Falls back to diag(A) if the shifted diagonal is
     /// not positive (which can only happen for shift > smallest eigenvalue).
-    template<class Stencil_left, class Stencil_right>
-    static bool power_inverse_shifted(double eps, double cg_eps, double shift, VectorSparseG &x,
+    /// @tparam Matrix MatrixVectorHomogen, or any class with
+    /// `multiplication<Stencil>(Vector&, Vector&, Stencil&)` (e.g. EnrichedMatrixVector)
+    /// @tparam Vector VectorSparseG, or a vector type with the same operations
+    /// (e.g. EnrichedVector); both are deduced from the arguments
+    template<class Stencil_left, class Stencil_right, class Matrix, class Vector>
+    static bool power_inverse_shifted(double eps, double cg_eps, double shift, Vector &x,
                             double &eigenvalue, int &iterations,
-                            double &avg_cg_iterations, MatrixVectorHomogen& matrix,
+                            double &avg_cg_iterations, Matrix& matrix,
                             Stencil_left lhs, Stencil_right rhs,
                             bool rightoperator, double &duration,
                             int max_iterations = 50, bool verbose = true,
@@ -557,21 +561,21 @@ Power::power_inverse_riccarda(double eps,double cg_eps, VectorSparseG &x, double
 /// A and M are applied separately, so no combined stencil is needed.
 /// D_inv holds the inverse of the diagonal (Jacobi) preconditioner.
 /// @return number of CG iterations
-template<class Stencil_left, class Stencil_right>
-int solve_shifted_system(double cg_eps, double shift, VectorSparseG &x, VectorSparseG &f,
-                         MatrixVectorHomogen &matrix, Stencil_left &lhs, Stencil_right &rhs,
-                         bool rightoperator, VectorSparseG &D_inv) {
+template<class Stencil_left, class Stencil_right, class Matrix, class Vector>
+int solve_shifted_system(double cg_eps, double shift, Vector &x, Vector &f,
+                         Matrix &matrix, Stencil_left &lhs, Stencil_right &rhs,
+                         bool rightoperator, Vector &D_inv) {
     AdaptiveSparseGrid *grid = x.getSparseGrid();
-    VectorSparseG r(grid), h(grid), d(grid), g(grid), Md(grid);
+    Vector r(grid), h(grid), d(grid), g(grid), Md(grid);
 
     // g := (A - shift*M) * v; for shift == 0 the M product is skipped
-    auto apply = [&](VectorSparseG &v, VectorSparseG &out) {
+    auto apply = [&](Vector &v, Vector &out) {
         out = 0.0;
-        matrix.multiplication<Stencil_left>(v, out, lhs);
+        matrix.template multiplication<Stencil_left>(v, out, lhs);
         if (shift == 0.0) return;
         if (rightoperator) {
             Md = 0.0;
-            matrix.multiplication<Stencil_right>(v, Md, rhs);
+            matrix.template multiplication<Stencil_right>(v, Md, rhs);
         } else {
             Md = v;
         }
@@ -619,11 +623,30 @@ int solve_shifted_system(double cg_eps, double shift, VectorSparseG &x, VectorSp
 }
 
 
-template<class Stencil_left, class Stencil_right>
+/// true if every active entry of \p z is positive (diagonal preconditioner check)
+inline bool allEntriesPositive(VectorSparseG &z) {
+    AdaptiveSparseGrid *grid = z.getSparseGrid();
+    for (unsigned long k = 0; k < grid->getMaximalOccupiedSecondTable(); k++) {
+        if (grid->getActiveTable()[k] && z.getValue(k) <= 0.0) return false;
+    }
+    return true;
+}
+
+/// D_inv := 1 / z entry by entry on the active points (inverse of a diagonal)
+inline void invertEntries(VectorSparseG &z, VectorSparseG &D_inv) {
+    AdaptiveSparseGrid *grid = z.getSparseGrid();
+    D_inv = 0.0;
+    for (unsigned long k = 0; k < grid->getMaximalOccupiedSecondTable(); k++) {
+        if (grid->getActiveTable()[k]) D_inv.setValue(k, 1.0 / z.getValue(k));
+    }
+}
+
+
+template<class Stencil_left, class Stencil_right, class Matrix, class Vector>
 bool
-Power::power_inverse_shifted(double eps, double cg_eps, double shift, VectorSparseG &x,
+Power::power_inverse_shifted(double eps, double cg_eps, double shift, Vector &x,
                              double &eigenvalue, int &iterations, double &avg_cg_iterations,
-                             MatrixVectorHomogen &matrix, Stencil_left lhs, Stencil_right rhs,
+                             Matrix &matrix, Stencil_left lhs, Stencil_right rhs,
                              bool rightoperator, double &duration, int max_iterations, bool verbose,
                              bool shift_preconditioner) {
 
@@ -633,8 +656,8 @@ Power::power_inverse_shifted(double eps, double cg_eps, double shift, VectorSpar
 #endif
 
     AdaptiveSparseGrid *grid = x.getSparseGrid();
-    VectorSparseG z(grid), zM(grid), D_inv(grid);
-    VectorSparseG xalt(grid), xneu(grid), y(grid), diff(grid), Ax(grid), Mx(grid);
+    Vector z(grid), zM(grid), D_inv(grid);
+    Vector xalt(grid), xneu(grid), y(grid), diff(grid), Ax(grid), Mx(grid);
 
     struct timeval begin, end;
     gettimeofday(&begin, 0);
@@ -650,33 +673,24 @@ Power::power_inverse_shifted(double eps, double cg_eps, double shift, VectorSpar
         } else {
             zM = 1.0;
         }
-        bool positive = true;
-        for (unsigned long k = 0; k < grid->getMaximalOccupiedSecondTable(); k++) {
-            if (grid->getActiveTable()[k] && z.getValue(k) - shift * zM.getValue(k) <= 0.0) {
-                positive = false;
-                break;
-            }
-        }
-        if (positive) {
-            z = z - shift * zM;
+        diff = z - shift * zM;
+        if (allEntriesPositive(diff)) {
+            z = diff;
         } else if (rank == 0) {
             cout << "WARNING: diag(A) - shift*diag(M) is not positive (shift too large?), "
                  << "using diag(A) as preconditioner." << endl;
         }
     }
-    D_inv = 0.0;
-    for (unsigned long k = 0; k < grid->getMaximalOccupiedSecondTable(); k++) {
-        if (grid->getActiveTable()[k]) D_inv.setValue(k, 1.0 / z.getValue(k));
-    }
+    invertEntries(z, D_inv);
 
     xalt = x / sqrt(product(x, x));
 
     // Rayleigh quotient of the initial guess, used for the first warm start
     Ax = 0.0;
-    matrix.multiplication<Stencil_left>(xalt, Ax, lhs);
+    matrix.template multiplication<Stencil_left>(xalt, Ax, lhs);
     if (rightoperator) {
         Mx = 0.0;
-        matrix.multiplication<Stencil_right>(xalt, Mx, rhs);
+        matrix.template multiplication<Stencil_right>(xalt, Mx, rhs);
     } else {
         Mx = xalt;
     }
@@ -691,7 +705,7 @@ Power::power_inverse_shifted(double eps, double cg_eps, double shift, VectorSpar
         // y := M * x_k
         if (rightoperator) {
             y = 0.0;
-            matrix.multiplication<Stencil_right>(xalt, y, rhs);
+            matrix.template multiplication<Stencil_right>(xalt, y, rhs);
         } else {
             y = xalt;
         }
@@ -713,10 +727,10 @@ Power::power_inverse_shifted(double eps, double cg_eps, double shift, VectorSpar
 
         // Rayleigh quotient and residual ||A x - lambda M x||
         Ax = 0.0;
-        matrix.multiplication<Stencil_left>(xneu, Ax, lhs);
+        matrix.template multiplication<Stencil_left>(xneu, Ax, lhs);
         if (rightoperator) {
             Mx = 0.0;
-            matrix.multiplication<Stencil_right>(xneu, Mx, rhs);
+            matrix.template multiplication<Stencil_right>(xneu, Mx, rhs);
         } else {
             Mx = xneu;
         }
