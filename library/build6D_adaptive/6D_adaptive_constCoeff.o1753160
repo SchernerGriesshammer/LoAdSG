@@ -1,0 +1,51 @@
+### Starting TaskPrologue of job 1753160 on f0165 at Wed Jan 22 18:17:15 CET 2025
+#   SLURM_JOB_NODELIST=f[0165,0167,0169-0170,0172,0211,0214-0215,0220-0221,0223,0229-0230,0232,0236,0238,0240,0272-0273,0276]
+#   SLURM_JOB_NUM_NODES=20
+#   SLURM_NTASKS=180
+#   SLURM_NPROCS=180
+#   SLURM_TASKS_PER_NODE=9(x20)
+#   SLURM_JOB_CPUS_PER_NODE=72(x20)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+ adaptive grid,constant coefficient, solve: -lap u + u = f 
+1
+number of mpi_tasks 180
+number of omp_threads 8
+use 148 for LocalStiffnessmatrices 
+use 32 for MV 
+fgv
+a=-100.0 c=1e+12
+1 13  0.71022 1.40801  1 1    2 0.5  2 0.1
+2 97  1.53934 0.46138  1 1    2 1  6 0.1
+3 545  0.647843 2.3761  1 1    2 1  15 0.1
+4 1985  1.34407 0.482001  1 1    2 1  23 0.1
+5 1025  0.270358 4.97143  1 1    2 1  22 0.001
+6 9017  0.22805 1.18552  1 1    2 1  37 1e-05
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** JOB 1753160 ON f0165 CANCELLED AT 2025-01-23T06:17:40 DUE TO TIME LIMIT ***
+slurmstepd: error: *** STEP 1753160.0 ON f0165 CANCELLED AT 2025-01-23T06:17:40 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Thu Jan 23 06:17:47 CET 2025
+= Job-ID             : 1753160 on fritz
+= Job-Name           : 6D_adaptive_constCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library/build6D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library/build6D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 12:00:27
+= Total RAM usage    : 282.7 GiB 
+= Node list          : f[0165,0167,0169-0170,0172,0211,0214-0215,0220-0221,0223,0229-0230,0232,0236,0238,0240,0272-0273,0276]
+= Subm/Elig/Start/End: 2025-01-22T11:14:18 / 2025-01-22T11:14:18 / 2025-01-22T18:17:13 / 2025-01-23T06:17:40
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.9G   104.9G   209.7G        N/A  34,827      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

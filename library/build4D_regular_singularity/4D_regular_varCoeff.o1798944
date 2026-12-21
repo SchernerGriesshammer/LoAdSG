@@ -1,0 +1,50 @@
+### Starting TaskPrologue of job 1798944 on f0976 at Mon Feb 17 08:36:56 CET 2025
+#   SLURM_JOB_NODELIST=f[0976,0978,0982]
+#   SLURM_JOB_NUM_NODES=3
+#   SLURM_NTASKS=27
+#   SLURM_NPROCS=27
+#   SLURM_TASKS_PER_NODE=9(x3)
+#   SLURM_JOB_CPUS_PER_NODE=72(x3)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+regular grid, solve: -lap u + u = f 
+1
+number of mpi_tasks 27
+number of omp_threads 8
+use 17 for LocalStiffnessmatrices 
+use 10 for MV 
+var coeff 10/(x^2), a=100, c=1e+8
+1 9  0.179394 5.57432  0.055884 17.8942    0.462086 2.1641  8 0.1
+2 49  0.413756 0.433574  0.104896 0.532758    0.799459 0.577998  21 0.1
+3 209  0.124435 3.32507  0.031521 3.3278    0.32817 2.43612  27 0.1
+4 769  0.245647 0.506562  0.0609258 0.517367    0.460191 0.713117  33 0.1
+5 2561  0.118022 2.08136  0.010666 5.71214    0.118551 3.88178  37 0.1
+6 7937  0.0379869 3.10691  0.00947986 1.12512    0.0737664 1.60712  42 0.1
+7 23297  0.0248665 1.52763  0.00338207 2.80297    0.0297888 2.47631  43 0.1
+8 65537  0.00490033 5.07445  0.000377463 8.96003    0.00953157 3.12528  44 0.1
+9 178177  0.00199778 2.45289  0.000126154 2.99207    0.00503555 1.89286  47 0.1
+=== JOB_STATISTICS ===
+=== current date     : Mon Feb 17 09:14:10 CET 2025
+= Job-ID             : 1798944 on fritz
+= Job-Name           : 4D_regular_varCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library/build4D_regular_singularity/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library/build4D_regular_singularity
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 04:00:00
+= Elapsed runtime    : 00:37:15
+= Total RAM usage    : 77.9 GiB 
+= Node list          : f[0976,0978,0982]
+= Subm/Elig/Start/End: 2025-02-17T08:36:53 / 2025-02-17T08:36:53 / 2025-02-17T08:36:54 / 2025-02-17T09:14:09
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.9G   104.9G   209.7G        N/A  35,318      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

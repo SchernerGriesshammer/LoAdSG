@@ -1,0 +1,47 @@
+### Starting TaskPrologue of job 1774435 on f0921 at Thu Feb  6 10:38:20 CET 2025
+#   SLURM_JOB_NODELIST=f[0921-0924,0926-0929,0938-0943,0954-0957,0962-0963]
+#   SLURM_JOB_NUM_NODES=20
+#   SLURM_NTASKS=180
+#   SLURM_NPROCS=180
+#   SLURM_TASKS_PER_NODE=9(x20)
+#   SLURM_JOB_CPUS_PER_NODE=72(x20)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+ adaptive grid,constant coefficient, solve: -lap u + u = f 
+1
+number of mpi_tasks 180
+number of omp_threads 8
+use 148 for LocalStiffnessmatrices 
+use 32 for MV 
+fgv
+a=-10.0 c=1e+12
+const coeff
+4 2561  0.0986877 10.133  0.00988211 101.193    0.132678 7.53705  28 0.1
+5 721  0.471055 0.209504  0.0192345 0.513769    0.196323 0.675815  21 0.1
+6 929  0.0680292 6.9243  0.00667425 2.8819    0.0829106 2.36788  19 0.1
+7 937  0.489298 0.139034  0.0268517 0.248559    0.245084 0.338294  24 0.1
+=== JOB_STATISTICS ===
+=== current date     : Thu Feb  6 10:40:22 CET 2025
+= Job-ID             : 1774435 on fritz
+= Job-Name           : 6D_adaptive_constCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library/build6D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library/build6D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 00:02:04
+= Total RAM usage    : 190.7 GiB 
+= Node list          : f[0921-0924,0926-0929,0938-0943,0954-0957,0962-0963]
+= Subm/Elig/Start/End: 2025-02-06T10:38:01 / 2025-02-06T10:38:01 / 2025-02-06T10:38:18 / 2025-02-06T10:40:22
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.9G   104.9G   209.7G        N/A  34,837      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

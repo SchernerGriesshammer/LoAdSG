@@ -1,0 +1,51 @@
+### Starting TaskPrologue of job 1799236 on f1230 at Mon Feb 17 10:20:17 CET 2025
+#   SLURM_JOB_NODELIST=f[1230-1232]
+#   SLURM_JOB_NUM_NODES=3
+#   SLURM_NTASKS=27
+#   SLURM_NPROCS=27
+#   SLURM_TASKS_PER_NODE=9(x3)
+#   SLURM_JOB_CPUS_PER_NODE=72(x3)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+ adaptive grid , solve: -lap u + u = f 
+1
+number of mpi_tasks 27
+number of omp_threads 8
+use 17 for LocalStiffnessmatrices 
+use 10 for MV 
+varCoeff 10/x^2, a=100, c=1e+8
+1 9  0.221896 4.50662  0.0729244 13.7128    0.578529 1.72852  8 0.001
+2 49  0.69722 0.318258  0.127601 0.571504    0.973763 0.594117  21 0.001
+3 207  0.122065 5.71186  0.0302198 4.22243    0.320438 3.03885  27 0.001
+4 765  0.256156 0.476528  0.0615932 0.490635    0.467419 0.685546  34 0.001
+5 2481  0.116657 2.19579  0.0105683 5.82808    0.118092 3.95809  38 0.001
+6 6404  0.0402338 2.89949  0.00895712 1.17988    0.069575 1.69734  41 0.001
+7 11323  0.0251529 1.59957  0.00331804 2.69952    0.0306724 2.26833  43 0.001
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1799236.0 ON f1230 CANCELLED AT 2025-02-17T10:30:40 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 1799236 ON f1230 CANCELLED AT 2025-02-17T10:30:40 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Mon Feb 17 10:30:44 CET 2025
+= Job-ID             : 1799236 on fritz
+= Job-Name           : 4D_regular_varCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library/build4D_adaptive_singularity/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library/build4D_adaptive_singularity
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 00:10:00
+= Elapsed runtime    : 00:10:27
+= Total RAM usage    : 24.4 GiB 
+= Node list          : f[1230-1232]
+= Subm/Elig/Start/End: 2025-02-17T10:20:12 / 2025-02-17T10:20:12 / 2025-02-17T10:20:13 / 2025-02-17T10:30:40
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.9G   104.9G   209.7G        N/A  35,792      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

@@ -1,0 +1,32 @@
+### Starting TaskPrologue of job 1754209 on f0842 at Thu Jan 23 08:53:48 CET 2025
+#   SLURM_JOB_NODELIST=f[0842,0844,0966,0972-0973,0978-0979,0981,1066-1067,1069-1070,1073-1074,1076,1078,1083-1084,1086-1087]
+#   SLURM_JOB_NUM_NODES=20
+#   SLURM_NTASKS=180
+#   SLURM_NPROCS=180
+#   SLURM_TASKS_PER_NODE=9(x20)
+#   SLURM_JOB_CPUS_PER_NODE=72(x20)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+slurmstepd: error: *** JOB 1754209 ON f0842 CANCELLED AT 2025-01-24T08:52:14 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Fri Jan 24 08:52:14 CET 2025
+= Job-ID             : 1754209 on fritz
+= Job-Name           : 6D_adaptive_constCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library/build6D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library/build6D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 1-00:00:28
+= Total RAM usage    : 0.0 GiB 
+= Node list          : f[0842,0844,0966,0972-0973,0978-0979,0981,1066-1067,1069-1070,1073-1074,1076,1078,1083-1084,1086-1087]
+= Subm/Elig/Start/End: 2025-01-23T08:51:45 / 2025-01-23T08:51:45 / 2025-01-23T08:51:45 / 2025-01-24T08:52:13
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.9G   104.9G   209.7G        N/A  34,827      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

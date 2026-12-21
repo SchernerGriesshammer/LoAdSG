@@ -1,0 +1,50 @@
+### Starting TaskPrologue of job 1752661 on f0160 at Wed Jan 22 09:33:35 CET 2025
+#   SLURM_JOB_NODELIST=f[0160-0162,0325-0328,0332,0334,0465-0467,0469-0470,0473,0477,0619,0638,0663,0928]
+#   SLURM_JOB_NUM_NODES=20
+#   SLURM_NTASKS=180
+#   SLURM_NPROCS=180
+#   SLURM_TASKS_PER_NODE=9(x20)
+#   SLURM_JOB_CPUS_PER_NODE=72(x20)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 6
+ adaptive grid,constant coefficient, solve: -lap u + u = f 
+1
+number of mpi_tasks 180
+number of omp_threads 8
+use 148 for LocalStiffnessmatrices 
+use 32 for MV 
+fgv
+a=-100.0 c=1e+12
+1 13  0.71022 1.40801  1 1    2 0.5  2 0.01
+2 97  1.53934 0.46138  1 1    2 1  6 0.01
+3 545  0.647843 2.3761  1 1    2 1  15 0.01
+4 2537  1.37338 0.471714  1 1    2 1  27 0.01
+5 10265  0.33315 4.12241  1 1    2 1  36 0.01
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1752661.0 ON f0160 CANCELLED AT 2025-01-22T13:48:16 ***
+slurmstepd: error: *** JOB 1752661 ON f0160 CANCELLED AT 2025-01-22T13:48:16 ***
+=== JOB_STATISTICS ===
+=== current date     : Wed Jan 22 13:48:20 CET 2025
+= Job-ID             : 1752661 on fritz
+= Job-Name           : 6D_adaptive_constCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library/build6D_adaptive/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library/build6D_adaptive
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 12:00:00
+= Elapsed runtime    : 04:14:44
+= Total RAM usage    : 287.9 GiB 
+= Node list          : f[0160-0162,0325-0328,0332,0334,0465-0467,0469-0470,0473,0477,0619,0638,0663,0928]
+= Subm/Elig/Start/End: 2025-01-22T09:28:44 / 2025-01-22T09:28:44 / 2025-01-22T09:33:32 / 2025-01-22T13:48:16
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.9G   104.9G   209.7G        N/A  34,826      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================

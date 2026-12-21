@@ -1,0 +1,52 @@
+### Starting TaskPrologue of job 1798942 on f0476 at Mon Feb 17 08:30:58 CET 2025
+#   SLURM_JOB_NODELIST=f[0476-0478]
+#   SLURM_JOB_NUM_NODES=3
+#   SLURM_NTASKS=27
+#   SLURM_NPROCS=27
+#   SLURM_TASKS_PER_NODE=9(x3)
+#   SLURM_JOB_CPUS_PER_NODE=72(x3)
+#   SLURM_EXPORT_ENV=NONE
+Running on cores 0-71 with governor powersave
+### Finished TaskPrologue
+Loading openmpi/4.1.2-gcc11.2.0
+  Loading requirement: gcc/11.2.0
+ Dimension 4
+regular grid, solve: -lap u + u = f 
+1
+number of mpi_tasks 27
+number of omp_threads 8
+use 17 for LocalStiffnessmatrices 
+use 10 for MV 
+var coeff 1/(x^2), a=100, c=1e+8
+1 9  0.199979 5.00053  0.0765828 13.0578    0.606647 1.64841  6 0.1
+2 49  0.642778 0.311116  0.143566 0.533434    1.07829 0.562599  16 0.1
+3 209  0.115364 5.57176  0.0361006 3.97683    0.360642 2.98993  23 0.1
+4 769  0.301886 0.382143  0.0728383 0.495626    0.544507 0.662327  29 0.1
+5 2561  0.12675 2.38174  0.0118915 6.12522    0.128264 4.2452  35 0.1
+6 7937  0.0440892 2.87486  0.0114131 1.04192    0.087189 1.4711  38 0.1
+7 23297  0.0279727 1.57615  0.004057 2.81318    0.0342089 2.54872  40 0.1
+8 65537  0.00510185 5.48285  0.000432773 9.37445    0.00973715 3.51324  43 0.1
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd: error: *** STEP 1798942.0 ON f0476 CANCELLED AT 2025-02-17T08:41:10 DUE TO TIME LIMIT ***
+slurmstepd: error: *** JOB 1798942 ON f0476 CANCELLED AT 2025-02-17T08:41:10 DUE TO TIME LIMIT ***
+=== JOB_STATISTICS ===
+=== current date     : Mon Feb 17 08:41:14 CET 2025
+= Job-ID             : 1798942 on fritz
+= Job-Name           : 4D_regular_varCoeff
+= Job-Command        : /home/hpc/iwia/iwia044h/library/build4D_regular_singularity/submit_job.sh
+= Initial workdir    : /home/hpc/iwia/iwia044h/library/build4D_regular_singularity
+= Queue/Partition    : multinode
+= Slurm account      : iwia with QOS=normal
+= Requested resources:  for 00:10:00
+= Elapsed runtime    : 00:10:15
+= Total RAM usage    : 40.6 GiB 
+= Node list          : f[0476-0478]
+= Subm/Elig/Start/End: 2025-02-17T08:30:55 / 2025-02-17T08:30:55 / 2025-02-17T08:30:55 / 2025-02-17T08:41:10
+======================
+=== Quota infos ======
+    Path              Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    /home/woody        414.3M  1000.0G  1500.0G        N/A  13,213    5,000K   7,500K        N/A    
+    /home/hpc            8.9G   104.9G   209.7G        N/A  35,303      500K   1,000K        N/A    
+    /home/vault          0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+    /lustre              4.0K     0.0K     0.0K        N/A       1       80K     250K        N/A    
+======================
