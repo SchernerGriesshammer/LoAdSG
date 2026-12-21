@@ -7,6 +7,10 @@
  * Problem and scaling as in schroedinger_main/solve_schroedinger_hydro_simple.cpp (3D, MPI):
  * \f$-\Delta_x u+\kappa u=\lambda u\f$ on \f$[0,1]^3\f$ (physical box \f$[-s,s]^3\f$, \f$y=s(2x-1)\f$),
  * \f$\kappa=-8s/|2x-1|+\hat c\f$ (cut off at CUTCOEFF), \f$E=(\lambda-\hat c)/(8s^2)\f$, exact \f$E=-1/2\f$.
+ * Default \f$\hat c=0\f$ (15th argument): LOBPCG minimises the Rayleigh quotient and needs no positive definite A;
+ * only \f$\mu<\lambda_1\f$ is needed, so that the Jacobi preconditioner \f$\mathrm{diag}(A-\mu M)^{-1}\f$ (and
+ * \f$A-\mu M\f$ in the inverse iteration) is positive. Without \f$\hat c\f$ the Monte Carlo integration of \f$\kappa\f$
+ * does not carry the noise of \f$\hat c\int\varphi\psi\f$ into A. Earlier runs used \f$\hat c=(0.9+1)\cdot0.5\cdot8s^2=855\f$.
  * A = Poisson + StencilMC(\f$\kappa\f$) as LocalStiffnessMatricesDynamicDistribution, B = HelmHoltz (mass).
  *
  * Enrichment (README, "Accuracy": load form recommended for hydrogen):
@@ -25,10 +29,10 @@
  * Needs MPI with at least 3 processes (2 for the matrix-vector multiplication, the rest for the local stiffness
  * matrices), e.g. `mpirun -np 4 ./run`.
  *
- * Usage: `./run [zeta] [shift] [level_start] [level_end] [cg_eps] [stable 0/1] [verbose 0/1] [mc_samples] [c_center] [subtract 0/1] [cellcoupling 0/1] [seed] [qmc 0/1] [lobpcg 0/1]`,
- * default `1.0 0.8*lambda_exact 2 6 1e-12 1 0 100 100 1 1`. cellcoupling = 1: A_g, B_g cell-based with the same sample
+ * Usage: `./run [zeta] [shift] [level_start] [level_end] [cg_eps] [stable 0/1] [verbose 0/1] [mc_samples] [c_center] [subtract 0/1] [cellcoupling 0/1] [seed] [qmc 0/1] [lobpcg 0/1] [c_hat]`,
+ * default `1.0 lambda_exact-0.1*8s^2 2 6 1e-12 1 0 100 1000 1 1 649454244 0 1 0` (shift mu = -270 below lambda_1 = -225 for c_hat = 0). cellcoupling = 1: A_g, B_g cell-based with the same sample
  * points as StencilMC (EnrichmentCouplingMC::assembleCellBased); 0: per hat with hat sampling. subtract = 1: singularity subtraction (SingularPart) in the
- * StencilMC centre cells and in the coupling hats at the centre (lambda_exact = 0.5*shiftfactor*8s^2 = 202.5).
+ * StencilMC centre cells and in the coupling hats at the centre (lambda_exact = -0.5*8s^2 + c_hat = -225 + c_hat).
  */
 
 #include "../source/sparseEXPDE.h"
@@ -58,9 +62,8 @@ unsigned int seed = 649454244;                   // StencilMC and EnrichmentCoup
 const double varc_factor = -8.0 * border;
 const double rhs_factor = 8.0 * border * border; // 8 s^2
 const double eig_exp = -0.5;                     // exact energy
-const double shiftfactor = 0.9;
-const double shiftvalue = (shiftfactor + 1) * (-1) * eig_exp * rhs_factor;   // operator shift c_hat
-const double lambda_exact = 0.5 * shiftfactor * rhs_factor;                // lambda for E = -1/2
+double shiftvalue = 0.0;                         // operator shift c_hat (15th argument), default 0
+double lambda_exact = eig_exp * rhs_factor;      // lambda for E = -1/2: 8 s^2 E + c_hat, set in main
 
 /// energy from the discrete eigenvalue
 inline double energy(double lambda) { return (lambda - shiftvalue) / rhs_factor; }
@@ -132,7 +135,9 @@ int main(int argc, char **argv) {
     }
 
     const double zeta = (argc > 1) ? atof(argv[1]) : 1.0;
-    const double shift = (argc > 2) ? atof(argv[2]) : 0.8 * lambda_exact;
+    if (argc > 15) shiftvalue = atof(argv[15]);
+    lambda_exact = eig_exp * rhs_factor + shiftvalue;
+    const double shift = (argc > 2) ? atof(argv[2]) : lambda_exact + 0.2 * eig_exp * rhs_factor;   // mu < lambda_1
     const int level_start = (argc > 3) ? atoi(argv[3]) : 2;
     const int level_end = (argc > 4) ? atoi(argv[4]) : 6;
     const double cg_eps = (argc > 5) ? atof(argv[5]) : 1e-12;   // inner CG: (r, P^{-1} r) < cg_eps (absolute)
@@ -144,7 +149,7 @@ int main(int argc, char **argv) {
     const bool cellCoupling = (argc > 11) ? atoi(argv[11]) != 0 : true;
     if (argc > 12) seed = static_cast<unsigned int>(atol(argv[12]));
     const bool qmc = (argc > 13) && atoi(argv[13]) != 0;   // randomised QMC (shifted Halton) in the StencilMC cells
-    const bool useLobpcg = (argc > 14) && atoi(argv[14]) != 0;   // eigenvalue solver: 0 inverse iteration, 1 LOBPCG
+    const bool useLobpcg = (argc > 14) ? atoi(argv[14]) != 0 : true;   // eigenvalue solver: 0 inverse iteration, 1 LOBPCG
     const double res_tol = 1e-8;                                 // LOBPCG: preconditioned residual
     SingularPart singularPart;              // kappa = varc_factor * min(1/|2x-1|, CUTCOEFF) + shiftvalue
     singularPart.enabled = subtract;
@@ -187,7 +192,9 @@ int main(int argc, char **argv) {
                        << "# Problem" << endl
                        << "# - hydrogen ground state, -1/2 Lap psi - 1/|y| psi = E psi, exact E = -0.5" << endl
                        << "# - scaled to [0,1]^3 (box [-s,s]^3, s = " << border << "): -Lap_x u + kappa u = lambda u, "
-                          "kappa = -8s/|2x-1| + c_hat, c_hat = " << shiftvalue << ", 1/r cut off at " << CUTCOEFF << endl
+                          "kappa = -8s/|2x-1| + c_hat, c_hat = " << shiftvalue
+                       << (shiftvalue == 0.0 ? " (no operator shift; only mu < lambda_1 is needed)" : "")
+                       << ", 1/r cut off at " << CUTCOEFF << endl
                        << "# - E = (lambda - c_hat)/(8 s^2); exact lambda = " << lambda_exact << endl
                        << "#" << endl
                        << "# Methods" << endl
