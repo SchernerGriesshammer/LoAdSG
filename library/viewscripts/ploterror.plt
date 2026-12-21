@@ -5,10 +5,10 @@ set palette defined ( 0 "blue", 1 "red")
 
 # splot "print_solution1.gnu" palette pt 7
 
-String0 = 'plotting_data'
+String0 = 'plotdata/'
 String1 = ARG1
 String2 = ARG2
-String3 = ".dat"
+String3 = ".gnu"
 
 
 String = String0.String1.String2.String3
@@ -27,7 +27,9 @@ set multiplot layout 3,1
 set logscale x
 set logscale y
 set format y "10^{%L}"
-plot String  i 0 with linespoints  title "infty"
+plot String using 3:4 with linespoints  title "infty"
+plot String using 3:5 with linespoints  title "pw"
+plot String using 3:6 with linespoints title "l2"
 unset multiplot
 unset format y
 

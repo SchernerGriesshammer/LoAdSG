@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.5)
-project(run)
+project(runConstCoeff)
 
 
 set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -O3 -march=native")
@@ -42,7 +42,7 @@ endif (MPI_FOUND)
 if(MAIN_FILE)
     add_executable(${PROJECT_NAME} ${MAIN_FILE})
 else(MAIN_FILE)
-    add_executable(${PROJECT_NAME} "helmholtz_variable_coeff.cpp")
+    add_executable(${PROJECT_NAME} "test_dirichlet_regular6D.cpp")
 endif(MAIN_FILE)
 
 

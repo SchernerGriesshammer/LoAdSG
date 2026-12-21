@@ -75,7 +75,6 @@
 #include "applications/norms.h"
 #include "applications/condition.h"
 #include "applications/PDE.h"
-#include "applications/H1_Norm.h"
 
 #include "tests/testing.h"
 

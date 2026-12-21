@@ -217,7 +217,7 @@ public:
     }
 
     int getMaxLOne(){
-        return max_LOne;
+        return max_LOne-DimensionSparseGrid+1;
     }
 
 

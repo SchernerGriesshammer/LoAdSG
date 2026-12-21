@@ -12,15 +12,6 @@
 double potenzmethode(int k, AdaptiveSparseGrid& grid, MultiLevelAdaptiveSparseGrid& mgrid, bool conditioned);
 double potenzmethode_min(int k,AdaptiveSparseGrid& grid, MultiLevelAdaptiveSparseGrid& mgrid,bool conditioned, double lambda);
 
-/**
- *
- * @param k Number of Iterations
- * @param grid Sparse Grid
- * @param mgrid MultiLevelGrid
- * @param emin Eigenvector
- * @return Eigenvalue
- */
-double potenzmethode_invers(int k, AdaptiveSparseGrid& grid, MultiLevelAdaptiveSparseGrid& mgrid, VectorSparseG& emin);
 
 double condition(int k, AdaptiveSparseGrid& grid, MultiLevelAdaptiveSparseGrid&mgrid, bool conditioned);
 
