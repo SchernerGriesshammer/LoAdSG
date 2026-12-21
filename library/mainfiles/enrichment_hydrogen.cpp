@@ -230,7 +230,8 @@ int main(int argc, char **argv) {
     }
 
     if (rank == 0) {
-        cout << "Hydrogen, shifted inverse iteration on V_D and on V_D + span{g"
+        cout << "Hydrogen, " << (useLobpcg ? "LOBPCG" : "shifted inverse iteration")
+             << " on V_D and on V_D + span{g"
              << (stable ? " - I_D g}" : "}") << ", zeta = " << zeta << endl;
         cout << "lambda_exact = " << lambda_exact << ",  lambda_g = A_gg/B_gg = " << g.rayleigh()
              << " (E_g = " << g.energy() << "),  shift = " << shift << endl << endl;
