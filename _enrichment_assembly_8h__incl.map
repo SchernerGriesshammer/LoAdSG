@@ -1,0 +1,26 @@
+<map id="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/EnrichmentAssembly.h" name="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/EnrichmentAssembly.h">
+<area shape="rect" id="Node000001" title="Assembly of the coupling vector &#160;and the bilinear form &#160;of one stencil ." alt="" coords="337,5,588,67"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="122,191,177,218"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="334,62,274,85,216,117,186,147,164,179,161,175,182,143,213,113,272,80,339,59"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="607,115,672,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="522,65,603,108,598,108,521,70"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="696,115,746,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="549,65,684,114,679,114,549,70"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="770,115,894,143"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="586,65,766,111,761,111,586,70"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="237,191,299,218"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="334,50,306,61,276,75,249,93,227,116,222,131,225,147,245,180,240,179,220,149,217,131,223,114,246,89,273,70,304,56,339,48"/>
+<area shape="rect" id="Node000007" href="$vector_8h_source.html" title=" " alt="" coords="393,115,532,143"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="464,65,465,101,460,98,461,70"/>
+<area shape="rect" id="Node000018" href="$sparse_grid_8h_source.html" title=" " alt="" coords="387,191,538,218"/>
+<area shape="poly" id="edge8_Node000001_Node000018" title=" " alt="" coords="507,65,530,87,546,114,550,129,546,144,529,167,506,185,504,180,525,163,541,141,545,129,541,116,525,91,505,70"/>
+<area shape="rect" id="Node000030" href="$_cell_quadrature_8h.html" title="Integration types for the enrichment: composite Gauss and Monte Carlo, cell by cell." alt="" coords="237,115,368,143"/>
+<area shape="poly" id="edge9_Node000001_Node000030" title=" " alt="" coords="412,66,340,109,338,105,407,68"/>
+<area shape="rect" id="Node000034" href="$_prewavelet_8h.html" title="Prewavelet basis functions &#160;as evaluable functions (value, gradient, support cells)." alt="" coords="5,115,112,143"/>
+<area shape="poly" id="edge13_Node000001_Node000034" title=" " alt="" coords="336,68,127,115,126,110,337,63"/>
+<area shape="poly" id="edge7_Node000007_Node000018" title=" " alt="" coords="464,141,465,177,460,173,461,145"/>
+<area shape="poly" id="edge10_Node000030_Node000002" title=" " alt="" coords="278,143,191,186,189,181,272,144"/>
+<area shape="poly" id="edge11_Node000030_Node000006" title=" " alt="" coords="299,142,282,178,279,175,294,145"/>
+<area shape="poly" id="edge12_Node000030_Node000018" title=" " alt="" coords="332,141,423,184,418,184,331,146"/>
+<area shape="poly" id="edge14_Node000034_Node000002" title=" " alt="" coords="76,141,124,180,119,182,74,146"/>
+</map>

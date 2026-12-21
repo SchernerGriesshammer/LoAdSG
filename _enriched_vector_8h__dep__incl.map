@@ -1,0 +1,24 @@
+<map id="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/EnrichedVector.h" name="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/EnrichedVector.h">
+<area shape="rect" id="Node000001" title="Vector &#160;of the enriched space &#160;with expression templates." alt="" coords="450,5,662,67"/>
+<area shape="rect" id="Node000002" href="$_enriched_c_g_8h.html" title="Preconditioned CG for any operator with multiplication(x, y) and preconditioner(r,..." alt="" coords="240,115,438,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="479,76,401,117,398,112,484,73"/>
+<area shape="rect" id="Node000003" href="$enrichment_8h.html" title="Umbrella header of the enrichment module; include this file in a main file." alt="" coords="457,225,655,286"/>
+<area shape="poly" id="edge12_Node000001_Node000003" title=" " alt="" coords="520,78,503,116,496,146,503,176,514,201,530,225,525,224,510,203,497,178,491,146,497,114,517,81"/>
+<area shape="rect" id="Node000010" href="$_enriched_matrix_vector_8h.html" title="Matrix&#45;vector multiplication on the enriched space &#160;for the existing solvers (Power::power_inverse_sh..." alt="" coords="512,115,765,177"/>
+<area shape="poly" id="edge8_Node000001_Node000010" title=" " alt="" coords="589,77,618,115,613,114,587,82"/>
+<area shape="rect" id="Node000011" href="$_matrix_vector_enriched_8h.html" title="Enriched matrix&#45;vector multiplication &#160;on ." alt="" coords="789,115,1043,177"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="672,69,818,114,812,115,672,75"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="414,181,498,224,492,224,413,187"/>
+<area shape="rect" id="Node000004" href="$enrichment__eigenvalue_8cpp.html" title="Example: shifted inverse iteration on the enriched space &#160;(&quot;Variante 1&quot;: the solver is unchanged,..." alt="" coords="5,334,211,396"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="440,285,223,337,212,340,210,335,222,332,443,281"/>
+<area shape="rect" id="Node000005" href="$enrichment__helium_8cpp.html" title="Helium ground state (6D, two electrons): eigenvalue problem on &#160;and on the enriched space ,..." alt="" coords="234,334,432,396"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="482,293,397,336,395,331,477,294"/>
+<area shape="rect" id="Node000006" href="$enrichment__hydrogen_8cpp.html" title="Hydrogen ground state: shifted inverse iteration on &#160;and on the enriched space , ,..." alt="" coords="457,334,655,396"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="558,300,558,335,554,332,554,304"/>
+<area shape="rect" id="Node000007" href="$enrichment__poisson_8cpp.html" title="Example: CG with the enriched operator &#160;instead of &#160;for &#160;(2D recommended)." alt="" coords="680,334,878,396"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="633,291,719,334,713,334,632,296"/>
+<area shape="rect" id="Node000008" href="$enrichment__tests_8cpp.html" title="Tests of the enrichment module (any dimension; test 7 only for D = 3). Runs serially." alt="" coords="902,334,1100,396"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="671,280,890,332,904,338,899,337,889,337,670,285"/>
+<area shape="poly" id="edge9_Node000010_Node000003" title=" " alt="" coords="609,187,581,226,578,222,604,190"/>
+<area shape="poly" id="edge11_Node000011_Node000003" title=" " alt="" coords="803,181,656,227,655,222,798,182"/>
+</map>

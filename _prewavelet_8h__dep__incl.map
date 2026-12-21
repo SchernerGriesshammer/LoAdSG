@@ -1,0 +1,16 @@
+<map id="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/Prewavelet.h" name="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/Prewavelet.h">
+<area shape="rect" id="Node000001" title="Prewavelet basis functions &#160;as evaluable functions (value, gradient, support cells)." alt="" coords="248,5,446,67"/>
+<area shape="rect" id="Node000002" href="$_enrichment_assembly_8h.html" title="Assembly of the coupling vector &#160;and the bilinear form &#160;of one stencil ." alt="" coords="59,115,310,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="287,78,232,117,228,113,291,74"/>
+<area shape="rect" id="Node000004" href="$enrichment_8h.html" title="Umbrella header of the enrichment module; include this file in a main file." alt="" coords="223,351,421,413"/>
+<area shape="poly" id="edge8_Node000001_Node000004" title=" " alt="" coords="346,81,327,352,322,350,341,83"/>
+<area shape="rect" id="Node000011" href="$enrichment_2_enrichment_coupling_m_c_8h.html" title="Reference implementation of the coupling blocks in load form (hat caching, MC or Gauss)." alt="" coords="384,115,652,177"/>
+<area shape="poly" id="edge5_Node000001_Node000011" title=" " alt="" coords="408,73,473,114,468,115,407,78"/>
+<area shape="rect" id="Node000003" href="$_matrix_vector_enriched_8h.html" title="Enriched matrix&#45;vector multiplication &#160;on ." alt="" coords="5,233,260,295"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="166,189,148,234,144,231,163,193"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="238,184,273,223,291,255,304,290,320,352,315,350,299,291,286,258,269,226,237,189"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="195,301,275,350,270,351,194,306"/>
+<area shape="poly" id="edge7_Node000011_Node000004" title=" " alt="" coords="466,185,425,226,385,283,342,353,338,349,381,280,421,223,462,188"/>
+<area shape="rect" id="Node000012" href="$_matrix_vector_multiplication_2_enrichment_coupling_m_c_8h_source.html" title=" " alt="" coords="435,225,633,303"/>
+<area shape="poly" id="edge6_Node000011_Node000012" title=" " alt="" coords="525,190,531,226,526,223,523,194"/>
+</map>

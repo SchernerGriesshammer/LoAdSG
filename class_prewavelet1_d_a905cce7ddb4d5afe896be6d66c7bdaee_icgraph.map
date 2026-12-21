@@ -1,0 +1,7 @@
+<map id="Prewavelet1D::fromCoordinate" name="Prewavelet1D::fromCoordinate">
+<area shape="rect" id="Node000001" title="Construct from the coordinate of a grid point." alt="" coords="229,32,451,60"/>
+<area shape="rect" id="Node000002" href="$group__enrichment.html#ga6cb0fb2e041966e281f826ade54706aa" title="for all active points &#160;( &#160;= stencil)." alt="" coords="21,5,165,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,33,165,30,165,24,216,32"/>
+<area shape="rect" id="Node000003" href="$class_prewavelet.html#a86e6b28ee5dd4e83ef72b787c704c4ff" title="prewavelet of an inner grid point (all depths )" alt="" coords="5,57,181,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="210,59,181,65,181,60,216,59"/>
+</map>

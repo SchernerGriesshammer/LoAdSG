@@ -1,0 +1,29 @@
+<map id="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/enrichment.h" name="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/enrichment.h">
+<area shape="rect" id="Node000001" title="Umbrella header of the enrichment module; include this file in a main file." alt="" coords="242,5,441,67"/>
+<area shape="rect" id="Node000002" href="$_prewavelet_8h.html" title="Prewavelet basis functions &#160;as evaluable functions (value, gradient, support cells)." alt="" coords="238,266,344,294"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="338,66,299,253,294,250,333,69"/>
+<area shape="rect" id="Node000012" href="$_cell_quadrature_8h.html" title="Integration types for the enrichment: composite Gauss and Monte Carlo, cell by cell." alt="" coords="5,266,137,294"/>
+<area shape="poly" id="edge2_Node000001_Node000012" title=" " alt="" coords="240,53,186,65,132,79,87,97,60,117,51,132,46,149,44,185,51,221,61,252,56,252,46,222,39,185,40,148,46,130,56,113,85,92,130,74,185,60,244,50"/>
+<area shape="rect" id="Node000028" href="$_enrichment_assembly_8h.html" title="Assembly of the coupling vector &#160;and the bilinear form &#160;of one stencil ." alt="" coords="73,191,242,218"/>
+<area shape="poly" id="edge3_Node000001_Node000028" title=" " alt="" coords="240,55,138,81,96,98,70,117,66,125,65,134,74,151,92,167,116,182,111,184,89,171,70,154,60,135,61,124,66,113,93,93,136,76,244,51"/>
+<area shape="rect" id="Node000036" href="$_enriched_vector_8h.html" title="Vector &#160;of the enriched space &#160;with expression templates." alt="" coords="349,191,478,218"/>
+<area shape="poly" id="edge6_Node000001_Node000036" title=" " alt="" coords="347,65,356,104,369,141,394,179,389,178,365,144,351,105,344,70"/>
+<area shape="rect" id="Node000038" href="$_matrix_vector_enriched_8h.html" title="Enriched matrix&#45;vector multiplication &#160;on ." alt="" coords="81,115,253,143"/>
+<area shape="poly" id="edge7_Node000001_Node000038" title=" " alt="" coords="281,69,207,110,204,105,286,66"/>
+<area shape="rect" id="Node000075" href="$_enriched_c_g_8h.html" title="Preconditioned CG for any operator with multiplication(x, y) and preconditioner(r,..." alt="" coords="380,115,488,143"/>
+<area shape="poly" id="edge10_Node000001_Node000075" title=" " alt="" coords="373,65,412,104,407,104,372,70"/>
+<area shape="rect" id="Node000076" href="$_enriched_matrix_vector_8h.html" title="Matrix&#45;vector multiplication on the enriched space &#160;for the existing solvers (Power::power_inverse_sh..." alt="" coords="512,115,683,143"/>
+<area shape="poly" id="edge12_Node000001_Node000076" title=" " alt="" coords="427,65,549,109,543,110,427,70"/>
+<area shape="rect" id="Node000077" href="$_enrichment_functions_8h.html" title="Enrichment functions : a smooth peak (tests, any dimension), the hydrogen Slater function (3D) and th..." alt="" coords="637,191,806,218"/>
+<area shape="poly" id="edge14_Node000001_Node000077" title=" " alt="" coords="441,45,515,56,589,71,654,89,679,101,697,113,708,127,716,143,723,177,718,174,711,145,703,130,693,117,676,105,652,94,588,76,514,61,442,51"/>
+<area shape="rect" id="Node000078" href="$enrichment_2_enrichment_coupling_m_c_8h.html" title="Reference implementation of the coupling blocks in load form (hat caching, MC or Gauss)." alt="" coords="758,115,944,143"/>
+<area shape="poly" id="edge15_Node000001_Node000078" title=" " alt="" coords="441,52,764,110,759,113,441,58"/>
+<area shape="poly" id="edge5_Node000028_Node000002" title=" " alt="" coords="182,216,257,258,252,259,181,221"/>
+<area shape="poly" id="edge4_Node000028_Node000012" title=" " alt="" coords="145,218,99,258,96,254,140,220"/>
+<area shape="poly" id="edge8_Node000038_Node000028" title=" " alt="" coords="167,141,164,176,159,174,164,145"/>
+<area shape="poly" id="edge9_Node000038_Node000036" title=" " alt="" coords="211,141,358,185,353,187,211,146"/>
+<area shape="poly" id="edge11_Node000075_Node000036" title=" " alt="" coords="432,141,423,178,419,174,428,145"/>
+<area shape="poly" id="edge13_Node000076_Node000036" title=" " alt="" coords="567,142,461,187,460,182,562,144"/>
+<area shape="poly" id="edge16_Node000078_Node000002" title=" " alt="" coords="852,141,845,182,836,203,821,220,785,239,736,254,677,265,611,272,475,281,360,282,359,277,475,275,610,267,676,259,735,249,783,234,817,216,831,200,840,180,848,145"/>
+<area shape="poly" id="edge17_Node000078_Node000077" title=" " alt="" coords="830,142,759,185,757,180,825,144"/>
+</map>

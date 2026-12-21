@@ -1,0 +1,27 @@
+<map id="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/MatrixVectorEnriched.h" name="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/MatrixVectorEnriched.h">
+<area shape="rect" id="Node000001" title="Enriched matrix&#45;vector multiplication &#160;on ." alt="" coords="111,5,365,67"/>
+<area shape="rect" id="Node000002" href="$vector_8h_source.html" title=" " alt="" coords="171,300,310,328"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="165,70,102,105,71,126,43,149,22,174,11,199,10,224,22,251,42,265,74,278,157,299,153,302,73,283,40,270,18,254,5,226,5,198,18,171,40,145,67,122,99,100,168,65"/>
+<area shape="rect" id="Node000027" href="$_matrix_vector_homogen_8h_source.html" title=" " alt="" coords="32,208,238,252"/>
+<area shape="poly" id="edge8_Node000001_Node000027" title=" " alt="" coords="198,70,180,91,163,116,148,155,140,193,135,191,143,153,158,114,176,88,201,65"/>
+<area shape="rect" id="Node000061" href="$cg__method_8h_source.html" title=" " alt="" coords="172,115,303,160"/>
+<area shape="poly" id="edge10_Node000001_Node000061" title=" " alt="" coords="238,65,240,100,235,99,237,70"/>
+<area shape="rect" id="Node000064" href="$_enrichment_assembly_8h.html" title="Assembly of the coupling vector &#160;and the bilinear form &#160;of one stencil ." alt="" coords="262,216,432,244"/>
+<area shape="poly" id="edge12_Node000001_Node000064" title=" " alt="" coords="275,65,298,88,317,114,336,158,346,201,341,200,331,160,313,116,294,91,275,70"/>
+<area shape="rect" id="Node000072" href="$_enriched_vector_8h.html" title="Vector &#160;of the enriched space &#160;with expression templates." alt="" coords="393,124,522,151"/>
+<area shape="poly" id="edge14_Node000001_Node000072" title=" " alt="" coords="305,65,417,116,412,118,305,70"/>
+<area shape="rect" id="Node000003" href="$abbrevi_8h_source.html" title=" " alt="" coords="137,527,232,555"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="232,326,198,381,180,416,167,452,166,483,174,514,169,513,161,484,162,451,175,414,193,379,228,330"/>
+<area shape="rect" id="Node000004" href="$my_assert_8h_source.html" title=" " alt="" coords="176,452,283,479"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="235,326,226,351,218,376,217,408,223,438,218,437,212,408,212,376,221,349,232,331"/>
+<area shape="rect" id="Node000006" href="$index_8h_source.html" title=" " alt="" coords="227,376,358,404"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="250,326,277,363,272,363,249,331"/>
+<area shape="rect" id="Node000010" href="$prime_8h_source.html" title=" " alt="" coords="382,376,515,404"/>
+<area shape="poly" id="edge7_Node000002_Node000010" title=" " alt="" coords="278,326,400,370,395,371,277,331"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="224,479,202,516,199,512,219,481"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="283,403,252,442,249,438,279,406"/>
+<area shape="poly" id="edge9_Node000027_Node000002" title=" " alt="" coords="163,250,214,290,209,291,163,255"/>
+<area shape="poly" id="edge11_Node000061_Node000027" title=" " alt="" coords="212,162,173,199,169,196,215,158"/>
+<area shape="poly" id="edge13_Node000064_Node000002" title=" " alt="" coords="328,246,271,293,268,289,332,243"/>
+<area shape="poly" id="edge15_Node000072_Node000002" title=" " alt="" coords="462,149,466,200,460,229,446,254,421,277,391,293,359,305,327,311,325,306,357,299,389,289,418,273,442,251,455,227,460,200,459,154"/>
+</map>

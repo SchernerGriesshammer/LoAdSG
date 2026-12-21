@@ -1,0 +1,7 @@
+<map id="CellQuadrature::integrateCell" name="CellQuadrature::integrateCell">
+<area shape="rect" id="Node000001" title="Integrate f over one cell." alt="" coords="240,36,451,64"/>
+<area shape="rect" id="Node000002" href="$class_cell_quadrature.html#ab213ad5ca88d26e94d6ae89a3b3d1877" title="." alt="" coords="5,5,192,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="221,35,192,33,192,28,227,34"/>
+<area shape="rect" id="Node000003" href="$class_cell_quadrature.html#af54da3e97b6964944ef02e49caa49b09" title="As integrate(), but the cells are distributed over OpenMP threads." alt="" coords="5,57,192,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="221,65,192,71,192,65,227,64"/>
+</map>

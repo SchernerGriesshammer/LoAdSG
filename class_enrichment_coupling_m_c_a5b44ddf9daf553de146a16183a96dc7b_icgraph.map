@@ -1,0 +1,7 @@
+<map id="EnrichmentCouplingMC::integrateHatCentre" name="EnrichmentCouplingMC::integrateHatCentre">
+<area shape="rect" id="Node000001" title=" " alt="" coords="448,5,621,50"/>
+<area shape="rect" id="Node000002" href="$class_enrichment_coupling_m_c.html#a05c5bf3fbf0c869332a91dd44b1466cc" title="returns the number of function evaluations" alt="" coords="227,5,400,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="430,28,401,30,401,25,435,28"/>
+<area shape="rect" id="Node000003" href="$class_enrichment_coupling_m_c.html#a1913c42a44fe9720c0d1ba1e56504ba0" title="Assemble both coupling vectors." alt="" coords="5,5,179,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="209,28,179,30,179,25,214,27"/>
+</map>

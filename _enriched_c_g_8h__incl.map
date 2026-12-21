@@ -1,0 +1,27 @@
+<map id="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/EnrichedCG.h" name="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/EnrichedCG.h">
+<area shape="rect" id="Node000001" title="Preconditioned CG for any operator with multiplication(x, y) and preconditioner(r,..." alt="" coords="5,5,204,67"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="20,418,99,445"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="73,70,54,96,33,128,17,165,11,203,11,281,15,315,23,348,47,403,42,404,18,349,9,316,6,282,6,203,12,163,28,126,50,93,75,65"/>
+<area shape="rect" id="Node000003" href="$_enriched_vector_8h.html" title="Vector &#160;of the enriched space &#160;with expression templates." alt="" coords="188,115,317,143"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="153,65,221,106,216,108,154,70"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="347,191,438,218"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="277,141,357,182,352,184,278,146"/>
+<area shape="rect" id="Node000005" href="$vector_8h_source.html" title=" " alt="" coords="183,191,322,218"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="253,141,255,176,250,174,252,146"/>
+<area shape="rect" id="Node000006" href="$abbrevi_8h_source.html" title=" " alt="" coords="349,493,444,521"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="322,213,370,231,391,246,408,265,422,291,430,320,433,350,432,380,423,436,409,481,405,477,418,434,427,379,427,350,424,321,417,293,404,268,388,250,368,236,323,218"/>
+<area shape="rect" id="Node000007" href="$my_assert_8h_source.html" title=" " alt="" coords="220,418,328,445"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="314,216,354,235,372,248,385,265,394,285,394,306,387,327,376,347,343,382,308,411,305,406,340,378,371,343,382,325,389,305,388,286,381,268,368,252,351,239,315,222"/>
+<area shape="rect" id="Node000009" href="$index_8h_source.html" title=" " alt="" coords="147,342,278,370"/>
+<area shape="poly" id="edge8_Node000005_Node000009" title=" " alt="" coords="247,217,228,267,217,328,212,326,223,266,244,221"/>
+<area shape="rect" id="Node000012" href="$prime_8h_source.html" title=" " alt="" coords="238,266,371,294"/>
+<area shape="poly" id="edge11_Node000005_Node000012" title=" " alt="" coords="262,216,289,254,284,254,261,222"/>
+<area shape="rect" id="Node000013" href="$depth_8h_source.html" title=" " alt="" coords="45,266,164,294"/>
+<area shape="poly" id="edge12_Node000005_Node000013" title=" " alt="" coords="224,221,146,261,143,257,228,217"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="296,443,364,485,359,485,295,448"/>
+<area shape="poly" id="edge10_Node000009_Node000002" title=" " alt="" coords="184,372,101,413,99,408,187,368"/>
+<area shape="poly" id="edge9_Node000009_Node000007" title=" " alt="" coords="224,368,256,406,251,406,223,373"/>
+<area shape="poly" id="edge14_Node000013_Node000002" title=" " alt="" coords="102,292,70,404,65,402,99,296"/>
+<area shape="poly" id="edge13_Node000013_Node000007" title=" " alt="" coords="106,292,116,330,125,350,137,368,169,393,208,412,203,413,166,398,133,371,120,353,111,332,105,297"/>
+<area shape="poly" id="edge15_Node000013_Node000009" title=" " alt="" coords="124,292,183,332,178,334,124,297"/>
+</map>

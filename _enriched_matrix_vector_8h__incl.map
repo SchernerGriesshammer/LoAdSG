@@ -1,0 +1,22 @@
+<map id="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/EnrichedMatrixVector.h" name="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/EnrichedMatrixVector.h">
+<area shape="rect" id="Node000001" title="Matrix&#45;vector multiplication on the enriched space &#160;for the existing solvers (Power::power_inverse_sh..." alt="" coords="177,5,430,67"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="127,124,214,151"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="261,69,202,116,198,112,265,66"/>
+<area shape="rect" id="Node000003" href="$cg__method_8h_source.html" title=" " alt="" coords="238,115,370,160"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="305,65,306,101,301,98,303,70"/>
+<area shape="rect" id="Node000064" href="$_enriched_vector_8h.html" title="Vector &#160;of the enriched space &#160;with expression templates." alt="" coords="608,124,738,151"/>
+<area shape="poly" id="edge9_Node000001_Node000064" title=" " alt="" coords="417,65,612,118,607,120,417,70"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="5,216,80,244"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="237,163,99,210,93,213,90,208,98,205,238,158"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="211,300,300,328"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="236,160,181,184,158,197,145,209,137,230,145,251,168,276,199,295,194,295,165,280,140,254,132,230,140,206,155,192,178,179,240,157"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="155,216,269,244"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="284,159,238,207,234,203,280,161"/>
+<area shape="rect" id="Node000007" href="$_matrix_vector_homogen_8h_source.html" title=" " alt="" coords="293,208,498,252"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="326,157,366,197,361,197,325,163"/>
+<area shape="rect" id="Node000063" href="$_matrix_vector_inhomogen_8h_source.html" title=" " alt="" coords="522,208,728,252"/>
+<area shape="poly" id="edge8_Node000003_Node000063" title=" " alt="" coords="370,155,536,202,531,204,370,160"/>
+<area shape="poly" id="edge7_Node000007_Node000005" title=" " alt="" coords="361,252,292,295,290,290,356,254"/>
+<area shape="rect" id="Node000065" title=" " alt="" coords="752,216,843,244"/>
+<area shape="poly" id="edge10_Node000064_Node000065" title=" " alt="" coords="692,149,769,207,764,206,690,154"/>
+</map>

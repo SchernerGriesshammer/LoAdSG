@@ -1,0 +1,22 @@
+<map id="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/EnrichmentFunctions.h" name="/home/runner/work/LoAdSG/LoAdSG/library/source/enrichment/EnrichmentFunctions.h">
+<area shape="rect" id="Node000001" title="Enrichment functions : a smooth peak (tests, any dimension), the hydrogen Slater function (3D) and th..." alt="" coords="456,5,707,67"/>
+<area shape="rect" id="Node000002" href="$enrichment_2_enrichment_coupling_m_c_8h.html" title="Reference implementation of the coupling blocks in load form (hat caching, MC or Gauss)." alt="" coords="362,115,630,177"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="550,77,522,116,518,113,546,81"/>
+<area shape="rect" id="Node000004" href="$enrichment_8h.html" title="Umbrella header of the enrichment module; include this file in a main file." alt="" coords="568,233,766,295"/>
+<area shape="poly" id="edge10_Node000001_Node000004" title=" " alt="" coords="621,77,644,114,655,144,662,176,668,234,663,231,657,177,649,146,639,116,619,82"/>
+<area shape="rect" id="Node000003" href="$_matrix_vector_multiplication_2_enrichment_coupling_m_c_8h_source.html" title=" " alt="" coords="345,225,543,303"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="478,189,463,226,459,222,474,193"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="553,183,625,233,620,233,552,188"/>
+<area shape="rect" id="Node000005" href="$enrichment__eigenvalue_8cpp.html" title="Example: shifted inverse iteration on the enriched space &#160;(&quot;Variante 1&quot;: the solver is unchanged,..." alt="" coords="5,351,211,413"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="572,299,555,306,463,324,389,332,316,339,223,354,212,356,210,351,222,349,315,334,389,327,462,319,554,301,566,300"/>
+<area shape="rect" id="Node000006" href="$enrichment__helium_8cpp.html" title="Helium ground state (6D, two electrons): eigenvalue problem on &#160;and on the enriched space ,..." alt="" coords="234,351,432,413"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="568,300,421,353,419,348,563,301"/>
+<area shape="rect" id="Node000007" href="$enrichment__hydrogen_8cpp.html" title="Hydrogen ground state: shifted inverse iteration on &#160;and on the enriched space , ,..." alt="" coords="457,351,655,413"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="630,305,586,353,583,348,625,307"/>
+<area shape="rect" id="Node000008" href="$enrichment__poisson_8cpp.html" title="Example: CG with the enriched operator &#160;instead of &#160;for &#160;(2D recommended)." alt="" coords="680,351,878,413"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="707,304,752,352,747,350,705,308"/>
+<area shape="rect" id="Node000009" href="$enrichment__tests_8cpp.html" title="Tests of the enrichment module (any dimension; test 7 only for D = 3). Runs serially." alt="" coords="902,351,1100,413"/>
+<area shape="poly" id="edge8_Node000004_Node000009" title=" " alt="" coords="768,298,917,351,911,351,767,303"/>
+<area shape="rect" id="Node000010" href="$enrichment__varcoeff_8cpp.html" title="Separation test for the enriched inverse iteration: smooth variable coefficient, all integrals exact ..." alt="" coords="1125,351,1323,413"/>
+<area shape="poly" id="edge9_Node000004_Node000010" title=" " alt="" coords="781,283,939,312,1113,349,1127,354,1122,354,1111,354,938,317,781,288"/>
+</map>

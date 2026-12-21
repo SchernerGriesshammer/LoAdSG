@@ -1,0 +1,7 @@
+<map id="MatrixVectorEnriched::subtractFromEnrichment" name="MatrixVectorEnriched::subtractFromEnrichment">
+<area shape="rect" id="Node000001" title="Replace the enrichment function &#160;by , &#160;given by its coefficients (e.g. the sparse&#45;grid interpolant ),..." alt="" coords="145,24,334,68"/>
+<area shape="rect" id="Node000002" href="$enrichment__eigenvalue_8cpp.html#abc16ddc26d2bba626de66d63eaba5748" title="run all levels with the enrichment function g" alt="" coords="9,5,93,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="127,31,94,28,93,22,132,29"/>
+<area shape="rect" id="Node000003" href="$enrichment__varcoeff_8cpp.html#a976f3a40524f147e501bedbdd4ee6438" title="solve one level: V_D, V_D + g, V_D + g~" alt="" coords="5,57,97,85"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="127,61,98,68,97,62,132,60"/>
+</map>
